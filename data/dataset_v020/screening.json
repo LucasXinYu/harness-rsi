@@ -572,5 +572,40 @@
     "decision": "included",
     "reason": "Pinned full text supports the scoped contrast in Sections 4.1–4.2, Table 4 and Appendix E.1.",
     "screened_on": "2026-11-18"
+  },
+  {
+    "key": "sim_continual_rsi2026",
+    "url": "https://arxiv.org/abs/2611.18856v1",
+    "decision": "included",
+    "reason": "Pinned primary text supports paired cross-dataset and cross-model CRSI comparisons in Sections 4.2–4.4.",
+    "screened_on": "2026-12-14"
+  },
+  {
+    "key": "swo_structured_workflow2026",
+    "url": "https://arxiv.org/abs/2612.06334v1",
+    "decision": "included",
+    "reason": "Pinned primary text supports structured workflow optimization contrasts on tau-bench and VitaBench in Sections 4–5.",
+    "screened_on": "2026-12-14"
+  },
+  {
+    "key": "scode_verified_experience2026",
+    "url": "https://arxiv.org/abs/2612.07455v1",
+    "decision": "included",
+    "reason": "Pinned primary text supports verified experience reuse and public-benchmark transfer boundaries in Sections 4.2–4.8.",
+    "screened_on": "2026-12-14"
+  },
+  {
+    "key": "ambient_authority_confinement2026",
+    "url": "https://arxiv.org/abs/2612.07857v1",
+    "decision": "included",
+    "reason": "Pinned primary text supports preregistered cross-context disclosure drift and confinement tradeoff measurements in Sections 5.1–5.4.",
+    "screened_on": "2026-12-14"
+  },
+  {
+    "key": "skillcontour_consolidation2026",
+    "url": "https://arxiv.org/abs/2612.10097v1",
+    "decision": "included",
+    "reason": "Pinned primary text supports mixed-initiative skill consolidation review evaluation in Abstract and Sections 4–5.",
+    "screened_on": "2026-12-14"
   }
 ]

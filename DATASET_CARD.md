@@ -2,24 +2,24 @@
 
 ## Status and purpose
 
-**v0.8.0, November 18, 2026.** Maintained by the Harness RSI project team as a companion to *From Harness Optimization to Recursive Self-Improvement: A Survey of Language Model Agents*. Xin Yu leads the project. Codex assisted search, extraction and validation; it is not a scholarly author. No additional funding is asserted for this dataset release.
+**v0.9.0, December 14, 2026.** Maintained by the Harness RSI project team as a companion to *From Harness Optimization to Recursive Self-Improvement: A Survey of Language Model Agents*. Xin Yu leads the project. AI assistants assisted search, extraction and validation; they are not scholarly authors. No additional funding is asserted for this dataset release.
 
 This resource documents what agent harnesses change, how changes are selected, what outcomes are reported, and what the evidence cannot establish. It is a curated evidence collection, not a new benchmark or a collection of reproduced experiments.
 
 ## Composition and coverage
 
-| Quantity | v0.1.0 | v0.2.0 | v0.3.0 | v0.4.0 / v0.4.1 | v0.5.0 | v0.6.0 | v0.7.0 | v0.8.0 |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Category-source records | 95 | 113 | 132 | 145 | 159 | 162 | 166 | 170 |
-| Distinct works | 63 | 81 | 100 | 113 | 126 | 129 | 133 | 137 |
-| Records with structured signals | 4 | 22 | 30 | 43 | 57 | 60 | 64 | 68 |
-| Scoped signals | 6 | 24 | 32 | 45 | 59 | 62 | 66 | 70 |
-| Documented primary-source checks | Not claimed | 28 | 47 | 60 | 74 | 77 | 81 | 85 |
-| Inherited records without a new primary audit | 95 | 85 | 85 | 85 | 85 | 85 | 85 | 85 |
-| Populated selection/control fields | 0 | 28 | 47 | 60 | 74 | 77 | 81 | 85 |
-| Independently human-adjudicated records | Not claimed | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Quantity | v0.1.0 | v0.2.0 | v0.3.0 | v0.4.0 / v0.4.1 | v0.5.0 | v0.6.0 | v0.7.0 | v0.8.0 | v0.9.0 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Category-source records | 95 | 113 | 132 | 145 | 159 | 162 | 166 | 170 | 175 |
+| Distinct works | 63 | 81 | 100 | 113 | 126 | 129 | 133 | 137 | 142 |
+| Records with structured signals | 4 | 22 | 30 | 43 | 57 | 60 | 64 | 68 | 73 |
+| Scoped signals | 6 | 24 | 32 | 45 | 59 | 62 | 66 | 70 | 75 |
+| Documented primary-source checks | Not claimed | 28 | 47 | 60 | 74 | 77 | 81 | 85 | 90 |
+| Inherited records without a new primary audit | 95 | 85 | 85 | 85 | 85 | 85 | 85 | 85 | 85 |
+| Populated selection/control fields | 0 | 28 | 47 | 60 | 74 | 77 | 81 | 85 | 90 |
+| Independently human-adjudicated records | Not claimed | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 
-This release adds four works to v0.7.0, each with a scoped comparison, controls, source locator and limitations. The bibliography contains 347 papers and 11 resources. The original 95-record atlas and all previously published dataset versions are preserved.
+This release adds five works to v0.8.0, each with a scoped comparison, controls, source locator and limitations. The bibliography contains 352 papers and 11 resources. The original 95-record atlas and all previously published dataset versions are preserved.
 
 ## Collection and review
 

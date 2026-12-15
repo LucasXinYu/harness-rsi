@@ -17,6 +17,18 @@
   ],
   "releases": [
     {
+      "id": "literature-2026-12-14",
+      "date": "2026-12-14",
+      "kind": "website",
+      "title": "Continual self-improvement memory, structured surfaces, verified skills and safety confinement",
+      "records": 95,
+      "changes": [
+        "Five source-checked studies bring the living bibliography to 352 papers and 11 resources.",
+        "Evidence v0.9.0 adds five scoped comparisons, including continual SIM transfer, SWO token savings, S-Code verification gates, cross-context disclosure confinement and SkillContour.",
+        "README refreshed with a direct Hugging Face dataset link and inline BibTeX citation blocks."
+      ]
+    },
+    {
       "id": "literature-2026-11-18",
       "date": "2026-11-18",
       "kind": "website",

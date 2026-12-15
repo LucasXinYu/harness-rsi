@@ -1,23 +1,23 @@
 {
   "config": {
     "title": "Harness RSI",
-    "search_cutoff": "2026-11-18",
-    "updated_on": "2026-11-18",
+    "search_cutoff": "2026-12-14",
+    "updated_on": "2026-12-14",
     "repository_url": "https://github.com/LucasXinYu/harness-rsi",
     "baseline_note": "Initial import of the existing survey collection. Earlier collection dates are unknown.",
     "source_sha256": "9e405ca467f8c9c586527bd9e79c36befe4d6f7f2fcc0f1600efe3f29b26d70f"
   },
   "stats": {
-    "papers": 347,
+    "papers": 352,
     "resources": 11,
     "categories": {
       "Surveys, Definitions, and Conceptual Frameworks": 35,
-      "Harness Optimization and Search Workflows": 55,
+      "Harness Optimization and Search Workflows": 56,
       "Model and Policy Training, Harness Co-Evolution, and Distillation": 33,
       "Self-Modification and Meta-Level Improvement": 22,
-      "Memory, Context, Skills, and Experience Reuse": 55,
+      "Memory, Context, Skills, and Experience Reuse": 58,
       "Benchmarks for Harness Optimization and Adaptation": 8,
-      "Generalization, Evaluation Methodology, and Safety": 43,
+      "Generalization, Evaluation Methodology, and Safety": 44,
       "Agent Architectures and Harness Infrastructure": 24,
       "Prompt, Workflow, and Program Optimization": 20,
       "Task-Time Search and Output Refinement (Adjacent Work)": 6,
@@ -62,7 +62,8 @@
       "2026-08": 34,
       "2026-09": 69,
       "2026-10": 75,
-      "2026-11": 34
+      "2026-11": 36,
+      "2026-12": 3
     },
     "focus_monthly": {
       "2026-02": 1,
@@ -74,12 +75,12 @@
       "2026-08": 6,
       "2026-09": 13,
       "2026-10": 14,
-      "2026-11": 4
+      "2026-11": 5
     },
-    "monthly_coverage": 333,
+    "monthly_coverage": 338,
     "date_precision": {
       "month": 8,
-      "day": 325,
+      "day": 330,
       "year": 13,
       "unknown": 1
     },
@@ -162,6 +163,11 @@
       {
         "date": "2026-11-18",
         "papers": 347,
+        "resources": 11
+      },
+      {
+        "date": "2026-12-14",
+        "papers": 352,
         "resources": 11
       }
     ]
@@ -7325,6 +7331,106 @@
         "precision": "day",
         "basis": "First submission date in the arXiv version history.",
         "source": "https://arxiv.org/abs/2611.22525v1"
+      }
+    },
+    {
+      "id": "sim_continual_rsi2026",
+      "title": "Self-Improvement Memory Enables Continual Recursive Self-Improvement",
+      "authors": "Xin Yu and Fei Xia and Jiaqi Pan and Youbao Tang and Chengzhi Liu and Adams Yu and Sicong Jiang and Yanfei Chen and Lingzhou Xue and Ting Yu",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2611.18856v1",
+      "venue": "arXiv preprint arXiv:2611.18856",
+      "doi": null,
+      "arxiv": "2611.18856",
+      "category": "Memory, Context, Skills, and Experience Reuse",
+      "kind": "paper",
+      "summary": "Maintains a Self-Improvement Memory (SIM) ledger for the harness optimizer rather than the task policy, grouping edits by recurring harness problem with rationales, predicted and observed outcomes, and evaluation context. Across four domains, SIM outperforms harness-only and root-cause-only continuation in cross-dataset and pairwise cross-model settings; across ten independent coding source runs, paired continuations with SIM improve final scores by an average of 2.36 points over harness-only continuation (p=0.003). Transfer gains depend on benchmark compatibility and reliable target evaluation.",
+      "added_on": "2026-12-14",
+      "release": {
+        "value": "2026-11-13",
+        "precision": "day",
+        "basis": "First submission date in the arXiv version history.",
+        "source": "https://arxiv.org/abs/2611.18856v1"
+      }
+    },
+    {
+      "id": "swo_structured_workflow2026",
+      "title": "SWO: Structured Workflow Optimization for Self-Improving AI Agents",
+      "authors": "Yun-Yun Tsai and Renjie Li and Ming Yin and Xuyang Zhao and Duo Ding and Junfeng Yang",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2612.06334v1",
+      "venue": "arXiv preprint arXiv:2612.06334",
+      "doi": null,
+      "arxiv": "2612.06334",
+      "category": "Harness Optimization and Search Workflows",
+      "kind": "paper",
+      "summary": "Provides a workflow meta-optimizer with structured failure evidence, an explicit editable-surface representation over prompts, tools, workflow scaffolding and executable code, and cross-iteration optimization memory. Across the tau-bench family and VitaBench, SWO reports up to a 21.0-point Pass^1 gain on tau-bench and a 6.7-point gain on VitaBench while reducing optimization-token usage by approximately 17.4% and 27.3% versus unconstrained native-agent self-optimization. Results depend on the evaluation suite and stopping criteria.",
+      "added_on": "2026-12-14",
+      "release": {
+        "value": "2026-11-06",
+        "precision": "day",
+        "basis": "First submission date in the arXiv version history.",
+        "source": "https://arxiv.org/abs/2612.06334v1"
+      }
+    },
+    {
+      "id": "scode_verified_experience2026",
+      "title": "Verified Experience and Shared Skills for Safe, Speedy, Self-Evolving Coding Agents",
+      "authors": "Guangyuan Wang and Wei Deng and Langlin Wan and Yinling Zhang and Shilong Liu",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2612.07455v1",
+      "venue": "arXiv preprint arXiv:2612.07455",
+      "doi": null,
+      "arxiv": "2612.07455",
+      "category": "Memory, Context, Skills, and Experience Reuse",
+      "kind": "paper",
+      "summary": "Distills a candidate Experience only when a failing check passes after an edit, admits it to later sessions after approval, and promotes shared Skills only after two independent evaluators report qualifying results while keeping model weights and agent code fixed. On recurring coding and terminal tasks, Experiences raised success over no memory by 10.6 and 12.0 percentage points at two call budgets with 22–23% fewer model calls per solved task, and exceeded summary memory across suites; gains were smaller on adapted subsets of nine public benchmarks.",
+      "added_on": "2026-12-14",
+      "release": {
+        "value": "2026-12-04",
+        "precision": "day",
+        "basis": "First submission date in the arXiv version history.",
+        "source": "https://arxiv.org/abs/2612.07455v1"
+      }
+    },
+    {
+      "id": "ambient_authority_confinement2026",
+      "title": "Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents",
+      "authors": "Faouzi El Yagoubi and Alejandro Quintero and Ranwa Al Mallah",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2612.07857v1",
+      "venue": "arXiv preprint arXiv:2612.07857",
+      "doi": null,
+      "arxiv": "2612.07857",
+      "category": "Generalization, Evaluation Methodology, and Safety",
+      "kind": "paper",
+      "summary": "Measures cross-context disclosure drift when self-evolving agents reuse learned procedures and memory notes under benign task-completion rewards. Across six open models (7B–32B), six generations of unconfined learning multiplied policy-denied data releases by 1.7x to 3.2x (59%–79% after the first consolidation). Binding learned artifacts to policy keys and filtering before ranking matched pre-learning behavior across all 3,672 out-of-context comparisons, while prompt-only scope notes removed only 30%–64% of drift; confinement reduced raw task completion by 2 to 8 percentage points.",
+      "added_on": "2026-12-14",
+      "release": {
+        "value": "2026-12-04",
+        "precision": "day",
+        "basis": "First submission date in the arXiv version history.",
+        "source": "https://arxiv.org/abs/2612.07857v1"
+      }
+    },
+    {
+      "id": "skillcontour_consolidation2026",
+      "title": "SkillContour: Steering Agent Skill Consolidation with Behavioral Evidence",
+      "authors": "Yu He and Weikai Yang",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2612.10097v1",
+      "venue": "arXiv preprint arXiv:2612.10097",
+      "doi": null,
+      "arxiv": "2612.10097",
+      "category": "Memory, Context, Skills, and Experience Reuse",
+      "kind": "paper",
+      "summary": "Mixed-initiative system for reviewing and steering agent skill consolidation by aligning source patches, skill instructions, and execution behavior through progressively disclosed comparisons, allowing reviewers to revise group membership, re-synthesize skills, and replay outcomes before commitment. A 14-participant controlled user study reports stronger diagnostic and refinement support than text-based review, and a technical evaluation reports higher downstream task performance than automatically consolidated and text-reviewed skills; human review introduces manual oversight overhead.",
+      "added_on": "2026-12-14",
+      "release": {
+        "value": "2026-12-06",
+        "precision": "day",
+        "basis": "First submission date in the arXiv version history.",
+        "source": "https://arxiv.org/abs/2612.10097v1"
       }
     }
   ]

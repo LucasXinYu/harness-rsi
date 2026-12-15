@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="366" viewBox="0 0 1000 366" role="img" aria-labelledby="title desc">
 <title id="title">Cumulative collected literature by publication month</title>
-<desc id="desc">2026-01: 58; 2026-02: 60; 2026-03: 65; 2026-04: 71; 2026-05: 85; 2026-06: 97; 2026-07: 121; 2026-08: 155; 2026-09: 224; 2026-10: 299; 2026-11: 333. Only papers with known months. Earlier years included.</desc>
+<desc id="desc">2026-01: 58; 2026-02: 60; 2026-03: 65; 2026-04: 71; 2026-05: 85; 2026-06: 97; 2026-07: 121; 2026-08: 155; 2026-09: 224; 2026-10: 299; 2026-11: 335; 2026-12: 338. Only papers with known months. Earlier years included.</desc>
 <rect width="1000" height="366" rx="16" fill="#0c1521"/>
 <g font-family="Arial,sans-serif" fill="#e9f2f6">
 <text x="30" y="35" font-size="21">A growing literature collection</text>
-<text x="30" y="61" font-size="13" fill="#9eb3c6">2026 · Cumulative by release month · Search through 2026-11-18</text>
-<text x="945" y="37" text-anchor="end" font-size="24">347 papers</text>
+<text x="30" y="61" font-size="13" fill="#9eb3c6">2026 · Cumulative by release month · Search through 2026-12-14</text>
+<text x="945" y="37" text-anchor="end" font-size="24">352 papers</text>
 <text x="945" y="61" text-anchor="end" font-size="12" fill="#9eb3c6">11 resources tracked separately</text>
 <path d="M60 286.0h884" stroke="#283b4b"/>
 <text x="50" y="290.0" text-anchor="end" font-size="11" fill="#9eb3c6">0</text>
@@ -17,39 +17,42 @@
 <text x="50" y="153.5" text-anchor="end" font-size="11" fill="#9eb3c6">262.5</text>
 <path d="M60 104.0h884" stroke="#283b4b"/>
 <text x="50" y="108.0" text-anchor="end" font-size="11" fill="#9eb3c6">350</text>
-<polygon points="60,286 60.0,255.8 148.4,254.8 236.8,252.2 325.2,249.1 413.6,241.8 502.0,235.6 590.4,223.1 678.8,205.4 767.2,169.5 855.6,130.5 944.0,112.8 944,286" fill="#133632"/>
-<polyline points="60.0,255.8 148.4,254.8 236.8,252.2 325.2,249.1 413.6,241.8 502.0,235.6 590.4,223.1 678.8,205.4 767.2,169.5 855.6,130.5 944.0,112.8" fill="none" stroke="#79ead3" stroke-width="2.5"/>
+<polygon points="60,286 60.0,255.8 140.4,254.8 220.7,252.2 301.1,249.1 381.5,241.8 461.8,235.6 542.2,223.1 622.5,205.4 702.9,169.5 783.3,130.5 863.6,111.8 944.0,110.2 944,286" fill="#133632"/>
+<polyline points="60.0,255.8 140.4,254.8 220.7,252.2 301.1,249.1 381.5,241.8 461.8,235.6 542.2,223.1 622.5,205.4 702.9,169.5 783.3,130.5 863.6,111.8 944.0,110.2" fill="none" stroke="#79ead3" stroke-width="2.5"/>
 <circle cx="60.0" cy="255.84" r="4" fill="#79ead3"/>
 <text x="60.0" y="243.84" text-anchor="middle" font-size="11">58</text>
 <text x="60.0" y="309" text-anchor="middle" font-size="11" fill="#9eb3c6">Jan</text>
-<circle cx="148.4" cy="254.79999999999998" r="4" fill="#79ead3"/>
-<text x="148.4" y="242.79999999999998" text-anchor="middle" font-size="11">60</text>
-<text x="148.4" y="309" text-anchor="middle" font-size="11" fill="#9eb3c6">Feb</text>
-<circle cx="236.8" cy="252.2" r="4" fill="#79ead3"/>
-<text x="236.8" y="240.2" text-anchor="middle" font-size="11">65</text>
-<text x="236.8" y="309" text-anchor="middle" font-size="11" fill="#9eb3c6">Mar</text>
-<circle cx="325.2" cy="249.08" r="4" fill="#79ead3"/>
-<text x="325.2" y="237.08" text-anchor="middle" font-size="11">71</text>
-<text x="325.2" y="309" text-anchor="middle" font-size="11" fill="#9eb3c6">Apr</text>
-<circle cx="413.6" cy="241.79999999999998" r="4" fill="#79ead3"/>
-<text x="413.6" y="229.79999999999998" text-anchor="middle" font-size="11">85</text>
-<text x="413.6" y="309" text-anchor="middle" font-size="11" fill="#9eb3c6">May</text>
-<circle cx="502.0" cy="235.56" r="4" fill="#79ead3"/>
-<text x="502.0" y="223.56" text-anchor="middle" font-size="11">97</text>
-<text x="502.0" y="309" text-anchor="middle" font-size="11" fill="#9eb3c6">Jun</text>
-<circle cx="590.4" cy="223.08" r="4" fill="#79ead3"/>
-<text x="590.4" y="211.08" text-anchor="middle" font-size="11">121</text>
-<text x="590.4" y="309" text-anchor="middle" font-size="11" fill="#9eb3c6">Jul</text>
-<circle cx="678.8" cy="205.4" r="4" fill="#79ead3"/>
-<text x="678.8" y="193.4" text-anchor="middle" font-size="11">155</text>
-<text x="678.8" y="309" text-anchor="middle" font-size="11" fill="#9eb3c6">Aug</text>
-<circle cx="767.2" cy="169.51999999999998" r="4" fill="#79ead3"/>
-<text x="767.2" y="157.51999999999998" text-anchor="middle" font-size="11">224</text>
-<text x="767.2" y="309" text-anchor="middle" font-size="11" fill="#9eb3c6">Sep</text>
-<circle cx="855.6" cy="130.51999999999998" r="4" fill="#79ead3"/>
-<text x="855.6" y="118.51999999999998" text-anchor="middle" font-size="11">299</text>
-<text x="855.6" y="309" text-anchor="middle" font-size="11" fill="#9eb3c6">Oct</text>
-<circle cx="944.0" cy="112.84" r="4" fill="#79ead3"/>
-<text x="944.0" y="100.84" text-anchor="middle" font-size="11">333</text>
-<text x="944.0" y="309" text-anchor="middle" font-size="11" fill="#9eb3c6">Nov*</text>
-<text x="30" y="345" font-size="11" fill="#9eb3c6">333/347 papers have known months. * Partial month. Collection coverage, not a census or count of achieved RSI.</text></g></svg>
+<circle cx="140.36363636363637" cy="254.79999999999998" r="4" fill="#79ead3"/>
+<text x="140.36363636363637" y="242.79999999999998" text-anchor="middle" font-size="11">60</text>
+<text x="140.36363636363637" y="309" text-anchor="middle" font-size="11" fill="#9eb3c6">Feb</text>
+<circle cx="220.72727272727272" cy="252.2" r="4" fill="#79ead3"/>
+<text x="220.72727272727272" y="240.2" text-anchor="middle" font-size="11">65</text>
+<text x="220.72727272727272" y="309" text-anchor="middle" font-size="11" fill="#9eb3c6">Mar</text>
+<circle cx="301.0909090909091" cy="249.08" r="4" fill="#79ead3"/>
+<text x="301.0909090909091" y="237.08" text-anchor="middle" font-size="11">71</text>
+<text x="301.0909090909091" y="309" text-anchor="middle" font-size="11" fill="#9eb3c6">Apr</text>
+<circle cx="381.45454545454544" cy="241.79999999999998" r="4" fill="#79ead3"/>
+<text x="381.45454545454544" y="229.79999999999998" text-anchor="middle" font-size="11">85</text>
+<text x="381.45454545454544" y="309" text-anchor="middle" font-size="11" fill="#9eb3c6">May</text>
+<circle cx="461.8181818181818" cy="235.56" r="4" fill="#79ead3"/>
+<text x="461.8181818181818" y="223.56" text-anchor="middle" font-size="11">97</text>
+<text x="461.8181818181818" y="309" text-anchor="middle" font-size="11" fill="#9eb3c6">Jun</text>
+<circle cx="542.1818181818182" cy="223.08" r="4" fill="#79ead3"/>
+<text x="542.1818181818182" y="211.08" text-anchor="middle" font-size="11">121</text>
+<text x="542.1818181818182" y="309" text-anchor="middle" font-size="11" fill="#9eb3c6">Jul</text>
+<circle cx="622.5454545454545" cy="205.4" r="4" fill="#79ead3"/>
+<text x="622.5454545454545" y="193.4" text-anchor="middle" font-size="11">155</text>
+<text x="622.5454545454545" y="309" text-anchor="middle" font-size="11" fill="#9eb3c6">Aug</text>
+<circle cx="702.9090909090909" cy="169.51999999999998" r="4" fill="#79ead3"/>
+<text x="702.9090909090909" y="157.51999999999998" text-anchor="middle" font-size="11">224</text>
+<text x="702.9090909090909" y="309" text-anchor="middle" font-size="11" fill="#9eb3c6">Sep</text>
+<circle cx="783.2727272727273" cy="130.51999999999998" r="4" fill="#79ead3"/>
+<text x="783.2727272727273" y="118.51999999999998" text-anchor="middle" font-size="11">299</text>
+<text x="783.2727272727273" y="309" text-anchor="middle" font-size="11" fill="#9eb3c6">Oct</text>
+<circle cx="863.6363636363636" cy="111.8" r="4" fill="#79ead3"/>
+<text x="863.6363636363636" y="99.8" text-anchor="middle" font-size="11">335</text>
+<text x="863.6363636363636" y="309" text-anchor="middle" font-size="11" fill="#9eb3c6">Nov</text>
+<circle cx="944.0" cy="110.24" r="4" fill="#79ead3"/>
+<text x="944.0" y="98.24" text-anchor="middle" font-size="11">338</text>
+<text x="944.0" y="309" text-anchor="middle" font-size="11" fill="#9eb3c6">Dec*</text>
+<text x="30" y="345" font-size="11" fill="#9eb3c6">338/352 papers have known months. * Partial month. Collection coverage, not a census or count of achieved RSI.</text></g></svg>

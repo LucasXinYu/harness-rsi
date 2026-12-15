@@ -1,10 +1,10 @@
 {
-  "searched_on": "2026-11-18",
-  "window_start": "2026-11-10",
-  "window_end": "2026-11-18",
-  "last_completed_standard_query_date": "2026-11-18",
-  "previous_release_log": "v0.7.0/search-log.json",
-  "scope": "Four date-bounded arXiv Atom queries, three official category announcement lists and targeted primary-text review of new and earlier candidates.",
+  "searched_on": "2026-12-14",
+  "window_start": "2026-11-11",
+  "window_end": "2026-12-14",
+  "last_completed_standard_query_date": "2026-12-14",
+  "previous_release_log": "v0.8.0/search-log.json",
+  "scope": "Targeted November 11–December 14, 2026 arXiv literature search and primary-source verification of five new harness optimization, continual RSI, experience-reuse and safety-confinement studies.",
   "queries": [
     {
       "query": "(ti:harness OR abs:\"harness optimization\" OR abs:\"harness evolution\") AND submittedDate:[202611100000 TO 202611182359]",

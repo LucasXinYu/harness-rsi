@@ -1,9 +1,9 @@
 {
-  "papers": 347,
+  "papers": 352,
   "resources": 11,
-  "monthly_coverage": 333,
-  "search_cutoff": "2026-11-18",
-  "updated_on": "2026-11-18",
+  "monthly_coverage": 338,
+  "search_cutoff": "2026-12-14",
+  "updated_on": "2026-12-14",
   "timeline": [
     {
       "month": "2022-01",
@@ -355,8 +355,14 @@
     },
     {
       "month": "2026-11",
-      "papers": 34,
-      "cumulative": 333,
+      "papers": 36,
+      "cumulative": 335,
+      "partial": false
+    },
+    {
+      "month": "2026-12",
+      "papers": 3,
+      "cumulative": 338,
       "partial": true
     }
   ],
@@ -439,6 +445,11 @@
     {
       "date": "2026-11-18",
       "papers": 347,
+      "resources": 11
+    },
+    {
+      "date": "2026-12-14",
+      "papers": 352,
       "resources": 11
     }
   ]

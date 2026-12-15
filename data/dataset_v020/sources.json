@@ -3830,5 +3830,135 @@
         "metadata_basis": "Official arXiv submission history and full-text author list."
       }
     ]
+  },
+  {
+    "key": "sim_continual_rsi2026",
+    "title": "Self-Improvement Memory Enables Continual Recursive Self-Improvement",
+    "authors": "Xin Yu and Fei Xia and Jiaqi Pan and Youbao Tang and Chengzhi Liu and Adams Yu and Sicong Jiang and Yanfei Chen and Lingzhou Xue and Ting Yu",
+    "kind": "paper",
+    "arxiv_id": "2611.18856",
+    "doi": null,
+    "first_release": {
+      "value": "2026-11-13",
+      "precision": "day",
+      "basis": "First submission date in the arXiv version history.",
+      "source": "https://arxiv.org/abs/2611.18856v1"
+    },
+    "sources": [
+      {
+        "name": "Self-Improvement Memory Enables Continual Recursive Self-Improvement (v1)",
+        "url": "https://arxiv.org/html/2611.18856v1",
+        "locator": "Abstract, Sections 3.2–4.4 and Limitations",
+        "source_version": "2611.18856v1",
+        "first_release_date": "2026-11-13",
+        "source_version_date": "2026-11-13",
+        "metadata_checked_on": "2026-12-14",
+        "metadata_basis": "Official arXiv Atom API metadata and HTML full text."
+      }
+    ]
+  },
+  {
+    "key": "swo_structured_workflow2026",
+    "title": "SWO: Structured Workflow Optimization for Self-Improving AI Agents",
+    "authors": "Yun-Yun Tsai and Renjie Li and Ming Yin and Xuyang Zhao and Duo Ding and Junfeng Yang",
+    "kind": "paper",
+    "arxiv_id": "2612.06334",
+    "doi": null,
+    "first_release": {
+      "value": "2026-11-06",
+      "precision": "day",
+      "basis": "First submission date in the arXiv version history.",
+      "source": "https://arxiv.org/abs/2612.06334v1"
+    },
+    "sources": [
+      {
+        "name": "SWO: Structured Workflow Optimization for Self-Improving AI Agents (v1)",
+        "url": "https://arxiv.org/html/2612.06334v1",
+        "locator": "Abstract, Sections 3.2–5.1 and Appendix A",
+        "source_version": "2612.06334v1",
+        "first_release_date": "2026-11-06",
+        "source_version_date": "2026-11-06",
+        "metadata_checked_on": "2026-12-14",
+        "metadata_basis": "Official arXiv Atom API metadata and HTML full text."
+      }
+    ]
+  },
+  {
+    "key": "scode_verified_experience2026",
+    "title": "Verified Experience and Shared Skills for Safe, Speedy, Self-Evolving Coding Agents",
+    "authors": "Guangyuan Wang and Wei Deng and Langlin Wan and Yinling Zhang and Shilong Liu",
+    "kind": "paper",
+    "arxiv_id": "2612.07455",
+    "doi": null,
+    "first_release": {
+      "value": "2026-12-04",
+      "precision": "day",
+      "basis": "First submission date in the arXiv version history.",
+      "source": "https://arxiv.org/abs/2612.07455v1"
+    },
+    "sources": [
+      {
+        "name": "Verified Experience and Shared Skills for Safe, Speedy, Self-Evolving Coding Agents (v1)",
+        "url": "https://arxiv.org/html/2612.07455v1",
+        "locator": "Abstract and Sections 3.1–4.8",
+        "source_version": "2612.07455v1",
+        "first_release_date": "2026-12-04",
+        "source_version_date": "2026-12-04",
+        "metadata_checked_on": "2026-12-14",
+        "metadata_basis": "Official arXiv Atom API metadata and HTML full text."
+      }
+    ]
+  },
+  {
+    "key": "ambient_authority_confinement2026",
+    "title": "Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents",
+    "authors": "Faouzi El Yagoubi and Alejandro Quintero and Ranwa Al Mallah",
+    "kind": "paper",
+    "arxiv_id": "2612.07857",
+    "doi": null,
+    "first_release": {
+      "value": "2026-12-04",
+      "precision": "day",
+      "basis": "First submission date in the arXiv version history.",
+      "source": "https://arxiv.org/abs/2612.07857v1"
+    },
+    "sources": [
+      {
+        "name": "Learned Behavior as Ambient Authority (v1)",
+        "url": "https://arxiv.org/html/2612.07857v1",
+        "locator": "Abstract, Sections 3–5.4 and Section 8",
+        "source_version": "2612.07857v1",
+        "first_release_date": "2026-12-04",
+        "source_version_date": "2026-12-04",
+        "metadata_checked_on": "2026-12-14",
+        "metadata_basis": "Official arXiv Atom API metadata and HTML full text."
+      }
+    ]
+  },
+  {
+    "key": "skillcontour_consolidation2026",
+    "title": "SkillContour: Steering Agent Skill Consolidation with Behavioral Evidence",
+    "authors": "Yu He and Weikai Yang",
+    "kind": "paper",
+    "arxiv_id": "2612.10097",
+    "doi": null,
+    "first_release": {
+      "value": "2026-12-06",
+      "precision": "day",
+      "basis": "First submission date in the arXiv version history.",
+      "source": "https://arxiv.org/abs/2612.10097v1"
+    },
+    "sources": [
+      {
+        "name": "SkillContour: Steering Agent Skill Consolidation with Behavioral Evidence (v1)",
+        "url": "https://arxiv.org/html/2612.10097v1",
+        "locator": "Abstract and Sections 4.1–5.4",
+        "source_version": "2612.10097v1",
+        "first_release_date": "2026-12-06",
+        "source_version_date": "2026-12-06",
+        "metadata_checked_on": "2026-12-14",
+        "metadata_basis": "Official arXiv Atom API metadata and HTML full text."
+      }
+    ]
   }
 ]

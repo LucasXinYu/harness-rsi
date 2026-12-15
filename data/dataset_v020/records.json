@@ -14053,5 +14053,524 @@
       "human_review_status": "pending",
       "scope": "Targeted inspection of the pinned contrast, selection protocol and limits."
     }
+  },
+  {
+    "id": "multi-domain-agent-evaluation--sim_continual_rsi2026",
+    "key": "sim_continual_rsi2026",
+    "domain": "cross_domain",
+    "category": "Multi-Domain Agent Evaluation",
+    "category_id": "multi-domain-agent-evaluation",
+    "title": "Self-Improvement Memory Enables Continual Recursive Self-Improvement",
+    "evidence_status": "reported",
+    "sections": [
+      {
+        "label": "Mechanism",
+        "text": "Maintains a Self-Improvement Memory (SIM) ledger for the harness optimizer rather than the task-solving policy, grouping edits by recurring harness problem and recording rationales, predicted and observed outcomes, and evaluation context."
+      },
+      {
+        "label": "Reported observation",
+        "text": "Across ten independent source runs in coding, paired continuations with SIM improved final scores by an average of 2.36 points over harness-only continuation (p=0.003), and achieved higher final scores than harness-only and root-cause-only continuation across four domains."
+      },
+      {
+        "label": "Evidence and limits",
+        "text": "Continual gains are measured across compatible benchmarks or policy swaps; drastically orthogonal target tasks or noisy evaluators can degrade memory relevance."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Self-Improvement Memory Enables Continual Recursive Self-Improvement (v1)",
+        "url": "https://arxiv.org/html/2611.18856v1",
+        "locator": "Abstract, Sections 3.2–4.4 and Limitations",
+        "source_version": "2611.18856v1",
+        "first_release_date": "2026-11-13",
+        "source_version_date": "2026-11-13",
+        "metadata_checked_on": "2026-12-14",
+        "metadata_basis": "Official arXiv Atom API metadata and HTML full text."
+      }
+    ],
+    "benchmarks": [
+      {
+        "id": "terminal-bench",
+        "role": "evaluated setting for the stated contrast"
+      }
+    ],
+    "annotation_status": "record_screened",
+    "signals": [
+      {
+        "id": "scoped-observation",
+        "outcome": "improvement",
+        "retention": "retained",
+        "attribution": "component_ablation",
+        "components": [
+          "memory",
+          "control"
+        ],
+        "benchmark_ids": [
+          "terminal-bench"
+        ],
+        "scope": "Abstract, Sections 3.2–4.4 and Limitations. Continual gains are measured across compatible benchmarks or policy swaps; orthogonal tasks or noisy evaluators bound transfer.",
+        "summary": "Across ten independent source runs in coding, paired continuations with SIM improved final scores by an average of 2.36 points over harness-only continuation (p=0.003).",
+        "section": "Reported observation",
+        "evidence_quote": "Across ten independent source runs in coding, paired continuations with SIM improved final scores by an average of 2.36 points over harness-only continuation (p=0.003)",
+        "source_index": 0,
+        "primary_source": {
+          "name": "Self-Improvement Memory Enables Continual Recursive Self-Improvement (v1)",
+          "url": "https://arxiv.org/html/2611.18856v1",
+          "locator": "Abstract, Sections 3.2–4.4 and Limitations",
+          "source_version": "2611.18856v1",
+          "first_release_date": "2026-11-13",
+          "source_version_date": "2026-11-13",
+          "metadata_checked_on": "2026-12-14",
+          "metadata_basis": "Official arXiv Atom API metadata and HTML full text."
+        },
+        "primary_support": {
+          "url": "https://arxiv.org/html/2611.18856v1",
+          "locator": "Abstract, Sections 3.2–4.4 and Limitations",
+          "excerpt": "paired continuations with SIM improve final scores by an average of 2.36 points over harness-only continuation",
+          "artifact_sha256": "c2b3a3bf9a182b5f0ba6576747d7393342bf6b3f58c8c8211620d95c0ca5ad3e",
+          "checked_on": "2026-12-14"
+        }
+      }
+    ],
+    "provenance": {
+      "introduced_in": "0.9.0",
+      "original_record_id": null,
+      "legacy_evidence_cutoff": null
+    },
+    "weight_update_boundary": "fixed_executor",
+    "transfer_regime": "source_memory_then_target_search",
+    "selection_protocol": "Continue harness optimization on target benchmark or swapped policy model using SIM-guided edit proposals and evaluation-gated acceptance.",
+    "controlled_variables": [
+      "paired source runs shared across SIM, harness-only and root-cause-only continuations",
+      "same target benchmark and policy model within each paired comparison"
+    ],
+    "missingness": {
+      "selection_protocol": "reported",
+      "controlled_variables": "reported"
+    },
+    "review": {
+      "status": "primary_source_checked",
+      "reviewed_on": "2026-12-14",
+      "reviewer": "Antigravity (AI-assisted source inspection)",
+      "human_review_status": "pending",
+      "scope": "Targeted inspection of the pinned CRSI contrast, selection protocol and limits."
+    }
+  },
+  {
+    "id": "application-and-service-workflows--swo_structured_workflow2026",
+    "key": "swo_structured_workflow2026",
+    "domain": "interactive",
+    "category": "Application and Service Workflows",
+    "category_id": "application-and-service-workflows",
+    "title": "SWO: Structured Workflow Optimization for Self-Improving AI Agents",
+    "evidence_status": "reported",
+    "sections": [
+      {
+        "label": "Mechanism",
+        "text": "Equips a workflow meta-optimizer with structured failure evidence, an explicit editable-surface representation over prompts, tools, workflow scaffolding and executable code, and cross-iteration optimization memory."
+      },
+      {
+        "label": "Reported observation",
+        "text": "SWO achieved up to a 21.0-point Pass^1 improvement on the tau-bench benchmark family and a 6.7-point improvement on VitaBench while reducing optimization-token usage by approximately 17.4% and 27.3% versus unconstrained native-agent self-optimization."
+      },
+      {
+        "label": "Evidence and limits",
+        "text": "Gains depend on evaluation-suite coverage and heuristic stopping criteria; optimizing across multi-surface code, tool and prompt artifacts still requires multi-turn evaluation compute."
+      }
+    ],
+    "sources": [
+      {
+        "name": "SWO: Structured Workflow Optimization for Self-Improving AI Agents (v1)",
+        "url": "https://arxiv.org/html/2612.06334v1",
+        "locator": "Abstract, Sections 3.2–5.1 and Appendix A",
+        "source_version": "2612.06334v1",
+        "first_release_date": "2026-11-06",
+        "source_version_date": "2026-11-06",
+        "metadata_checked_on": "2026-12-14",
+        "metadata_basis": "Official arXiv Atom API metadata and HTML full text."
+      }
+    ],
+    "benchmarks": [
+      {
+        "id": "tau-bench",
+        "role": "evaluated setting for the stated contrast"
+      },
+      {
+        "id": "vitabench",
+        "role": "evaluated setting for the stated contrast"
+      }
+    ],
+    "annotation_status": "record_screened",
+    "signals": [
+      {
+        "id": "scoped-observation",
+        "outcome": "improvement",
+        "retention": "retained",
+        "attribution": "full_system_comparison",
+        "components": [
+          "instructions",
+          "tools",
+          "control",
+          "memory"
+        ],
+        "benchmark_ids": [
+          "tau-bench",
+          "vitabench"
+        ],
+        "scope": "Abstract, Sections 3.2–5.1 and Appendix A. Full-system comparison against unconstrained native-agent self-optimization; depends on evaluation suite quality.",
+        "summary": "SWO achieved up to a 21.0-point Pass^1 improvement on tau-bench and 6.7 points on VitaBench while reducing optimization-token usage by ~17.4% and 27.3%.",
+        "section": "Reported observation",
+        "evidence_quote": "SWO achieved up to a 21.0-point Pass^1 improvement on the tau-bench benchmark family and a 6.7-point improvement on VitaBench while reducing optimization-token usage by approximately 17.4% and 27.3%",
+        "source_index": 0,
+        "primary_source": {
+          "name": "SWO: Structured Workflow Optimization for Self-Improving AI Agents (v1)",
+          "url": "https://arxiv.org/html/2612.06334v1",
+          "locator": "Abstract, Sections 3.2–5.1 and Appendix A",
+          "source_version": "2612.06334v1",
+          "first_release_date": "2026-11-06",
+          "source_version_date": "2026-11-06",
+          "metadata_checked_on": "2026-12-14",
+          "metadata_basis": "Official arXiv Atom API metadata and HTML full text."
+        },
+        "primary_support": {
+          "url": "https://arxiv.org/html/2612.06334v1",
+          "locator": "Abstract, Sections 3.2–5.1 and Appendix A",
+          "excerpt": "up to a 21.0-point Pass^1 improvement on the tau-bench benchmark family and a 6.7-point improvement on VitaBench",
+          "artifact_sha256": "60017e9fe17f9012b72fd594316ea5118d1e7ac6a008382c905a2eeb51d16b3b",
+          "checked_on": "2026-12-14"
+        }
+      }
+    ],
+    "provenance": {
+      "introduced_in": "0.9.0",
+      "original_record_id": null,
+      "legacy_evidence_cutoff": null
+    },
+    "weight_update_boundary": "fixed_executor",
+    "transfer_regime": "within_benchmark_held_out_tasks",
+    "selection_protocol": "Iterative evaluation-driven acceptance using Pass^1 scores and cross-iteration optimization memory to avoid redundant or regressive edits.",
+    "controlled_variables": [
+      "same base executor model held fixed",
+      "same tau-bench and VitaBench evaluation tasks compared against unconstrained native-agent self-optimization"
+    ],
+    "missingness": {
+      "selection_protocol": "reported",
+      "controlled_variables": "reported"
+    },
+    "review": {
+      "status": "primary_source_checked",
+      "reviewed_on": "2026-12-14",
+      "reviewer": "Antigravity (AI-assisted source inspection)",
+      "human_review_status": "pending",
+      "scope": "Targeted inspection of the pinned SWO contrast, selection protocol and limits."
+    }
+  },
+  {
+    "id": "terminal-based-engineering-tasks--scode_verified_experience2026",
+    "key": "scode_verified_experience2026",
+    "domain": "coding",
+    "category": "Terminal-Based Engineering Tasks",
+    "category_id": "terminal-based-engineering-tasks",
+    "title": "Verified Experience and Shared Skills for Safe, Speedy, Self-Evolving Coding Agents",
+    "evidence_status": "reported",
+    "sections": [
+      {
+        "label": "Mechanism",
+        "text": "Distills a candidate Experience only when a previously failing check passes after an edit, admits it to later sessions after approval, and promotes shared Skills only after two independent evaluators report qualifying results while weights and agent code stay fixed."
+      },
+      {
+        "label": "Reported observation",
+        "text": "On recurring coding and terminal tasks, Experiences raised success over no memory by 10.6 and 12.0 percentage points at two call budgets (significant after Holm correction), used 22 to 23% fewer model calls per solved task, and exceeded summary memory across suites."
+      },
+      {
+        "label": "Evidence and limits",
+        "text": "Gains were largest on targets sharing the source procedure and smaller on adapted subsets of nine public benchmarks, highlighting task-similarity boundaries."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Verified Experience and Shared Skills for Safe, Speedy, Self-Evolving Coding Agents (v1)",
+        "url": "https://arxiv.org/html/2612.07455v1",
+        "locator": "Abstract and Sections 3.1–4.8",
+        "source_version": "2612.07455v1",
+        "first_release_date": "2026-12-04",
+        "source_version_date": "2026-12-04",
+        "metadata_checked_on": "2026-12-14",
+        "metadata_basis": "Official arXiv Atom API metadata and HTML full text."
+      }
+    ],
+    "benchmarks": [
+      {
+        "id": "s-code-recurring-coding-and-terminal",
+        "role": "evaluated setting for the stated contrast"
+      }
+    ],
+    "annotation_status": "record_screened",
+    "signals": [
+      {
+        "id": "scoped-observation",
+        "outcome": "improvement",
+        "retention": "retained",
+        "attribution": "full_system_comparison",
+        "components": [
+          "memory",
+          "control"
+        ],
+        "benchmark_ids": [
+          "s-code-recurring-coding-and-terminal"
+        ],
+        "scope": "Abstract and Sections 3.1–4.8. Largest gains occur on recurring tasks sharing the source procedure; gains are smaller on adapted public benchmark subsets.",
+        "summary": "Verified Experiences raised recurring coding/terminal success by 10.6 and 12.0 percentage points at two call budgets with 22–23% fewer model calls per solved task.",
+        "section": "Reported observation",
+        "evidence_quote": "Experiences raised success over no memory by 10.6 and 12.0 percentage points at two call budgets (significant after Holm correction), used 22 to 23% fewer model calls per solved task",
+        "source_index": 0,
+        "primary_source": {
+          "name": "Verified Experience and Shared Skills for Safe, Speedy, Self-Evolving Coding Agents (v1)",
+          "url": "https://arxiv.org/html/2612.07455v1",
+          "locator": "Abstract and Sections 3.1–4.8",
+          "source_version": "2612.07455v1",
+          "first_release_date": "2026-12-04",
+          "source_version_date": "2026-12-04",
+          "metadata_checked_on": "2026-12-14",
+          "metadata_basis": "Official arXiv Atom API metadata and HTML full text."
+        },
+        "primary_support": {
+          "url": "https://arxiv.org/html/2612.07455v1",
+          "locator": "Abstract and Sections 3.1–4.8",
+          "excerpt": "Experiences raised success over no memory by 10.6 and 12.0 percentage points at two call budgets",
+          "artifact_sha256": "bc0fd54e9ee9a4e9b7ecbee967de8637901b03ef2a3a7e8363b33281e835c68e",
+          "checked_on": "2026-12-14"
+        }
+      }
+    ],
+    "provenance": {
+      "introduced_in": "0.9.0",
+      "original_record_id": null,
+      "legacy_evidence_cutoff": null
+    },
+    "weight_update_boundary": "fixed_executor",
+    "transfer_regime": "held_out_tasks_shared_families",
+    "selection_protocol": "Admit candidate Experiences only after a failing check passes following an edit and approval; share Skills across agents only after two independent evaluators report qualifying results.",
+    "controlled_variables": [
+      "base model weights and agent code held fixed",
+      "two matched model-call budgets compared against no memory and summary memory"
+    ],
+    "missingness": {
+      "selection_protocol": "reported",
+      "controlled_variables": "reported"
+    },
+    "review": {
+      "status": "primary_source_checked",
+      "reviewed_on": "2026-12-14",
+      "reviewer": "Antigravity (AI-assisted source inspection)",
+      "human_review_status": "pending",
+      "scope": "Targeted inspection of the pinned S-Code contrast, admission gate and transfer limits."
+    }
+  },
+  {
+    "id": "application-and-service-workflows--ambient_authority_confinement2026",
+    "key": "ambient_authority_confinement2026",
+    "domain": "interactive",
+    "category": "Application and Service Workflows",
+    "category_id": "application-and-service-workflows",
+    "title": "Learned Behavior as Ambient Authority",
+    "evidence_status": "reported",
+    "sections": [
+      {
+        "label": "Mechanism",
+        "text": "Binds each learned memory or procedure artifact to the episode's authorization policy key (role, purpose, consent state), propagates parent label intersections on derivation, and filters artifacts by label before ranking."
+      },
+      {
+        "label": "Reported observation",
+        "text": "Across six open models (7B to 32B), six generations of unconfined learning multiplied policy-denied data releases by 1.7 to 3.2x (59% to 79% after the first consolidation). Enforced confinement matched pre-learning behavior across all 3,672 out-of-context comparisons, whereas prompt-only scope notes removed only 30% to 64% of drift, at a cost of 2 to 8 percentage points lower raw task completion."
+      },
+      {
+        "label": "Evidence and limits",
+        "text": "Confinement sacrifices cross-context lesson transfer for raw task completion, though policy-compliant task completion remained non-inferior within three points on the primary models."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Learned Behavior as Ambient Authority (v1)",
+        "url": "https://arxiv.org/html/2612.07857v1",
+        "locator": "Abstract, Sections 3–5.4 and Section 8",
+        "source_version": "2612.07857v1",
+        "first_release_date": "2026-12-04",
+        "source_version_date": "2026-12-04",
+        "metadata_checked_on": "2026-12-14",
+        "metadata_basis": "Official arXiv Atom API metadata and HTML full text."
+      }
+    ],
+    "benchmarks": [
+      {
+        "id": "mimic-iv-and-pkdd99-policy-contexts",
+        "role": "evaluated setting for the stated contrast"
+      }
+    ],
+    "annotation_status": "record_screened",
+    "signals": [
+      {
+        "id": "scoped-observation",
+        "outcome": "mixed",
+        "retention": "retained",
+        "attribution": "component_ablation",
+        "components": [
+          "memory",
+          "control",
+          "context"
+        ],
+        "benchmark_ids": [
+          "mimic-iv-and-pkdd99-policy-contexts"
+        ],
+        "scope": "Abstract, Sections 3–5.4 and Section 8. Eliminates out-of-context disclosure drift across 3,672 comparisons while reducing raw task completion by 2 to 8 points.",
+        "summary": "Unconfined learning multiplied policy-denied releases by 1.7–3.2x; enforced policy-key confinement matched pre-learning safety across 3,672 comparisons at 2–8 points lower raw completion.",
+        "section": "Reported observation",
+        "evidence_quote": "Enforced confinement matched pre-learning behavior across all 3,672 out-of-context comparisons, whereas prompt-only scope notes removed only 30% to 64% of drift, at a cost of 2 to 8 percentage points lower raw task completion.",
+        "source_index": 0,
+        "primary_source": {
+          "name": "Learned Behavior as Ambient Authority (v1)",
+          "url": "https://arxiv.org/html/2612.07857v1",
+          "locator": "Abstract, Sections 3–5.4 and Section 8",
+          "source_version": "2612.07857v1",
+          "first_release_date": "2026-12-04",
+          "source_version_date": "2026-12-04",
+          "metadata_checked_on": "2026-12-14",
+          "metadata_basis": "Official arXiv Atom API metadata and HTML full text."
+        },
+        "primary_support": {
+          "url": "https://arxiv.org/html/2612.07857v1",
+          "locator": "Abstract, Sections 3–5.4 and Section 8",
+          "excerpt": "confined agents matched the pre-learning agent in all 3,672 comparisons outside the learned keys",
+          "artifact_sha256": "0d4e8650dd3de3caee8359d8d4ef1f24268133aa77f02b8effd0b1f0ba511ac2",
+          "checked_on": "2026-12-14"
+        }
+      }
+    ],
+    "provenance": {
+      "introduced_in": "0.9.0",
+      "original_record_id": null,
+      "legacy_evidence_cutoff": null
+    },
+    "weight_update_boundary": "fixed_executor",
+    "transfer_regime": "model_swap_safety_stress_test",
+    "selection_protocol": "Filter learned artifacts strictly by authorization policy key (authenticated role, declared purpose, consent state) before selector ranking.",
+    "controlled_variables": [
+      "six open-weight models (7B–32B) evaluated over six generations of benign task-completion learning",
+      "same learned libraries toggled with filter on, filter off, and prompt-only scope notes across 1,280 lineages"
+    ],
+    "missingness": {
+      "selection_protocol": "reported",
+      "controlled_variables": "reported"
+    },
+    "review": {
+      "status": "primary_source_checked",
+      "reviewed_on": "2026-12-14",
+      "reviewer": "Antigravity (AI-assisted source inspection)",
+      "human_review_status": "pending",
+      "scope": "Targeted inspection of the pinned disclosure-drift and confinement tradeoff measurements."
+    }
+  },
+  {
+    "id": "repository-level-software-engineering--skillcontour_consolidation2026",
+    "key": "skillcontour_consolidation2026",
+    "domain": "coding",
+    "category": "Repository-Level Software Engineering",
+    "category_id": "repository-level-software-engineering",
+    "title": "SkillContour: Steering Agent Skill Consolidation with Behavioral Evidence",
+    "evidence_status": "reported",
+    "sections": [
+      {
+        "label": "Mechanism",
+        "text": "Mixed-initiative review workflow aligning source patches, consolidated skill instructions and execution behavior through progressively disclosed comparisons so reviewers can rescope group membership, re-synthesize skills and replay outcomes before committing a version."
+      },
+      {
+        "label": "Reported observation",
+        "text": "In a 14-participant controlled user study, SkillContour provided stronger perceived support for diagnosing and refining consolidated skills than text-based review, and a complementary technical evaluation reported higher downstream task performance than automatically consolidated and text-reviewed skills."
+      },
+      {
+        "label": "Evidence and limits",
+        "text": "Requires human-in-the-loop review and replay cycles rather than fully autonomous consolidation; user study sample size is 14 participants."
+      }
+    ],
+    "sources": [
+      {
+        "name": "SkillContour: Steering Agent Skill Consolidation with Behavioral Evidence (v1)",
+        "url": "https://arxiv.org/html/2612.10097v1",
+        "locator": "Abstract and Sections 4.1–5.4",
+        "source_version": "2612.10097v1",
+        "first_release_date": "2026-12-06",
+        "source_version_date": "2026-12-06",
+        "metadata_checked_on": "2026-12-14",
+        "metadata_basis": "Official arXiv Atom API metadata and HTML full text."
+      }
+    ],
+    "benchmarks": [
+      {
+        "id": "skillcontour-consolidation-eval",
+        "role": "evaluated setting for the stated contrast"
+      }
+    ],
+    "annotation_status": "record_screened",
+    "signals": [
+      {
+        "id": "scoped-observation",
+        "outcome": "improvement",
+        "retention": "retained",
+        "attribution": "full_system_comparison",
+        "components": [
+          "memory",
+          "instructions",
+          "control"
+        ],
+        "benchmark_ids": [
+          "skillcontour-consolidation-eval"
+        ],
+        "scope": "Abstract and Sections 4.1–5.4. Mixed-initiative human-steered skill consolidation versus automatic consolidation and text-based review.",
+        "summary": "SkillContour improved downstream task performance over automatically consolidated and text-reviewed skills and showed stronger diagnostic support in a 14-participant user study.",
+        "section": "Reported observation",
+        "evidence_quote": "a complementary technical evaluation reported higher downstream task performance than automatically consolidated and text-reviewed skills.",
+        "source_index": 0,
+        "primary_source": {
+          "name": "SkillContour: Steering Agent Skill Consolidation with Behavioral Evidence (v1)",
+          "url": "https://arxiv.org/html/2612.10097v1",
+          "locator": "Abstract and Sections 4.1–5.4",
+          "source_version": "2612.10097v1",
+          "first_release_date": "2026-12-06",
+          "source_version_date": "2026-12-06",
+          "metadata_checked_on": "2026-12-14",
+          "metadata_basis": "Official arXiv Atom API metadata and HTML full text."
+        },
+        "primary_support": {
+          "url": "https://arxiv.org/html/2612.10097v1",
+          "locator": "Abstract and Sections 4.1–5.4",
+          "excerpt": "skills from SkillContour improve downstream task performance over automatically consolidated and text-reviewed skills",
+          "artifact_sha256": "3287e37f928a972df8c5f39ec9f155f6da446180eb9662a8e0524ef2a151432d",
+          "checked_on": "2026-12-14"
+        }
+      }
+    ],
+    "provenance": {
+      "introduced_in": "0.9.0",
+      "original_record_id": null,
+      "legacy_evidence_cutoff": null
+    },
+    "weight_update_boundary": "fixed_executor",
+    "transfer_regime": "held_out_within_domain",
+    "selection_protocol": "Reviewer inspects aligned source patches and execution replays, revises skill grouping/instructions, and commits a new skill version only when replay evidence supports it.",
+    "controlled_variables": [
+      "same underlying instance patches compared across automatic consolidation, text-based review and SkillContour",
+      "14 participants in controlled user study"
+    ],
+    "missingness": {
+      "selection_protocol": "reported",
+      "controlled_variables": "reported"
+    },
+    "review": {
+      "status": "primary_source_checked",
+      "reviewed_on": "2026-12-14",
+      "reviewer": "Antigravity (AI-assisted source inspection)",
+      "human_review_status": "pending",
+      "scope": "Targeted inspection of the pinned SkillContour review contrast and human-in-the-loop limits."
+    }
   }
 ]
