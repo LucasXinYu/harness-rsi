@@ -1,10 +1,10 @@
 {
   "searched_on": "2026-12-15",
-  "window_start": "2026-11-11",
+  "window_start": "2026-07-01",
   "window_end": "2026-12-15",
   "last_completed_standard_query_date": "2026-12-15",
-  "previous_release_log": "v0.9.0/search-log.json",
-  "scope": "Five broad arXiv Atom API queries covering November 11–December 15, 2026 (238 new CS/AI/CL/LG/SE/MA/RO candidates), plus reconciliation of three November 19 HF v0.9.0 evidence records and primary-source verification of ten new RSI/harness studies.",
+  "previous_release_log": "v0.10.0/search-log.json",
+  "scope": "Cross-domain arXiv expansion covering Robotics/Embodied AI, Vision/Multimodal, GUI/OS, Science/Finance/Multi-Agent, and General Harness Engineering & Safety Audits (272 new candidates screened; 45 added to living bibliography and 10 primary-source-checked studies added to Evidence Dataset v0.11.0).",
   "queries": [
     {
       "query": "(ti:harness OR abs:\"harness optimization\" OR abs:\"harness evolution\" OR abs:\"agent harness\") AND submittedDate:[202611110000 TO 202612152359]",

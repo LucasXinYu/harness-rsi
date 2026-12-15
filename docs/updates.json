@@ -17,6 +17,18 @@
   ],
   "releases": [
     {
+      "id": "literature-2026-12-15-cross-domain",
+      "date": "2026-12-15",
+      "kind": "website",
+      "title": "Cross-domain expansion (Robotics, GUI, Vision, Science, Finance, Audits) and Evidence Dataset v0.11.0",
+      "records": 95,
+      "changes": [
+        "Cross-domain arXiv expansion (272 candidates screened) adds 45 papers to the living bibliography (421 papers and 11 resources).",
+        "Evidence v0.11.0 adds 10 primary-source-checked cross-domain records (198 records, 165 works, 98 scoped signals, 113 primary checks), including X-Harness (Toward Agentic Robotics), Embodied-Harness, RoboEvo², GUI-HARVEST, Harness Tax, Seg-RSI, NovaHarness, MASH, Improving the Improver and Harness Sensitivity Audit.",
+        "All prior dataset versions (v0.1.0–v0.10.0) remain frozen."
+      ]
+    },
+    {
       "id": "literature-2026-12-15",
       "date": "2026-12-15",
       "kind": "website",

@@ -15903,5 +15903,1032 @@
       "human_review_status": "pending",
       "scope": "Targeted inspection of the pinned Robota-RSI contrast, protocol and limits."
     }
+  },
+  {
+    "id": "robot-manipulation--xharness_agentic_robotics2026",
+    "key": "xharness_agentic_robotics2026",
+    "domain": "interactive",
+    "category": "Robot Manipulation",
+    "category_id": "robot-manipulation",
+    "title": "Toward Agentic Robotics (X-Harness)",
+    "evidence_status": "reported",
+    "sections": [
+      {
+        "label": "Mechanism",
+        "text": "Modular policy harness (X-Harness) connecting VLM reasoning/perception and VLA/WAM control via structured policy code, manipulation tools, and test-time VLM invocation rules without updating model weights."
+      },
+      {
+        "label": "Reported observation",
+        "text": "Across over 470,000 rollouts spanning eight simulation benchmarks, six VLMs and 15 VLA/WAM checkpoints, X-Harness lifted base policies by up to +42.8 points across memory, reasoning and domain shifts without weight updates."
+      },
+      {
+        "label": "Evidence and limits",
+        "text": "Evaluated across eight simulation benchmarks; effective harness configurations depend jointly on VLM and VLA/WAM capabilities rather than a single static template."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Toward Agentic Robotics (X-Harness) (v1)",
+        "url": "https://arxiv.org/html/2611.34778v1",
+        "locator": "Abstract and Controlled Harness Studies",
+        "source_version": "2611.34778v1",
+        "first_release_date": "2026-11-25",
+        "source_version_date": "2026-11-25",
+        "metadata_checked_on": "2026-12-15",
+        "metadata_basis": "Official arXiv Atom API metadata and pinned HTML full text."
+      }
+    ],
+    "benchmarks": [
+      {
+        "id": "x-harness-8-robot-benchmarks",
+        "role": "evaluated setting for the stated contrast"
+      }
+    ],
+    "annotation_status": "record_screened",
+    "signals": [
+      {
+        "id": "scoped-observation",
+        "outcome": "improvement",
+        "retention": "retained",
+        "attribution": "component_ablation",
+        "components": [
+          "instructions",
+          "tools",
+          "control"
+        ],
+        "benchmark_ids": [
+          "x-harness-8-robot-benchmarks"
+        ],
+        "scope": "Abstract and Controlled Harness Studies. Evaluated across eight simulation benchmarks; effective harness configurations depend jointly on VLM and VLA/WAM capabilities rather than a single static template.",
+        "summary": "Across over 470,000 rollouts spanning eight simulation benchmarks, six VLMs and 15 VLA/WAM checkpoints, X-Harness lifted base policies by up to +42.8 points across memory, reasoning and domain shifts without weight updates.",
+        "section": "Reported observation",
+        "evidence_quote": "Across over 470,000 rollouts spanning eight simulation benchmarks, six VLMs and 15 VLA/WAM checkpoints, X-Harness lifted base policies by up to +42.8 points across memory, reasoning and domain shifts without weight updates.",
+        "source_index": 0,
+        "primary_source": {
+          "name": "Toward Agentic Robotics (X-Harness) (v1)",
+          "url": "https://arxiv.org/html/2611.34778v1",
+          "locator": "Abstract and Controlled Harness Studies",
+          "source_version": "2611.34778v1",
+          "first_release_date": "2026-11-25",
+          "source_version_date": "2026-11-25",
+          "metadata_checked_on": "2026-12-15",
+          "metadata_basis": "Official arXiv Atom API metadata and pinned HTML full text."
+        },
+        "primary_support": {
+          "url": "https://arxiv.org/html/2611.34778v1",
+          "locator": "Abstract and Controlled Harness Studies",
+          "excerpt": "lifting base policies up to +42.8 points across memory, reasoning, and domain shifts",
+          "artifact_sha256": "c7ec1e0c8efa4ac0120f2bc6a790a27e2d7c3aee1e2cf385e2848eee6563e2c5",
+          "checked_on": "2026-12-15"
+        }
+      }
+    ],
+    "provenance": {
+      "introduced_in": "0.11.0",
+      "original_record_id": null,
+      "legacy_evidence_cutoff": null
+    },
+    "weight_update_boundary": "fixed_executor",
+    "transfer_regime": "heldout_domains_development_selected_harnesses",
+    "selection_protocol": "Seven controlled studies evaluating policy-code structure, tool support and test-time VLM invocation across 470,000+ rollouts.",
+    "controlled_variables": [
+      "six VLMs and 15 VLA/WAM checkpoints with frozen weights",
+      "eight simulation benchmarks"
+    ],
+    "missingness": {
+      "selection_protocol": "reported",
+      "controlled_variables": "reported"
+    },
+    "review": {
+      "status": "primary_source_checked",
+      "reviewed_on": "2026-12-15",
+      "reviewer": "Antigravity (AI-assisted source inspection)",
+      "human_review_status": "pending",
+      "scope": "Targeted inspection of the pinned Toward Agentic Robotics (X-Harness) contrast, protocol and limits."
+    }
+  },
+  {
+    "id": "robot-manipulation--embodied_harness_manipulation2026",
+    "key": "embodied_harness_manipulation2026",
+    "domain": "interactive",
+    "category": "Robot Manipulation",
+    "category_id": "robot-manipulation",
+    "title": "Embodied-Harness",
+    "evidence_status": "reported",
+    "sections": [
+      {
+        "label": "Mechanism",
+        "text": "Dual-agent Actor–Reflector framework with Hierarchical Memory Architecture and Evidence-based Experience Reflection that refines robotic manipulation operational guidance across attempts without updating model weights."
+      },
+      {
+        "label": "Reported observation",
+        "text": "Embodied-Harness achieved 82.4% on RoboTwin 2.0, 76.7% on RoboSPA, and 94.4% on RMBench, and yielded a 96.7% average success rate across three real-world manipulation tasks."
+      },
+      {
+        "label": "Evidence and limits",
+        "text": "Real-world evaluation covers three manipulation tasks; relies on execution evidence and reflection quality without parameter updates."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Embodied-Harness (v1)",
+        "url": "https://arxiv.org/html/2611.27689v1",
+        "locator": "Abstract and Main Results",
+        "source_version": "2611.27689v1",
+        "first_release_date": "2026-11-20",
+        "source_version_date": "2026-11-20",
+        "metadata_checked_on": "2026-12-15",
+        "metadata_basis": "Official arXiv Atom API metadata and pinned HTML full text."
+      }
+    ],
+    "benchmarks": [
+      {
+        "id": "robotwin-2.0",
+        "role": "evaluated setting for the stated contrast"
+      }
+    ],
+    "annotation_status": "record_screened",
+    "signals": [
+      {
+        "id": "scoped-observation",
+        "outcome": "improvement",
+        "retention": "retained",
+        "attribution": "full_system_comparison",
+        "components": [
+          "memory",
+          "instructions",
+          "control"
+        ],
+        "benchmark_ids": [
+          "robotwin-2.0"
+        ],
+        "scope": "Abstract and Main Results. Real-world evaluation covers three manipulation tasks; relies on execution evidence and reflection quality without parameter updates.",
+        "summary": "Embodied-Harness achieved 82.4% on RoboTwin 2.0, 76.7% on RoboSPA, and 94.4% on RMBench, and yielded a 96.7% average success rate across three real-world manipulation tasks.",
+        "section": "Reported observation",
+        "evidence_quote": "Embodied-Harness achieved 82.4% on RoboTwin 2.0, 76.7% on RoboSPA, and 94.4% on RMBench, and yielded a 96.7% average success rate across three real-world manipulation tasks.",
+        "source_index": 0,
+        "primary_source": {
+          "name": "Embodied-Harness (v1)",
+          "url": "https://arxiv.org/html/2611.27689v1",
+          "locator": "Abstract and Main Results",
+          "source_version": "2611.27689v1",
+          "first_release_date": "2026-11-20",
+          "source_version_date": "2026-11-20",
+          "metadata_checked_on": "2026-12-15",
+          "metadata_basis": "Official arXiv Atom API metadata and pinned HTML full text."
+        },
+        "primary_support": {
+          "url": "https://arxiv.org/html/2611.27689v1",
+          "locator": "Abstract and Main Results",
+          "excerpt": "achieves success rates of 82.4%, 76.7%, and 94.4% on the three benchmarks, respectively",
+          "artifact_sha256": "89bd0f9865099c0738e0d9e2f07f111749bbbc30331e90901e4c447780ad9b4d",
+          "checked_on": "2026-12-15"
+        }
+      }
+    ],
+    "provenance": {
+      "introduced_in": "0.11.0",
+      "original_record_id": null,
+      "legacy_evidence_cutoff": null
+    },
+    "weight_update_boundary": "fixed_executor",
+    "transfer_regime": "within_benchmark_held_out_tasks",
+    "selection_protocol": "Actor executes via robot-control interface while Reflector converts interaction evidence into refined hierarchical operational guidance across successive attempts.",
+    "controlled_variables": [
+      "frozen VLM parameters",
+      "evaluated on RoboTwin 2.0, RoboSPA, RMBench and three real-world tasks"
+    ],
+    "missingness": {
+      "selection_protocol": "reported",
+      "controlled_variables": "reported"
+    },
+    "review": {
+      "status": "primary_source_checked",
+      "reviewed_on": "2026-12-15",
+      "reviewer": "Antigravity (AI-assisted source inspection)",
+      "human_review_status": "pending",
+      "scope": "Targeted inspection of the pinned Embodied-Harness contrast, protocol and limits."
+    }
+  },
+  {
+    "id": "robot-manipulation--roboevo2_coevolution2026",
+    "key": "roboevo2_coevolution2026",
+    "domain": "interactive",
+    "category": "Robot Manipulation",
+    "category_id": "robot-manipulation",
+    "title": "RoboEvo²",
+    "evidence_status": "reported",
+    "sections": [
+      {
+        "label": "Mechanism",
+        "text": "Closes a reciprocal Policy-to-Harness (P2H) and Harness-to-Policy (H2P) co-evolution loop: policy failures guide a coding agent to consolidate skills and routing strategies, while verified trajectories train the VLA policy via supervised learning and Counterfactual Preference Distillation (CPD)."
+      },
+      {
+        "label": "Reported observation",
+        "text": "Without additional human demonstrations, RoboEvo² improved LIBERO-PRO standalone success from 11.0% to 84.1% and hybrid success from 30.4% to 90.5%, achieved similar gains with lower agentic cost on RoboTwin C2R, and reached 95.0% hybrid success on the Unitree G1-D."
+      },
+      {
+        "label": "Evidence and limits",
+        "text": "Updates both VLA policy weights and executable harness iteratively, so gains reflect joint harness–policy co-evolution rather than frozen-weight harness edits alone."
+      }
+    ],
+    "sources": [
+      {
+        "name": "RoboEvo² (v1)",
+        "url": "https://arxiv.org/html/2611.34675v1",
+        "locator": "Abstract and Main Results",
+        "source_version": "2611.34675v1",
+        "first_release_date": "2026-11-25",
+        "source_version_date": "2026-11-25",
+        "metadata_checked_on": "2026-12-15",
+        "metadata_basis": "Official arXiv Atom API metadata and pinned HTML full text."
+      }
+    ],
+    "benchmarks": [
+      {
+        "id": "libero-pro",
+        "role": "evaluated setting for the stated contrast"
+      }
+    ],
+    "annotation_status": "record_screened",
+    "signals": [
+      {
+        "id": "scoped-observation",
+        "outcome": "improvement",
+        "retention": "retained",
+        "attribution": "full_system_comparison",
+        "components": [
+          "instructions",
+          "tools",
+          "memory",
+          "control"
+        ],
+        "benchmark_ids": [
+          "libero-pro"
+        ],
+        "scope": "Abstract and Main Results. Updates both VLA policy weights and executable harness iteratively, so gains reflect joint harness–policy co-evolution rather than frozen-weight harness edits alone.",
+        "summary": "Without additional human demonstrations, RoboEvo² improved LIBERO-PRO standalone success from 11.0% to 84.1% and hybrid success from 30.4% to 90.5%, achieved similar gains with lower agentic cost on RoboTwin C2R, and reached 95.0% hybrid success on the Unitree G1-D.",
+        "section": "Reported observation",
+        "evidence_quote": "Without additional human demonstrations, RoboEvo² improved LIBERO-PRO standalone success from 11.0% to 84.1% and hybrid success from 30.4% to 90.5%, achieved similar gains with lower agentic cost on RoboTwin C2R, and reached 95.0% hybrid success on the Unitree G1-D.",
+        "source_index": 0,
+        "primary_source": {
+          "name": "RoboEvo² (v1)",
+          "url": "https://arxiv.org/html/2611.34675v1",
+          "locator": "Abstract and Main Results",
+          "source_version": "2611.34675v1",
+          "first_release_date": "2026-11-25",
+          "source_version_date": "2026-11-25",
+          "metadata_checked_on": "2026-12-15",
+          "metadata_basis": "Official arXiv Atom API metadata and pinned HTML full text."
+        },
+        "primary_support": {
+          "url": "https://arxiv.org/html/2611.34675v1",
+          "locator": "Abstract and Main Results",
+          "excerpt": "improves standalone success from 11.0% to 84.1% and hybrid success from 30.4% to 90.5% on LIBERO-PRO",
+          "artifact_sha256": "ee8b1ff423b283896bfcea5a4b20b448c3f5ac97c44d65bc15ab11ae2957d8b9",
+          "checked_on": "2026-12-15"
+        }
+      }
+    ],
+    "provenance": {
+      "introduced_in": "0.11.0",
+      "original_record_id": null,
+      "legacy_evidence_cutoff": null
+    },
+    "weight_update_boundary": "executor_weights_trained",
+    "transfer_regime": "coadapted_policy_and_harness_with_frozen_policy_ablations",
+    "selection_protocol": "Alternate P2H search over Code, Code+ICL and Code+Policy routes with H2P supervised fine-tuning and Counterfactual Preference Distillation on verified trajectories.",
+    "controlled_variables": [
+      "zero additional human demonstrations",
+      "compared against base standalone and hybrid policies on LIBERO-PRO, RoboTwin C2R and Unitree G1-D"
+    ],
+    "missingness": {
+      "selection_protocol": "reported",
+      "controlled_variables": "reported"
+    },
+    "review": {
+      "status": "primary_source_checked",
+      "reviewed_on": "2026-12-15",
+      "reviewer": "Antigravity (AI-assisted source inspection)",
+      "human_review_status": "pending",
+      "scope": "Targeted inspection of the pinned RoboEvo² contrast, protocol and limits."
+    }
+  },
+  {
+    "id": "browser-mediated-interaction--gui_harvest_harness2026",
+    "key": "gui_harvest_harness2026",
+    "domain": "interactive",
+    "category": "Browser-Mediated Interaction",
+    "category_id": "browser-mediated-interaction",
+    "title": "GUI-HARVEST",
+    "evidence_status": "reported",
+    "sections": [
+      {
+        "label": "Mechanism",
+        "text": "Aligns GUI model outputs and executed actions with before/after screenshots, analyzes repeated task runs jointly to isolate behavioral differences, and maps recurring failure patterns to bounded source-code harness edits verified through repeated execution with frozen backbones."
+      },
+      {
+        "label": "Reported observation",
+        "text": "On OSWorld-Verified, Qwen3-VL-32B-Instruct gained 12.33 points on the full suite; frozen-harness transfer improved GPT-5 by 13.87 percentage points on WindowsAgentArena at 50 steps without further optimization, outperforming Self-Harness and Meta-Harness."
+      },
+      {
+        "label": "Evidence and limits",
+        "text": "Requires repeated executions per task to account for GUI environment variability during diagnosis and validation."
+      }
+    ],
+    "sources": [
+      {
+        "name": "GUI-HARVEST (v1)",
+        "url": "https://arxiv.org/html/2610.00948v1",
+        "locator": "Abstract and Main Results",
+        "source_version": "2610.00948v1",
+        "first_release_date": "2026-10-01",
+        "source_version_date": "2026-10-01",
+        "metadata_checked_on": "2026-12-15",
+        "metadata_basis": "Official arXiv Atom API metadata and pinned HTML full text."
+      }
+    ],
+    "benchmarks": [
+      {
+        "id": "osworld-verified",
+        "role": "evaluated setting for the stated contrast"
+      }
+    ],
+    "annotation_status": "record_screened",
+    "signals": [
+      {
+        "id": "scoped-observation",
+        "outcome": "improvement",
+        "retention": "retained",
+        "attribution": "full_system_comparison",
+        "components": [
+          "control",
+          "instructions",
+          "context"
+        ],
+        "benchmark_ids": [
+          "osworld-verified"
+        ],
+        "scope": "Abstract and Main Results. Requires repeated executions per task to account for GUI environment variability during diagnosis and validation.",
+        "summary": "On OSWorld-Verified, Qwen3-VL-32B-Instruct gained 12.33 points on the full suite; frozen-harness transfer improved GPT-5 by 13.87 percentage points on WindowsAgentArena at 50 steps without further optimization, outperforming Self-Harness and Meta-Harness.",
+        "section": "Reported observation",
+        "evidence_quote": "On OSWorld-Verified, Qwen3-VL-32B-Instruct gained 12.33 points on the full suite; frozen-harness transfer improved GPT-5 by 13.87 percentage points on WindowsAgentArena at 50 steps without further optimization, outperforming Self-Harness and Meta-Harness.",
+        "source_index": 0,
+        "primary_source": {
+          "name": "GUI-HARVEST (v1)",
+          "url": "https://arxiv.org/html/2610.00948v1",
+          "locator": "Abstract and Main Results",
+          "source_version": "2610.00948v1",
+          "first_release_date": "2026-10-01",
+          "source_version_date": "2026-10-01",
+          "metadata_checked_on": "2026-12-15",
+          "metadata_basis": "Official arXiv Atom API metadata and pinned HTML full text."
+        },
+        "primary_support": {
+          "url": "https://arxiv.org/html/2610.00948v1",
+          "locator": "Abstract and Main Results",
+          "excerpt": "Frozen-harness transfer improves GPT-5 by 13.87 percentage points on WindowsAgentArena at 50 steps",
+          "artifact_sha256": "0bdd44bb418e4086136a7ee1341787d7df20435da89c0dd3939052c127781120",
+          "checked_on": "2026-12-15"
+        }
+      }
+    ],
+    "provenance": {
+      "introduced_in": "0.11.0",
+      "original_record_id": null,
+      "legacy_evidence_cutoff": null
+    },
+    "weight_update_boundary": "fixed_executor",
+    "transfer_regime": "unchanged_cross_benchmark",
+    "selection_protocol": "Record pre-evaluation behavioral predictions for bounded source-code edits and verify both behavioral effects and task scores across repeated executions.",
+    "controlled_variables": [
+      "frozen backbone models across six open and proprietary VLMs",
+      "same backbone and initial harness compared against Self-Harness and Meta-Harness"
+    ],
+    "missingness": {
+      "selection_protocol": "reported",
+      "controlled_variables": "reported"
+    },
+    "review": {
+      "status": "primary_source_checked",
+      "reviewed_on": "2026-12-15",
+      "reviewer": "Antigravity (AI-assisted source inspection)",
+      "human_review_status": "pending",
+      "scope": "Targeted inspection of the pinned GUI-HARVEST contrast, protocol and limits."
+    }
+  },
+  {
+    "id": "browser-mediated-interaction--harness_tax_gui2026",
+    "key": "harness_tax_gui2026",
+    "domain": "interactive",
+    "category": "Browser-Mediated Interaction",
+    "category_id": "browser-mediated-interaction",
+    "title": "Harness Tax for GUI Agents",
+    "evidence_status": "reported",
+    "sections": [
+      {
+        "label": "Mechanism",
+        "text": "Evaluates cross-harness sensitivity via Harness² (126 configurable harness combinations across action interfaces, output protocols, and observation-history representations) and summarizes mean performance and cross-harness variability with the Harness Index (HI)."
+      },
+      {
+        "label": "Reported observation",
+        "text": "Across eight open-weight and closed-source models, switching a fixed model across harnesses caused substantial degradation ('Harness Tax'); on 55 fixed tasks, changing only the action interface shifted scores by over 50 percentage points in opposite directions for two models, reversing their ranking."
+      },
+      {
+        "label": "Evidence and limits",
+        "text": "Action-interface reversal comparison is an exploratory study on 55 fixed tasks; history compression generally lowered mean scores."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Harness Tax for GUI Agents (v1)",
+        "url": "https://arxiv.org/html/2611.36377v1",
+        "locator": "Abstract and Harness² Evaluation",
+        "source_version": "2611.36377v1",
+        "first_release_date": "2026-11-26",
+        "source_version_date": "2026-11-26",
+        "metadata_checked_on": "2026-12-15",
+        "metadata_basis": "Official arXiv Atom API metadata and pinned HTML full text."
+      }
+    ],
+    "benchmarks": [
+      {
+        "id": "harness2-gui-suite",
+        "role": "evaluated setting for the stated contrast"
+      }
+    ],
+    "annotation_status": "record_screened",
+    "signals": [
+      {
+        "id": "scoped-observation",
+        "outcome": "regression",
+        "retention": "not_assessed",
+        "attribution": "component_ablation",
+        "components": [
+          "tools",
+          "context",
+          "control"
+        ],
+        "benchmark_ids": [
+          "harness2-gui-suite"
+        ],
+        "scope": "Abstract and Harness² Evaluation. Action-interface reversal comparison is an exploratory study on 55 fixed tasks; history compression generally lowered mean scores.",
+        "summary": "Across eight open-weight and closed-source models, switching a fixed model across harnesses caused substantial degradation ('Harness Tax'); on 55 fixed tasks, changing only the action interface shifted scores by over 50 percentage points in opposite directions for two models, reversing their ranking.",
+        "section": "Reported observation",
+        "evidence_quote": "Across eight open-weight and closed-source models, switching a fixed model across harnesses caused substantial degradation ('Harness Tax'); on 55 fixed tasks, changing only the action interface shifted scores by over 50 percentage points in opposite directions for two models, reversing their ranking.",
+        "source_index": 0,
+        "primary_source": {
+          "name": "Harness Tax for GUI Agents (v1)",
+          "url": "https://arxiv.org/html/2611.36377v1",
+          "locator": "Abstract and Harness² Evaluation",
+          "source_version": "2611.36377v1",
+          "first_release_date": "2026-11-26",
+          "source_version_date": "2026-11-26",
+          "metadata_checked_on": "2026-12-15",
+          "metadata_basis": "Official arXiv Atom API metadata and pinned HTML full text."
+        },
+        "primary_support": {
+          "url": "https://arxiv.org/html/2611.36377v1",
+          "locator": "Abstract and Harness² Evaluation",
+          "excerpt": "changing only the action interface produces score shifts exceeding 50 percentage points in opposite directions for two models",
+          "artifact_sha256": "907a1518d46755f132996d05cc8bd5b11162d12fcb0474300bef82f027359b71",
+          "checked_on": "2026-12-15"
+        }
+      }
+    ],
+    "provenance": {
+      "introduced_in": "0.11.0",
+      "original_record_id": null,
+      "legacy_evidence_cutoff": null
+    },
+    "weight_update_boundary": "fixed_executor",
+    "transfer_regime": "held_out_harnesses",
+    "selection_protocol": "Systematically vary action interfaces, output protocols, and observation-history representations across 126 harness configurations for fixed models.",
+    "controlled_variables": [
+      "eight open and closed models evaluated on fixed task sets with single-axis interface changes"
+    ],
+    "missingness": {
+      "selection_protocol": "reported",
+      "controlled_variables": "reported"
+    },
+    "review": {
+      "status": "primary_source_checked",
+      "reviewed_on": "2026-12-15",
+      "reviewer": "Antigravity (AI-assisted source inspection)",
+      "human_review_status": "pending",
+      "scope": "Targeted inspection of the pinned Harness Tax for GUI Agents contrast, protocol and limits."
+    }
+  },
+  {
+    "id": "image-perception-and-question-answering--seg_rsi_coevolution2026",
+    "key": "seg_rsi_coevolution2026",
+    "domain": "visual",
+    "category": "Image Perception and Question Answering",
+    "category_id": "image-perception-and-question-answering",
+    "title": "Seg-RSI",
+    "evidence_status": "reported",
+    "sections": [
+      {
+        "label": "Mechanism",
+        "text": "Recursive Harness–Tool Co-Evolution that keeps the VLM frozen while alternating Experience-Guided Harness Evolution (revising executable tool-use harness from trajectories) and Agent-Conditioned Tool Evolution (training the segmentation tool on evolved-agent prompts and ground truth)."
+      },
+      {
+        "label": "Reported observation",
+        "text": "Evolved on ReasonSeg, Seg-RSI achieved average gains of 4.77 percentage points in cIoU and 2.19 in gIoU across four reasoning segmentation benchmarks, improving both metrics on all four, with generalization to medical OOD benchmarks."
+      },
+      {
+        "label": "Evidence and limits",
+        "text": "Trains the downstream segmentation tool (auxiliary model weights) using ground-truth supervision alongside frozen-VLM harness edits."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Seg-RSI (v1)",
+        "url": "https://arxiv.org/html/2612.05647v1",
+        "locator": "Abstract and Main Results",
+        "source_version": "2612.05647v1",
+        "first_release_date": "2026-12-03",
+        "source_version_date": "2026-12-03",
+        "metadata_checked_on": "2026-12-15",
+        "metadata_basis": "Official arXiv Atom API metadata and pinned HTML full text."
+      }
+    ],
+    "benchmarks": [
+      {
+        "id": "reasonseg",
+        "role": "evaluated setting for the stated contrast"
+      }
+    ],
+    "annotation_status": "record_screened",
+    "signals": [
+      {
+        "id": "scoped-observation",
+        "outcome": "improvement",
+        "retention": "retained",
+        "attribution": "full_system_comparison",
+        "components": [
+          "tools",
+          "control",
+          "instructions"
+        ],
+        "benchmark_ids": [
+          "reasonseg"
+        ],
+        "scope": "Abstract and Main Results. Trains the downstream segmentation tool (auxiliary model weights) using ground-truth supervision alongside frozen-VLM harness edits.",
+        "summary": "Evolved on ReasonSeg, Seg-RSI achieved average gains of 4.77 percentage points in cIoU and 2.19 in gIoU across four reasoning segmentation benchmarks, improving both metrics on all four, with generalization to medical OOD benchmarks.",
+        "section": "Reported observation",
+        "evidence_quote": "Evolved on ReasonSeg, Seg-RSI achieved average gains of 4.77 percentage points in cIoU and 2.19 in gIoU across four reasoning segmentation benchmarks, improving both metrics on all four, with generalization to medical OOD benchmarks.",
+        "source_index": 0,
+        "primary_source": {
+          "name": "Seg-RSI (v1)",
+          "url": "https://arxiv.org/html/2612.05647v1",
+          "locator": "Abstract and Main Results",
+          "source_version": "2612.05647v1",
+          "first_release_date": "2026-12-03",
+          "source_version_date": "2026-12-03",
+          "metadata_checked_on": "2026-12-15",
+          "metadata_basis": "Official arXiv Atom API metadata and pinned HTML full text."
+        },
+        "primary_support": {
+          "url": "https://arxiv.org/html/2612.05647v1",
+          "locator": "Abstract and Main Results",
+          "excerpt": "achieves average gains of 4.77 percentage points in cIoU and 2.19 in gIoU across four reasoning segmentation benchmarks",
+          "artifact_sha256": "b11704bb23094d018864118c3663065be72ab575ce2f660dc575890f1182f888",
+          "checked_on": "2026-12-15"
+        }
+      }
+    ],
+    "provenance": {
+      "introduced_in": "0.11.0",
+      "original_record_id": null,
+      "legacy_evidence_cutoff": null
+    },
+    "weight_update_boundary": "auxiliary_weights_trained",
+    "transfer_regime": "unchanged_cross_benchmark",
+    "selection_protocol": "Alternate trajectory-grounded executable harness edits with supervised segmentation-tool updates conditioned on evolved agent prompts.",
+    "controlled_variables": [
+      "frozen underlying VLM",
+      "evaluated across four reasoning segmentation benchmarks and medical OOD benchmarks"
+    ],
+    "missingness": {
+      "selection_protocol": "reported",
+      "controlled_variables": "reported"
+    },
+    "review": {
+      "status": "primary_source_checked",
+      "reviewed_on": "2026-12-15",
+      "reviewer": "Antigravity (AI-assisted source inspection)",
+      "human_review_status": "pending",
+      "scope": "Targeted inspection of the pinned Seg-RSI contrast, protocol and limits."
+    }
+  },
+  {
+    "id": "qa-over-supplied-records--novaharness_finance_rsi2026",
+    "key": "novaharness_finance_rsi2026",
+    "domain": "reasoning",
+    "category": "QA over Supplied Records",
+    "category_id": "qa-over-supplied-records",
+    "title": "NovaHarness",
+    "evidence_status": "reported",
+    "sections": [
+      {
+        "label": "Mechanism",
+        "text": "Contrasts high- and low-scoring runs of the same high-variance financial task along an evidence chain to diagnose harness failures, then tests K candidate edits jointly in a balanced randomized on/off pool to cut evaluation runs from O(K) to O(1)."
+      },
+      {
+        "label": "Reported observation",
+        "text": "Evolved on FrontierFinance, FinFIRST and Hedge-Bench, NovaHarness outperformed Self-Harness by 13.4% on average, surpassed hand-engineered Finance Agent v2 on all three benchmarks, and decided eight changes in 62.2% less time than one-by-one testing."
+      },
+      {
+        "label": "Evidence and limits",
+        "text": "Financial tasks exhibit high run-to-run score variance (10-point SD) and up to 9.24x token variance; randomized pooling assumes additive/separable main effects across toggled edits."
+      }
+    ],
+    "sources": [
+      {
+        "name": "NovaHarness (v1)",
+        "url": "https://arxiv.org/html/2612.07186v1",
+        "locator": "Abstract and Main Results",
+        "source_version": "2612.07186v1",
+        "first_release_date": "2026-12-04",
+        "source_version_date": "2026-12-04",
+        "metadata_checked_on": "2026-12-15",
+        "metadata_basis": "Official arXiv Atom API metadata and pinned HTML full text."
+      }
+    ],
+    "benchmarks": [
+      {
+        "id": "frontierfinance",
+        "role": "evaluated setting for the stated contrast"
+      }
+    ],
+    "annotation_status": "record_screened",
+    "signals": [
+      {
+        "id": "scoped-observation",
+        "outcome": "improvement",
+        "retention": "retained",
+        "attribution": "full_system_comparison",
+        "components": [
+          "control",
+          "instructions",
+          "tools"
+        ],
+        "benchmark_ids": [
+          "frontierfinance"
+        ],
+        "scope": "Abstract and Main Results. Financial tasks exhibit high run-to-run score variance (10-point SD) and up to 9.24x token variance; randomized pooling assumes additive/separable main effects across toggled edits.",
+        "summary": "Evolved on FrontierFinance, FinFIRST and Hedge-Bench, NovaHarness outperformed Self-Harness by 13.4% on average, surpassed hand-engineered Finance Agent v2 on all three benchmarks, and decided eight changes in 62.2% less time than one-by-one testing.",
+        "section": "Reported observation",
+        "evidence_quote": "Evolved on FrontierFinance, FinFIRST and Hedge-Bench, NovaHarness outperformed Self-Harness by 13.4% on average, surpassed hand-engineered Finance Agent v2 on all three benchmarks, and decided eight changes in 62.2% less time than one-by-one testing.",
+        "source_index": 0,
+        "primary_source": {
+          "name": "NovaHarness (v1)",
+          "url": "https://arxiv.org/html/2612.07186v1",
+          "locator": "Abstract and Main Results",
+          "source_version": "2612.07186v1",
+          "first_release_date": "2026-12-04",
+          "source_version_date": "2026-12-04",
+          "metadata_checked_on": "2026-12-15",
+          "metadata_basis": "Official arXiv Atom API metadata and pinned HTML full text."
+        },
+        "primary_support": {
+          "url": "https://arxiv.org/html/2612.07186v1",
+          "locator": "Abstract and Main Results",
+          "excerpt": "NovaHarness outperforms Self-Harness by 13.4% on average and surpasses the hand-engineered Finance Agent v2 on all three benchmarks",
+          "artifact_sha256": "62438f3a37be4ce63aabd09e69af05037787dd2ffd865320d6fb9068442b1e5d",
+          "checked_on": "2026-12-15"
+        }
+      }
+    ],
+    "provenance": {
+      "introduced_in": "0.11.0",
+      "original_record_id": null,
+      "legacy_evidence_cutoff": null
+    },
+    "weight_update_boundary": "fixed_executor",
+    "transfer_regime": "within_benchmark_held_out_tasks",
+    "selection_protocol": "Contrast high- vs low-scoring repeated trajectories for failure diagnosis and evaluate candidate harness edits via per-task balanced randomized on/off pooling.",
+    "controlled_variables": [
+      "compared against Self-Harness and hand-engineered Finance Agent v2 across FrontierFinance, FinFIRST and Hedge-Bench"
+    ],
+    "missingness": {
+      "selection_protocol": "reported",
+      "controlled_variables": "reported"
+    },
+    "review": {
+      "status": "primary_source_checked",
+      "reviewed_on": "2026-12-15",
+      "reviewer": "Antigravity (AI-assisted source inspection)",
+      "human_review_status": "pending",
+      "scope": "Targeted inspection of the pinned NovaHarness contrast, protocol and limits."
+    }
+  },
+  {
+    "id": "multi-domain-agent-evaluation--mash_multiagent_harness2026",
+    "key": "mash_multiagent_harness2026",
+    "domain": "cross_domain",
+    "category": "Multi-Domain Agent Evaluation",
+    "category_id": "multi-domain-agent-evaluation",
+    "title": "MASH (Multi-Agent Harness Optimization)",
+    "evidence_status": "reported",
+    "sections": [
+      {
+        "label": "Mechanism",
+        "text": "Optimizes multi-agent system harnesses across node (individual execution), edge (inter-agent collaboration), and graph (group coordination) levels by tracing propagated symptoms to shared information gaps and filtering cross-level constraints with progressive quality checks."
+      },
+      {
+        "label": "Reported observation",
+        "text": "Across four benchmarks and four MAS topologies, MASH consistently outperformed evaluated baselines while mitigating failure-diagnosis duplication and constraint candidate explosion."
+      },
+      {
+        "label": "Evidence and limits",
+        "text": "Evaluated across four benchmarks and four MAS topologies; abstract does not report a single aggregate delta across all topologies."
+      }
+    ],
+    "sources": [
+      {
+        "name": "MASH (Multi-Agent Harness Optimization) (v1)",
+        "url": "https://arxiv.org/html/2611.38998v1",
+        "locator": "Abstract and Main Results",
+        "source_version": "2611.38998v1",
+        "first_release_date": "2026-11-28",
+        "source_version_date": "2026-11-28",
+        "metadata_checked_on": "2026-12-15",
+        "metadata_basis": "Official arXiv Atom API metadata and pinned HTML full text."
+      }
+    ],
+    "benchmarks": [
+      {
+        "id": "mash-four-mas-benchmarks",
+        "role": "evaluated setting for the stated contrast"
+      }
+    ],
+    "annotation_status": "record_screened",
+    "signals": [
+      {
+        "id": "scoped-observation",
+        "outcome": "improvement",
+        "retention": "retained",
+        "attribution": "full_system_comparison",
+        "components": [
+          "control",
+          "instructions",
+          "context"
+        ],
+        "benchmark_ids": [
+          "mash-four-mas-benchmarks"
+        ],
+        "scope": "Abstract and Main Results. Evaluated across four benchmarks and four MAS topologies; abstract does not report a single aggregate delta across all topologies.",
+        "summary": "Across four benchmarks and four MAS topologies, MASH consistently outperformed evaluated baselines while mitigating failure-diagnosis duplication and constraint candidate explosion.",
+        "section": "Reported observation",
+        "evidence_quote": "Across four benchmarks and four MAS topologies, MASH consistently outperformed evaluated baselines while mitigating failure-diagnosis duplication and constraint candidate explosion.",
+        "source_index": 0,
+        "primary_source": {
+          "name": "MASH (Multi-Agent Harness Optimization) (v1)",
+          "url": "https://arxiv.org/html/2611.38998v1",
+          "locator": "Abstract and Main Results",
+          "source_version": "2611.38998v1",
+          "first_release_date": "2026-11-28",
+          "source_version_date": "2026-11-28",
+          "metadata_checked_on": "2026-12-15",
+          "metadata_basis": "Official arXiv Atom API metadata and pinned HTML full text."
+        },
+        "primary_support": {
+          "url": "https://arxiv.org/html/2611.38998v1",
+          "locator": "Abstract and Main Results",
+          "excerpt": "Experiments across four benchmarks and four MAS topologies demonstrate that MASH consistently outperforms the evaluated baselines",
+          "artifact_sha256": "c1e483fd078ad05a35489e9a55b474d22a0e4cf61536fd53406d653d734ecc7e",
+          "checked_on": "2026-12-15"
+        }
+      }
+    ],
+    "provenance": {
+      "introduced_in": "0.11.0",
+      "original_record_id": null,
+      "legacy_evidence_cutoff": null
+    },
+    "weight_update_boundary": "fixed_executor",
+    "transfer_regime": "within_benchmark_held_out_tasks",
+    "selection_protocol": "Trace propagated failures to shared information gaps, synthesize coordinated node/edge/graph constraints, and filter candidates via progressively costlier checks.",
+    "controlled_variables": [
+      "four benchmarks and four MAS topologies compared against manual and single-level automatic harness baselines"
+    ],
+    "missingness": {
+      "selection_protocol": "reported",
+      "controlled_variables": "reported"
+    },
+    "review": {
+      "status": "primary_source_checked",
+      "reviewed_on": "2026-12-15",
+      "reviewer": "Antigravity (AI-assisted source inspection)",
+      "human_review_status": "pending",
+      "scope": "Targeted inspection of the pinned MASH (Multi-Agent Harness Optimization) contrast, protocol and limits."
+    }
+  },
+  {
+    "id": "open-web-information-seeking--improving_the_improver_search2026",
+    "key": "improving_the_improver_search2026",
+    "domain": "reasoning",
+    "category": "Open-Web Information Seeking",
+    "category_id": "open-web-information-seeking",
+    "title": "Improving the Improver (Web Search RHI)",
+    "evidence_status": "reported",
+    "sections": [
+      {
+        "label": "Mechanism",
+        "text": "Autonomous creator–executor co-evolution for web search agents sharing a fixed base model, evaluated via a generation-wise protocol that tests each generation's creator on identical harness-improvement conditions."
+      },
+      {
+        "label": "Reported observation",
+        "text": "Across three web search benchmarks and three base models, evolved creators could surpass the initial creator, but gains fluctuated across generations rather than accumulating, whether continued creator evolution helped was task-dependent, and executor gains did not accelerate."
+      },
+      {
+        "label": "Evidence and limits",
+        "text": "Evaluated on three web search benchmarks and three base models; first-versus-last comparisons alone mask non-monotonic generation-wise fluctuations."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Improving the Improver (Web Search RHI) (v1)",
+        "url": "https://arxiv.org/html/2612.14010v1",
+        "locator": "Abstract and Generation-Wise Evaluation",
+        "source_version": "2612.14010v1",
+        "first_release_date": "2026-12-08",
+        "source_version_date": "2026-12-08",
+        "metadata_checked_on": "2026-12-15",
+        "metadata_basis": "Official arXiv Atom API metadata and pinned HTML full text."
+      }
+    ],
+    "benchmarks": [
+      {
+        "id": "web-search-rhi-3-benchmarks",
+        "role": "evaluated setting for the stated contrast"
+      }
+    ],
+    "annotation_status": "record_screened",
+    "signals": [
+      {
+        "id": "scoped-observation",
+        "outcome": "mixed",
+        "retention": "retained",
+        "attribution": "component_ablation",
+        "components": [
+          "instructions",
+          "control"
+        ],
+        "benchmark_ids": [
+          "web-search-rhi-3-benchmarks"
+        ],
+        "scope": "Abstract and Generation-Wise Evaluation. Evaluated on three web search benchmarks and three base models; first-versus-last comparisons alone mask non-monotonic generation-wise fluctuations.",
+        "summary": "Across three web search benchmarks and three base models, evolved creators could surpass the initial creator, but gains fluctuated across generations rather than accumulating, whether continued creator evolution helped was task-dependent, and executor gains did not accelerate.",
+        "section": "Reported observation",
+        "evidence_quote": "Across three web search benchmarks and three base models, evolved creators could surpass the initial creator, but gains fluctuated across generations rather than accumulating, whether continued creator evolution helped was task-dependent, and executor gains did not accelerate.",
+        "source_index": 0,
+        "primary_source": {
+          "name": "Improving the Improver (Web Search RHI) (v1)",
+          "url": "https://arxiv.org/html/2612.14010v1",
+          "locator": "Abstract and Generation-Wise Evaluation",
+          "source_version": "2612.14010v1",
+          "first_release_date": "2026-12-08",
+          "source_version_date": "2026-12-08",
+          "metadata_checked_on": "2026-12-15",
+          "metadata_basis": "Official arXiv Atom API metadata and pinned HTML full text."
+        },
+        "primary_support": {
+          "url": "https://arxiv.org/html/2612.14010v1",
+          "locator": "Abstract and Generation-Wise Evaluation",
+          "excerpt": "evolved creators can surpass the initial creator, but their gains fluctuate across generations rather than accumulating",
+          "artifact_sha256": "53e34ea08a8ee1f0bdab892bd90ee601bf6037ea41c9b8affb0a6f4bd6575469",
+          "checked_on": "2026-12-15"
+        }
+      }
+    ],
+    "provenance": {
+      "introduced_in": "0.11.0",
+      "original_record_id": null,
+      "legacy_evidence_cutoff": null
+    },
+    "weight_update_boundary": "fixed_executor",
+    "transfer_regime": "within_model_paired_ablation",
+    "selection_protocol": "Measure each generation's creator capability under identical starting conditions alongside fixed-creator optimization controls.",
+    "controlled_variables": [
+      "shared fixed base model across creator and executor",
+      "three web search benchmarks and three base models"
+    ],
+    "missingness": {
+      "selection_protocol": "reported",
+      "controlled_variables": "reported"
+    },
+    "review": {
+      "status": "primary_source_checked",
+      "reviewed_on": "2026-12-15",
+      "reviewer": "Antigravity (AI-assisted source inspection)",
+      "human_review_status": "pending",
+      "scope": "Targeted inspection of the pinned Improving the Improver (Web Search RHI) contrast, protocol and limits."
+    }
+  },
+  {
+    "id": "multi-domain-agent-evaluation--harness_sensitivity_audit2026",
+    "key": "harness_sensitivity_audit2026",
+    "domain": "cross_domain",
+    "category": "Multi-Domain Agent Evaluation",
+    "category_id": "multi-domain-agent-evaluation",
+    "title": "Harness Sensitivity Audit (HSA)",
+    "evidence_status": "reported",
+    "sections": [
+      {
+        "label": "Mechanism",
+        "text": "Single-axis audit protocol testing 19 harness changes across seven categories alongside four behavioral indicators (tool route, grounding, verification, recovery), counting a change only when TSR shifts beyond unchanged-harness reruns."
+      },
+      {
+        "label": "Reported observation",
+        "text": "On SOP-Bench across 11 models from five families, 30 look-alike tools lowered TSR by up to 9pp (24pp when shuffled in), agents fabricated unknown fields in 94–100% of runs, and a short re-query rule recovered 57–70% of success lost to transient empty results (beyond noise in 2/3 models), while an abstain option cut confident wrong answers at a clean-run cost."
+      },
+      {
+        "label": "Evidence and limits",
+        "text": "Effect sizes differ substantially by model and task across SOP-Bench, four additional benchmarks and tau^2-bench."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Harness Sensitivity Audit (HSA) (v1)",
+        "url": "https://arxiv.org/html/2612.06911v1",
+        "locator": "Abstract and SOP-Bench Audit",
+        "source_version": "2612.06911v1",
+        "first_release_date": "2026-12-04",
+        "source_version_date": "2026-12-04",
+        "metadata_checked_on": "2026-12-15",
+        "metadata_basis": "Official arXiv Atom API metadata and pinned HTML full text."
+      }
+    ],
+    "benchmarks": [
+      {
+        "id": "sop-bench",
+        "role": "evaluated setting for the stated contrast"
+      }
+    ],
+    "annotation_status": "record_screened",
+    "signals": [
+      {
+        "id": "scoped-observation",
+        "outcome": "mixed",
+        "retention": "not_assessed",
+        "attribution": "component_ablation",
+        "components": [
+          "tools",
+          "control",
+          "instructions"
+        ],
+        "benchmark_ids": [
+          "sop-bench"
+        ],
+        "scope": "Abstract and SOP-Bench Audit. Effect sizes differ substantially by model and task across SOP-Bench, four additional benchmarks and tau^2-bench.",
+        "summary": "On SOP-Bench across 11 models from five families, 30 look-alike tools lowered TSR by up to 9pp (24pp when shuffled in), agents fabricated unknown fields in 94–100% of runs, and a short re-query rule recovered 57–70% of success lost to transient empty results (beyond noise in 2/3 models), while an abstain option cut confident wrong answers at a clean-run cost.",
+        "section": "Reported observation",
+        "evidence_quote": "On SOP-Bench across 11 models from five families, 30 look-alike tools lowered TSR by up to 9pp (24pp when shuffled in), agents fabricated unknown fields in 94–100% of runs, and a short re-query rule recovered 57–70% of success lost to transient empty results (beyond noise in 2/3 models), while an abstain option cut confident wrong answers at a clean-run cost.",
+        "source_index": 0,
+        "primary_source": {
+          "name": "Harness Sensitivity Audit (HSA) (v1)",
+          "url": "https://arxiv.org/html/2612.06911v1",
+          "locator": "Abstract and SOP-Bench Audit",
+          "source_version": "2612.06911v1",
+          "first_release_date": "2026-12-04",
+          "source_version_date": "2026-12-04",
+          "metadata_checked_on": "2026-12-15",
+          "metadata_basis": "Official arXiv Atom API metadata and pinned HTML full text."
+        },
+        "primary_support": {
+          "url": "https://arxiv.org/html/2612.06911v1",
+          "locator": "Abstract and SOP-Bench Audit",
+          "excerpt": "A short re-query rule recovers 57-70% of success lost to transient empty results, beyond noise in two of three models",
+          "artifact_sha256": "f655d94e9e39338fc0a9e6baf84abd112a0d70cdbebaae2ed7e13c2b27d11bd2",
+          "checked_on": "2026-12-15"
+        }
+      }
+    ],
+    "provenance": {
+      "introduced_in": "0.11.0",
+      "original_record_id": null,
+      "legacy_evidence_cutoff": null
+    },
+    "weight_update_boundary": "fixed_executor",
+    "transfer_regime": "held_out_harnesses",
+    "selection_protocol": "Change one harness setting at a time (19 perturbations across 7 categories) and require TSR shifts to exceed unchanged-harness rerun variance.",
+    "controlled_variables": [
+      "11 models from five families on SOP-Bench plus four benchmarks and tau^2-bench",
+      "unchanged-harness rerun variance baseline"
+    ],
+    "missingness": {
+      "selection_protocol": "reported",
+      "controlled_variables": "reported"
+    },
+    "review": {
+      "status": "primary_source_checked",
+      "reviewed_on": "2026-12-15",
+      "reviewer": "Antigravity (AI-assisted source inspection)",
+      "human_review_status": "pending",
+      "scope": "Targeted inspection of the pinned Harness Sensitivity Audit (HSA) contrast, protocol and limits."
+    }
   }
 ]

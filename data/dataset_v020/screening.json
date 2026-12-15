@@ -775,5 +775,320 @@
     "decision": "bibliography_only",
     "reason": "Added to living bibliography from December 15 broad arXiv sweep; full evidence-record extraction pending.",
     "screened_on": "2026-12-15"
+  },
+  {
+    "key": "xharness_agentic_robotics2026",
+    "url": "https://arxiv.org/abs/2611.34778v1",
+    "decision": "included",
+    "reason": "Pinned primary HTML supports the scoped cross-domain contrast in Abstract and Controlled Harness Studies.",
+    "screened_on": "2026-12-15"
+  },
+  {
+    "key": "embodied_harness_manipulation2026",
+    "url": "https://arxiv.org/abs/2611.27689v1",
+    "decision": "included",
+    "reason": "Pinned primary HTML supports the scoped cross-domain contrast in Abstract and Main Results.",
+    "screened_on": "2026-12-15"
+  },
+  {
+    "key": "roboevo2_coevolution2026",
+    "url": "https://arxiv.org/abs/2611.34675v1",
+    "decision": "included",
+    "reason": "Pinned primary HTML supports the scoped cross-domain contrast in Abstract and Main Results.",
+    "screened_on": "2026-12-15"
+  },
+  {
+    "key": "gui_harvest_harness2026",
+    "url": "https://arxiv.org/abs/2610.00948v1",
+    "decision": "included",
+    "reason": "Pinned primary HTML supports the scoped cross-domain contrast in Abstract and Main Results.",
+    "screened_on": "2026-12-15"
+  },
+  {
+    "key": "harness_tax_gui2026",
+    "url": "https://arxiv.org/abs/2611.36377v1",
+    "decision": "included",
+    "reason": "Pinned primary HTML supports the scoped cross-domain contrast in Abstract and Harness² Evaluation.",
+    "screened_on": "2026-12-15"
+  },
+  {
+    "key": "seg_rsi_coevolution2026",
+    "url": "https://arxiv.org/abs/2612.05647v1",
+    "decision": "included",
+    "reason": "Pinned primary HTML supports the scoped cross-domain contrast in Abstract and Main Results.",
+    "screened_on": "2026-12-15"
+  },
+  {
+    "key": "novaharness_finance_rsi2026",
+    "url": "https://arxiv.org/abs/2612.07186v1",
+    "decision": "included",
+    "reason": "Pinned primary HTML supports the scoped cross-domain contrast in Abstract and Main Results.",
+    "screened_on": "2026-12-15"
+  },
+  {
+    "key": "mash_multiagent_harness2026",
+    "url": "https://arxiv.org/abs/2611.38998v1",
+    "decision": "included",
+    "reason": "Pinned primary HTML supports the scoped cross-domain contrast in Abstract and Main Results.",
+    "screened_on": "2026-12-15"
+  },
+  {
+    "key": "improving_the_improver_search2026",
+    "url": "https://arxiv.org/abs/2612.14010v1",
+    "decision": "included",
+    "reason": "Pinned primary HTML supports the scoped cross-domain contrast in Abstract and Generation-Wise Evaluation.",
+    "screened_on": "2026-12-15"
+  },
+  {
+    "key": "harness_sensitivity_audit2026",
+    "url": "https://arxiv.org/abs/2612.06911v1",
+    "decision": "included",
+    "reason": "Pinned primary HTML supports the scoped cross-domain contrast in Abstract and SOP-Bench Audit.",
+    "screened_on": "2026-12-15"
+  },
+  {
+    "key": "clasharness_conflict2026",
+    "url": "https://arxiv.org/abs/2610.19128v1",
+    "decision": "bibliography_only",
+    "reason": "Added to living bibliography from December 15 cross-domain harness sweep (robotics, vision, GUI, science, finance, safety); full evidence-record extraction pending.",
+    "screened_on": "2026-12-15"
+  },
+  {
+    "key": "genie_master_harness2026",
+    "url": "https://arxiv.org/abs/2612.06958v1",
+    "decision": "bibliography_only",
+    "reason": "Added to living bibliography from December 15 cross-domain harness sweep (robotics, vision, GUI, science, finance, safety); full evidence-record extraction pending.",
+    "screened_on": "2026-12-15"
+  },
+  {
+    "key": "social_harness_robot2026",
+    "url": "https://arxiv.org/abs/2612.08766v1",
+    "decision": "bibliography_only",
+    "reason": "Added to living bibliography from December 15 cross-domain harness sweep (robotics, vision, GUI, science, finance, safety); full evidence-record extraction pending.",
+    "screened_on": "2026-12-15"
+  },
+  {
+    "key": "labapprentice_wetlab2026",
+    "url": "https://arxiv.org/abs/2611.40568v1",
+    "decision": "bibliography_only",
+    "reason": "Added to living bibliography from December 15 cross-domain harness sweep (robotics, vision, GUI, science, finance, safety); full evidence-record extraction pending.",
+    "screened_on": "2026-12-15"
+  },
+  {
+    "key": "recurnav_vln_harness2026",
+    "url": "https://arxiv.org/abs/2611.39306v1",
+    "decision": "bibliography_only",
+    "reason": "Added to living bibliography from December 15 cross-domain harness sweep (robotics, vision, GUI, science, finance, safety); full evidence-record extraction pending.",
+    "screened_on": "2026-12-15"
+  },
+  {
+    "key": "worldolympiad2_harness2026",
+    "url": "https://arxiv.org/abs/2611.41757v1",
+    "decision": "bibliography_only",
+    "reason": "Added to living bibliography from December 15 cross-domain harness sweep (robotics, vision, GUI, science, finance, safety); full evidence-record extraction pending.",
+    "screened_on": "2026-12-15"
+  },
+  {
+    "key": "semg_pose_rsi_harness2026",
+    "url": "https://arxiv.org/abs/2612.08903v1",
+    "decision": "bibliography_only",
+    "reason": "Added to living bibliography from December 15 cross-domain harness sweep (robotics, vision, GUI, science, finance, safety); full evidence-record extraction pending.",
+    "screened_on": "2026-12-15"
+  },
+  {
+    "key": "robot_daily_exam2026",
+    "url": "https://arxiv.org/abs/2612.15352v1",
+    "decision": "bibliography_only",
+    "reason": "Added to living bibliography from December 15 cross-domain harness sweep (robotics, vision, GUI, science, finance, safety); full evidence-record extraction pending.",
+    "screened_on": "2026-12-15"
+  },
+  {
+    "key": "emerge_harness_vla2026",
+    "url": "https://arxiv.org/abs/2612.22178v1",
+    "decision": "bibliography_only",
+    "reason": "Added to living bibliography from December 15 cross-domain harness sweep (robotics, vision, GUI, science, finance, safety); full evidence-record extraction pending.",
+    "screened_on": "2026-12-15"
+  },
+  {
+    "key": "vision_era_agents_rsi2026",
+    "url": "https://arxiv.org/abs/2611.41879v1",
+    "decision": "bibliography_only",
+    "reason": "Added to living bibliography from December 15 cross-domain harness sweep (robotics, vision, GUI, science, finance, safety); full evidence-record extraction pending.",
+    "screened_on": "2026-12-15"
+  },
+  {
+    "key": "fantasyevo_video_harness2026",
+    "url": "https://arxiv.org/abs/2611.37090v1",
+    "decision": "bibliography_only",
+    "reason": "Added to living bibliography from December 15 cross-domain harness sweep (robotics, vision, GUI, science, finance, safety); full evidence-record extraction pending.",
+    "screened_on": "2026-12-15"
+  },
+  {
+    "key": "t2i_seh_harness2026",
+    "url": "https://arxiv.org/abs/2611.38781v1",
+    "decision": "bibliography_only",
+    "reason": "Added to living bibliography from December 15 cross-domain harness sweep (robotics, vision, GUI, science, finance, safety); full evidence-record extraction pending.",
+    "screened_on": "2026-12-15"
+  },
+  {
+    "key": "omniharness_rsi2026",
+    "url": "https://arxiv.org/abs/2611.32951v1",
+    "decision": "bibliography_only",
+    "reason": "Added to living bibliography from December 15 cross-domain harness sweep (robotics, vision, GUI, science, finance, safety); full evidence-record extraction pending.",
+    "screened_on": "2026-12-15"
+  },
+  {
+    "key": "revise_replan_audiovisual2026",
+    "url": "https://arxiv.org/abs/2612.21802v1",
+    "decision": "bibliography_only",
+    "reason": "Added to living bibliography from December 15 cross-domain harness sweep (robotics, vision, GUI, science, finance, safety); full evidence-record extraction pending.",
+    "screened_on": "2026-12-15"
+  },
+  {
+    "key": "matquant_coding_harness2026",
+    "url": "https://arxiv.org/abs/2612.15768v1",
+    "decision": "bibliography_only",
+    "reason": "Added to living bibliography from December 15 cross-domain harness sweep (robotics, vision, GUI, science, finance, safety); full evidence-record extraction pending.",
+    "screened_on": "2026-12-15"
+  },
+  {
+    "key": "colorgui_coevolution2026",
+    "url": "https://arxiv.org/abs/2612.18323v1",
+    "decision": "bibliography_only",
+    "reason": "Added to living bibliography from December 15 cross-domain harness sweep (robotics, vision, GUI, science, finance, safety); full evidence-record extraction pending.",
+    "screened_on": "2026-12-15"
+  },
+  {
+    "key": "vharness_microkernel2026",
+    "url": "https://arxiv.org/abs/2612.20556v1",
+    "decision": "bibliography_only",
+    "reason": "Added to living bibliography from December 15 cross-domain harness sweep (robotics, vision, GUI, science, finance, safety); full evidence-record extraction pending.",
+    "screened_on": "2026-12-15"
+  },
+  {
+    "key": "component_routing_gui2026",
+    "url": "https://arxiv.org/abs/2610.01787v1",
+    "decision": "bibliography_only",
+    "reason": "Added to living bibliography from December 15 cross-domain harness sweep (robotics, vision, GUI, science, finance, safety); full evidence-record extraction pending.",
+    "screened_on": "2026-12-15"
+  },
+  {
+    "key": "evolving_agent_interfaces2026",
+    "url": "https://arxiv.org/abs/2610.28601v1",
+    "decision": "bibliography_only",
+    "reason": "Added to living bibliography from December 15 cross-domain harness sweep (robotics, vision, GUI, science, finance, safety); full evidence-record extraction pending.",
+    "screened_on": "2026-12-15"
+  },
+  {
+    "key": "her_bench_research_harness2026",
+    "url": "https://arxiv.org/abs/2612.09903v1",
+    "decision": "bibliography_only",
+    "reason": "Added to living bibliography from December 15 cross-domain harness sweep (robotics, vision, GUI, science, finance, safety); full evidence-record extraction pending.",
+    "screened_on": "2026-12-15"
+  },
+  {
+    "key": "underpar_lean_harness2026",
+    "url": "https://arxiv.org/abs/2612.07926v1",
+    "decision": "bibliography_only",
+    "reason": "Added to living bibliography from December 15 cross-domain harness sweep (robotics, vision, GUI, science, finance, safety); full evidence-record extraction pending.",
+    "screened_on": "2026-12-15"
+  },
+  {
+    "key": "organon_science_rsi2026",
+    "url": "https://arxiv.org/abs/2610.33046v1",
+    "decision": "bibliography_only",
+    "reason": "Added to living bibliography from December 15 cross-domain harness sweep (robotics, vision, GUI, science, finance, safety); full evidence-record extraction pending.",
+    "screened_on": "2026-12-15"
+  },
+  {
+    "key": "inventa_science_agents2026",
+    "url": "https://arxiv.org/abs/2611.21847v1",
+    "decision": "bibliography_only",
+    "reason": "Added to living bibliography from December 15 cross-domain harness sweep (robotics, vision, GUI, science, finance, safety); full evidence-record extraction pending.",
+    "screened_on": "2026-12-15"
+  },
+  {
+    "key": "scimars_closed_loop2026",
+    "url": "https://arxiv.org/abs/2611.12552v1",
+    "decision": "bibliography_only",
+    "reason": "Added to living bibliography from December 15 cross-domain harness sweep (robotics, vision, GUI, science, finance, safety); full evidence-record extraction pending.",
+    "screened_on": "2026-12-15"
+  },
+  {
+    "key": "discoveryrsi_hypotheses2026",
+    "url": "https://arxiv.org/abs/2610.23839v1",
+    "decision": "bibliography_only",
+    "reason": "Added to living bibliography from December 15 cross-domain harness sweep (robotics, vision, GUI, science, finance, safety); full evidence-record extraction pending.",
+    "screened_on": "2026-12-15"
+  },
+  {
+    "key": "code_as_orchestration2026",
+    "url": "https://arxiv.org/abs/2612.03504v1",
+    "decision": "bibliography_only",
+    "reason": "Added to living bibliography from December 15 cross-domain harness sweep (robotics, vision, GUI, science, finance, safety); full evidence-record extraction pending.",
+    "screened_on": "2026-12-15"
+  },
+  {
+    "key": "leaderboard_model_specific_harness2026",
+    "url": "https://arxiv.org/abs/2612.00693v1",
+    "decision": "bibliography_only",
+    "reason": "Added to living bibliography from December 15 cross-domain harness sweep (robotics, vision, GUI, science, finance, safety); full evidence-record extraction pending.",
+    "screened_on": "2026-12-15"
+  },
+  {
+    "key": "exercised_rarely_recovered2026",
+    "url": "https://arxiv.org/abs/2611.27090v1",
+    "decision": "bibliography_only",
+    "reason": "Added to living bibliography from December 15 cross-domain harness sweep (robotics, vision, GUI, science, finance, safety); full evidence-record extraction pending.",
+    "screened_on": "2026-12-15"
+  },
+  {
+    "key": "minimax_code_harness2026",
+    "url": "https://arxiv.org/abs/2612.13801v1",
+    "decision": "bibliography_only",
+    "reason": "Added to living bibliography from December 15 cross-domain harness sweep (robotics, vision, GUI, science, finance, safety); full evidence-record extraction pending.",
+    "screened_on": "2026-12-15"
+  },
+  {
+    "key": "harnessnet_neural_feedback2026",
+    "url": "https://arxiv.org/abs/2612.12582v1",
+    "decision": "bibliography_only",
+    "reason": "Added to living bibliography from December 15 cross-domain harness sweep (robotics, vision, GUI, science, finance, safety); full evidence-record extraction pending.",
+    "screened_on": "2026-12-15"
+  },
+  {
+    "key": "more_than_model_harness_safety2026",
+    "url": "https://arxiv.org/abs/2612.09954v1",
+    "decision": "bibliography_only",
+    "reason": "Added to living bibliography from December 15 cross-domain harness sweep (robotics, vision, GUI, science, finance, safety); full evidence-record extraction pending.",
+    "screened_on": "2026-12-15"
+  },
+  {
+    "key": "gate_presence_semantic_floors2026",
+    "url": "https://arxiv.org/abs/2612.08369v1",
+    "decision": "bibliography_only",
+    "reason": "Added to living bibliography from December 15 cross-domain harness sweep (robotics, vision, GUI, science, finance, safety); full evidence-record extraction pending.",
+    "screened_on": "2026-12-15"
+  },
+  {
+    "key": "livelock_agent_harness2026",
+    "url": "https://arxiv.org/abs/2612.09306v1",
+    "decision": "bibliography_only",
+    "reason": "Added to living bibliography from December 15 cross-domain harness sweep (robotics, vision, GUI, science, finance, safety); full evidence-record extraction pending.",
+    "screened_on": "2026-12-15"
+  },
+  {
+    "key": "harnesskg_hypergraph_memory2026",
+    "url": "https://arxiv.org/abs/2612.19018v1",
+    "decision": "bibliography_only",
+    "reason": "Added to living bibliography from December 15 cross-domain harness sweep (robotics, vision, GUI, science, finance, safety); full evidence-record extraction pending.",
+    "screened_on": "2026-12-15"
+  },
+  {
+    "key": "charmed_medication_harness2026",
+    "url": "https://arxiv.org/abs/2612.17860v1",
+    "decision": "bibliography_only",
+    "reason": "Added to living bibliography from December 15 cross-domain harness sweep (robotics, vision, GUI, science, finance, safety); full evidence-record extraction pending.",
+    "screened_on": "2026-12-15"
   }
 ]

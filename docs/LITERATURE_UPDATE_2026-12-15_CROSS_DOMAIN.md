@@ -1,0 +1,24 @@
+# Cross-Domain Literature Expansion · December 15, 2026 (v0.11.0)
+
+A cross-domain arXiv expansion covering **Robotics & Embodied AI, Vision & Multimodal, GUI / Mobile / OS, Science / Finance / Math / Multi-Agent, and General Harness Engineering & Safety Audits** (272 new candidates screened) adds **45 papers** to the living bibliography (**421 papers** and **11 resources**) and **10 primary-source-checked records** to **Evidence Dataset v0.11.0** (**198 records, 165 distinct works, 98 scoped signals, 113 primary checks**).
+
+## Ten newly primary-source-checked cross-domain studies
+1. **Toward Agentic Robotics (X-Harness)** ([2611.34778](https://arxiv.org/html/2611.34778v1), Yuxiang Lai et al., `google-research/x-as-policies`): 470,000+ rollouts across 8 simulation benchmarks, 6 VLMs and 15 VLA/WAM checkpoints; X-Harness lifts base policies up to +42.8 points without weight updates.
+2. **Embodied-Harness** ([2611.27689](https://arxiv.org/html/2611.27689v1)): Dual-agent Actor–Reflector with hierarchical memory for robotic manipulation; 82.4% on RoboTwin 2.0, 76.7% on RoboSPA, 94.4% on RMBench, and 96.7% real-world average success.
+3. **RoboEvo²** ([2611.34675](https://arxiv.org/html/2611.34675v1)): Reciprocal Policy-to-Harness and Harness-to-Policy co-evolution with Counterfactual Preference Distillation; lifts LIBERO-PRO standalone 11.0% → 84.1%, hybrid 30.4% → 90.5%, Unitree G1-D 95.0%.
+4. **GUI-HARVEST** ([2610.00948](https://arxiv.org/html/2610.00948v1), `GaryYang12345/GUI-HARVEST`): Evidence-driven GUI harness evolution with before/after screenshot alignment; Qwen3-VL-32B +12.33 pts on OSWorld-Verified and +13.87 pp frozen-harness transfer for GPT-5 on WindowsAgentArena.
+5. **Harness Tax for GUI Agents** ([2611.36377](https://arxiv.org/html/2611.36377v1)): `Harness²` (126 configurations) reveals cross-harness degradation; changing only the action interface shifts scores >50 pp in opposite directions, reversing model rankings.
+6. **Seg-RSI** ([2612.05647](https://arxiv.org/html/2612.05647v1)): Recursive Harness–Tool co-evolution for reasoning segmentation (+4.77 cIoU / +2.19 gIoU across 4 benchmarks + medical OOD).
+7. **NovaHarness** ([2612.07186](https://arxiv.org/html/2612.07186v1), `NashnovaResearch/NovaHarness`): Financial agent harness RSI using randomized on/off edit pools (62.2% faster testing), outperforming Self-Harness by 13.4% across FrontierFinance, FinFIRST and Hedge-Bench.
+8. **MASH** ([2611.38998](https://arxiv.org/html/2611.38998v1), `GeniusNew/MASH_code_public`): Multi-agent harness optimization across node, edge, and graph levels across four benchmarks and four MAS topologies.
+9. **Improving the Improver** ([2612.14010](https://arxiv.org/html/2612.14010v1)): Generation-wise evaluation of creator–executor co-evolution in web search agents; evolved creators fluctuate across generations rather than accumulating monotonic improvement.
+10. **Harness Sensitivity Audit (HSA)** ([2612.06911](https://arxiv.org/html/2612.06911v1)): 19 single-axis harness changes across 11 models on SOP-Bench; 30 look-alike tools drop TSR up to 24 pp while a short re-query rule recovers 57–70% of transient empty-result losses.
+
+## Thirty-five additional cross-domain bibliography additions
+- **Robotics & Embodied**: `CLASHarness` (`2610.19128`), `Genie Master-Harness` (`2612.06958`), `Social Harness` (`2612.08766`), `LabApprentice` (`2611.40568`), `RecurNav` (`2611.39306`), `WorldOlympiad 2.0` (`2611.41757`), `sEMG-to-Pose RSI Harness` (`2612.08903`), `Robot Daily Exam` (`2612.15352`), `Emerge-Harness` (`2612.22178`).
+- **Vision & Multimodal**: `Vision in the Era of Agents: Toward RSI` (`2611.41879`), `FantasyEvo` (`2611.37090`), `T2I-SEH` (`2611.38781`), `OmniHarness-RSI` (`2611.32951`), `Revise, Replan, Remember` (`2612.21802`), `MatQuant` (`2612.15768`).
+- **GUI / Mobile / OS**: `ColorGUI` (`2612.18323`), `vHarness` (`2612.20556`), `Component Routing for Self-Improving GUI Agents` (`2610.01787`), `Evolving Agent Interfaces` (`2610.28601`).
+- **Science / Math / Multi-Agent**: `HER-Bench` (`2612.09903`), `UnderPar` (`2612.07926`), `Organon` (`2610.33046`), `Inventa` (`2611.21847`), `SciMARS` (`2611.12552`), `DiscoveryRSI` (`2610.23839`), `Code as Orchestration` (`2612.03504`).
+- **General Harness Engineering, Safety & Healthcare**: `Leaderboard Model-Specific Harness Audit` (`2612.00693`), `Exercised, Rarely Recovered` (`2611.27090`), `MiniMax Code` (`2612.13801`), `HarnessNet` (`2612.12582`), `More Than Just a Model` (`2612.09954`), `Gate Presence Is Not a Safety Invariant` (`2612.08369`), `Livelock in the Agent Harness` (`2612.09306`), `HarnessKG` (`2612.19018`), `CHARMED` (`2612.17860`).
+
+All previously published dataset versions (`v0.1.0`–`v0.10.0`) remain frozen and unchanged. [Dataset card](dataset/v0.11.0/DATASET_CARD.md).

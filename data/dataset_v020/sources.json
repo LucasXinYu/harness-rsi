@@ -4298,5 +4298,265 @@
         "metadata_basis": "Official arXiv Atom API metadata and pinned primary rendering."
       }
     ]
+  },
+  {
+    "key": "xharness_agentic_robotics2026",
+    "title": "Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents",
+    "authors": "Yuxiang Lai and Jike Zhong and Yu-Jhe Li and Lan Wang and Chengzhi Liu and Youbao Tang and Ming Li and Xi Xiao and Wei-Lun Chao and Konstantinos Psounis and Xiaofeng Yang and Liang Zhao and Zheda Mai and Ruixi Fan",
+    "kind": "paper",
+    "arxiv_id": "2611.34778",
+    "doi": null,
+    "first_release": {
+      "value": "2026-11-25",
+      "precision": "day",
+      "basis": "First submission date in the arXiv version history.",
+      "source": "https://arxiv.org/abs/2611.34778v1"
+    },
+    "sources": [
+      {
+        "name": "Toward Agentic Robotics (X-Harness) (v1)",
+        "url": "https://arxiv.org/html/2611.34778v1",
+        "locator": "Abstract and Controlled Harness Studies",
+        "source_version": "2611.34778v1",
+        "first_release_date": "2026-11-25",
+        "source_version_date": "2026-11-25",
+        "metadata_checked_on": "2026-12-15",
+        "metadata_basis": "Official arXiv Atom API metadata and pinned HTML full text."
+      }
+    ]
+  },
+  {
+    "key": "embodied_harness_manipulation2026",
+    "title": "Embodied-Harness: Towards Recursive Self-Improvement for Robotic Manipulation",
+    "authors": "Zhenxuan Fan and Zhuoya Wang and Yuqian Yuan and Wenqiao Zhang and Juncheng Li and Jun Xiao and Siliang Tang and Yueting Zhuang",
+    "kind": "paper",
+    "arxiv_id": "2611.27689",
+    "doi": null,
+    "first_release": {
+      "value": "2026-11-20",
+      "precision": "day",
+      "basis": "First submission date in the arXiv version history.",
+      "source": "https://arxiv.org/abs/2611.27689v1"
+    },
+    "sources": [
+      {
+        "name": "Embodied-Harness (v1)",
+        "url": "https://arxiv.org/html/2611.27689v1",
+        "locator": "Abstract and Main Results",
+        "source_version": "2611.27689v1",
+        "first_release_date": "2026-11-20",
+        "source_version_date": "2026-11-20",
+        "metadata_checked_on": "2026-12-15",
+        "metadata_basis": "Official arXiv Atom API metadata and pinned HTML full text."
+      }
+    ]
+  },
+  {
+    "key": "roboevo2_coevolution2026",
+    "title": "RoboEvo$^2$: Recursive Robot Self-Improvement via Harness-Policy Co-Evolution",
+    "authors": "Chenzhi Liu and Jiehong Lin and Wei Huang and Xuzhao Huang and Haoyuan Li and Yang Zhang and Junchao Huang and Chenyeyang Cai and Bo Wang and Kazuhiro Kosuge and Zhongrui Wang and Xiaojuan Qi",
+    "kind": "paper",
+    "arxiv_id": "2611.34675",
+    "doi": null,
+    "first_release": {
+      "value": "2026-11-25",
+      "precision": "day",
+      "basis": "First submission date in the arXiv version history.",
+      "source": "https://arxiv.org/abs/2611.34675v1"
+    },
+    "sources": [
+      {
+        "name": "RoboEvo² (v1)",
+        "url": "https://arxiv.org/html/2611.34675v1",
+        "locator": "Abstract and Main Results",
+        "source_version": "2611.34675v1",
+        "first_release_date": "2026-11-25",
+        "source_version_date": "2026-11-25",
+        "metadata_checked_on": "2026-12-15",
+        "metadata_basis": "Official arXiv Atom API metadata and pinned HTML full text."
+      }
+    ]
+  },
+  {
+    "key": "gui_harvest_harness2026",
+    "title": "GUI-HARVEST: Self-Improving GUI Agents through Evidence-Driven Harness Evolution",
+    "authors": "Geyi Yang and Zikun Qu and Xiang Li and Zhiyong Wang and Min Zhang and Shipei Zeng and Zhongxiang Dai",
+    "kind": "paper",
+    "arxiv_id": "2610.00948",
+    "doi": null,
+    "first_release": {
+      "value": "2026-10-01",
+      "precision": "day",
+      "basis": "First submission date in the arXiv version history.",
+      "source": "https://arxiv.org/abs/2610.00948v1"
+    },
+    "sources": [
+      {
+        "name": "GUI-HARVEST (v1)",
+        "url": "https://arxiv.org/html/2610.00948v1",
+        "locator": "Abstract and Main Results",
+        "source_version": "2610.00948v1",
+        "first_release_date": "2026-10-01",
+        "source_version_date": "2026-10-01",
+        "metadata_checked_on": "2026-12-15",
+        "metadata_basis": "Official arXiv Atom API metadata and pinned HTML full text."
+      }
+    ]
+  },
+  {
+    "key": "harness_tax_gui2026",
+    "title": "Harness Tax for GUI Agents",
+    "authors": "Ji Zhao and Taiqiang Wu and Xinlei Yu and Caoyuan Ma and Haiyuan Wan and Wenzheng Chang and Hongyang Li and Shuai Dong and Wenpu Liu and Jinghao Zhang and Zheming Liang and Yuqi Xu and Ziyue Wang and Haowen Hou and Dianyi Wang and Jun Yu and Yufei Gu and Zeke Xie and Ngai Wong and Xuehui Wang and Yongfu Zhu and Jiaqi Wang and Wenqi Shao",
+    "kind": "paper",
+    "arxiv_id": "2611.36377",
+    "doi": null,
+    "first_release": {
+      "value": "2026-11-26",
+      "precision": "day",
+      "basis": "First submission date in the arXiv version history.",
+      "source": "https://arxiv.org/abs/2611.36377v1"
+    },
+    "sources": [
+      {
+        "name": "Harness Tax for GUI Agents (v1)",
+        "url": "https://arxiv.org/html/2611.36377v1",
+        "locator": "Abstract and Harness² Evaluation",
+        "source_version": "2611.36377v1",
+        "first_release_date": "2026-11-26",
+        "source_version_date": "2026-11-26",
+        "metadata_checked_on": "2026-12-15",
+        "metadata_basis": "Official arXiv Atom API metadata and pinned HTML full text."
+      }
+    ]
+  },
+  {
+    "key": "seg_rsi_coevolution2026",
+    "title": "Seg-RSI: Harness-Tool Co-Evolution for Reasoning Segmentation",
+    "authors": "Xingyu Qian and Jiayang Xu and Yuelin Zhang and Songyou Li and Yufei Li and Jiacheng Cen and Dan Shen and Wenbing Huang",
+    "kind": "paper",
+    "arxiv_id": "2612.05647",
+    "doi": null,
+    "first_release": {
+      "value": "2026-12-03",
+      "precision": "day",
+      "basis": "First submission date in the arXiv version history.",
+      "source": "https://arxiv.org/abs/2612.05647v1"
+    },
+    "sources": [
+      {
+        "name": "Seg-RSI (v1)",
+        "url": "https://arxiv.org/html/2612.05647v1",
+        "locator": "Abstract and Main Results",
+        "source_version": "2612.05647v1",
+        "first_release_date": "2026-12-03",
+        "source_version_date": "2026-12-03",
+        "metadata_checked_on": "2026-12-15",
+        "metadata_basis": "Official arXiv Atom API metadata and pinned HTML full text."
+      }
+    ]
+  },
+  {
+    "key": "novaharness_finance_rsi2026",
+    "title": "NovaHarness: Recursive Self-Improvement of Financial Agent Harnesses",
+    "authors": "Ziyang He and Yong Hu",
+    "kind": "paper",
+    "arxiv_id": "2612.07186",
+    "doi": null,
+    "first_release": {
+      "value": "2026-12-04",
+      "precision": "day",
+      "basis": "First submission date in the arXiv version history.",
+      "source": "https://arxiv.org/abs/2612.07186v1"
+    },
+    "sources": [
+      {
+        "name": "NovaHarness (v1)",
+        "url": "https://arxiv.org/html/2612.07186v1",
+        "locator": "Abstract and Main Results",
+        "source_version": "2612.07186v1",
+        "first_release_date": "2026-12-04",
+        "source_version_date": "2026-12-04",
+        "metadata_checked_on": "2026-12-15",
+        "metadata_basis": "Official arXiv Atom API metadata and pinned HTML full text."
+      }
+    ]
+  },
+  {
+    "key": "mash_multiagent_harness2026",
+    "title": "Multi-Agent Harness Optimization Across Node, Edge, and Graph",
+    "authors": "Xinyu Lin and Yufan Liu and Chen Xu and Denghong Luan and Yongqi Li and Fuli Feng and Wenjie Wang",
+    "kind": "paper",
+    "arxiv_id": "2611.38998",
+    "doi": null,
+    "first_release": {
+      "value": "2026-11-28",
+      "precision": "day",
+      "basis": "First submission date in the arXiv version history.",
+      "source": "https://arxiv.org/abs/2611.38998v1"
+    },
+    "sources": [
+      {
+        "name": "MASH (Multi-Agent Harness Optimization) (v1)",
+        "url": "https://arxiv.org/html/2611.38998v1",
+        "locator": "Abstract and Main Results",
+        "source_version": "2611.38998v1",
+        "first_release_date": "2026-11-28",
+        "source_version_date": "2026-11-28",
+        "metadata_checked_on": "2026-12-15",
+        "metadata_basis": "Official arXiv Atom API metadata and pinned HTML full text."
+      }
+    ]
+  },
+  {
+    "key": "improving_the_improver_search2026",
+    "title": "Improving the Improver: Does Recursive Harness Improvement Emerge in Web Search Agents?",
+    "authors": "Yi Lu and Jinglan Yang and Yuyi Ao",
+    "kind": "paper",
+    "arxiv_id": "2612.14010",
+    "doi": null,
+    "first_release": {
+      "value": "2026-12-08",
+      "precision": "day",
+      "basis": "First submission date in the arXiv version history.",
+      "source": "https://arxiv.org/abs/2612.14010v1"
+    },
+    "sources": [
+      {
+        "name": "Improving the Improver (Web Search RHI) (v1)",
+        "url": "https://arxiv.org/html/2612.14010v1",
+        "locator": "Abstract and Generation-Wise Evaluation",
+        "source_version": "2612.14010v1",
+        "first_release_date": "2026-12-08",
+        "source_version_date": "2026-12-08",
+        "metadata_checked_on": "2026-12-15",
+        "metadata_basis": "Official arXiv Atom API metadata and pinned HTML full text."
+      }
+    ]
+  },
+  {
+    "key": "harness_sensitivity_audit2026",
+    "title": "What Are We Actually Measuring? A Harness Sensitivity Audit (HSA) for Agent Benchmarks",
+    "authors": "Rohith Nama and Sai Muralidhar Jayanthi and Mohammad Rostami and Rahul Nama and Subhrangshu Nandi",
+    "kind": "paper",
+    "arxiv_id": "2612.06911",
+    "doi": null,
+    "first_release": {
+      "value": "2026-12-04",
+      "precision": "day",
+      "basis": "First submission date in the arXiv version history.",
+      "source": "https://arxiv.org/abs/2612.06911v1"
+    },
+    "sources": [
+      {
+        "name": "Harness Sensitivity Audit (HSA) (v1)",
+        "url": "https://arxiv.org/html/2612.06911v1",
+        "locator": "Abstract and SOP-Bench Audit",
+        "source_version": "2612.06911v1",
+        "first_release_date": "2026-12-04",
+        "source_version_date": "2026-12-04",
+        "metadata_checked_on": "2026-12-15",
+        "metadata_basis": "Official arXiv Atom API metadata and pinned HTML full text."
+      }
+    ]
   }
 ]
