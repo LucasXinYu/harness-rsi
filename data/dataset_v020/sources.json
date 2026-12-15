@@ -3960,5 +3960,343 @@
         "metadata_basis": "Official arXiv Atom API metadata and HTML full text."
       }
     ]
+  },
+  {
+    "key": "ahe_beta_requirement_evolution2026",
+    "title": "Agentic Harness Engineering Beta: Requirement-Centered Evolution of Agent Harnesses",
+    "authors": "Jiahang Lin and Jiahao Chen and Yiding Wang and Shichun Liu and Chengjun Pan and Shihan Dou and Honglin Guo and Yuyang Hu and Changhao Jiang and Zhenhua Han and Hang Yan and Qi Zhang and Tao Gui and Xuanjing Huang",
+    "kind": "paper",
+    "arxiv_id": "2611.24924",
+    "doi": null,
+    "first_release": {
+      "value": "2026-11-18",
+      "precision": "day",
+      "basis": "First submission date in the arXiv version history.",
+      "source": "https://arxiv.org/abs/2611.24924v1"
+    },
+    "sources": [
+      {
+        "name": "AHE-Beta (v1)",
+        "url": "https://arxiv.org/html/2611.24924v1",
+        "locator": "Sections 3, 4.1 and 4.4, Table 4, Appendix E",
+        "source_version": "2611.24924v1",
+        "first_release_date": "2026-11-18",
+        "source_version_date": "2026-11-18",
+        "metadata_checked_on": "2026-11-19",
+        "metadata_basis": "Official arXiv submission history and full-text author list."
+      }
+    ]
+  },
+  {
+    "key": "guard_regret_guided_rsi2026",
+    "title": "GUARD: Stabilizing Recursive Self-Improvement with Regret Guidance",
+    "authors": "Minghe Zhang and Xuetao Kang and Yifei Ming and Yanfei Chen and Han Yu and Yufan Zhuang and Chen-Yu Lee",
+    "kind": "paper",
+    "arxiv_id": "2611.23476",
+    "doi": null,
+    "first_release": {
+      "value": "2026-11-17",
+      "precision": "day",
+      "basis": "First submission date in the arXiv version history.",
+      "source": "https://arxiv.org/abs/2611.23476v1"
+    },
+    "sources": [
+      {
+        "name": "GUARD (v1)",
+        "url": "https://arxiv.org/html/2611.23476v1",
+        "locator": "Sections 4.4–5 and 6.2, Table 2",
+        "source_version": "2611.23476v1",
+        "first_release_date": "2026-11-17",
+        "source_version_date": "2026-11-17",
+        "metadata_checked_on": "2026-11-19",
+        "metadata_basis": "Official arXiv submission history and full-text author list."
+      }
+    ]
+  },
+  {
+    "key": "arise_enterprise_memory2026",
+    "title": "ARISE: Practical Self-Evolving Memory for Accurate and Cost-Efficient Enterprise Agents",
+    "authors": "Jiangyun Zhang and Zhou Tang and Kristen Surrao and Zhiyu Chen and Albert Guan and Tor Nitayanont and Yupei Zhang and Roopali Singh and Yunkai Xiao and Shreya Pandit and Julia Huang and Shayan Ali Akbar and Erwin Cornejo and Yuan Li and Yi Zhang",
+    "kind": "paper",
+    "arxiv_id": "2611.23588",
+    "doi": null,
+    "first_release": {
+      "value": "2026-11-17",
+      "precision": "day",
+      "basis": "First submission date in the arXiv version history.",
+      "source": "https://arxiv.org/abs/2611.23588v1"
+    },
+    "sources": [
+      {
+        "name": "ARISE (v1)",
+        "url": "https://arxiv.org/html/2611.23588v1",
+        "locator": "Sections 3.3–4.3, Limitations and Appendix B.2",
+        "source_version": "2611.23588v1",
+        "first_release_date": "2026-11-17",
+        "source_version_date": "2026-11-17",
+        "metadata_checked_on": "2026-11-19",
+        "metadata_basis": "Official arXiv submission history and full-text author list."
+      }
+    ]
+  },
+  {
+    "key": "waiting_for_godel2026",
+    "title": "Waiting for Gödel: Do Self-Improving Agents Improve at Improving?",
+    "authors": "Anja Surina and Thomas Foster and Louis Kirsch and Edward Hughes",
+    "kind": "paper",
+    "arxiv_id": "2612.06167",
+    "doi": null,
+    "first_release": {
+      "value": "2026-12-03",
+      "precision": "day",
+      "basis": "First submission date in the arXiv version history.",
+      "source": "https://arxiv.org/abs/2612.06167v1"
+    },
+    "sources": [
+      {
+        "name": "Waiting for Gödel (v1)",
+        "url": "https://arxiv.org/html/2612.06167v1",
+        "locator": "Abstract and Main Results",
+        "source_version": "2612.06167v1",
+        "first_release_date": "2026-12-03",
+        "source_version_date": "2026-12-03",
+        "metadata_checked_on": "2026-12-15",
+        "metadata_basis": "Official arXiv Atom API metadata and pinned primary rendering."
+      }
+    ]
+  },
+  {
+    "key": "mitigating_overfitting_rsi2026",
+    "title": "Mitigating Overfitting in Recursive Self-Improvement via Information-Theoretic and Calibrated Semantic Verification",
+    "authors": "Jinyuan Liu and Zhicheng Zhao",
+    "kind": "paper",
+    "arxiv_id": "2612.19209",
+    "doi": null,
+    "first_release": {
+      "value": "2026-12-11",
+      "precision": "day",
+      "basis": "First submission date in the arXiv version history.",
+      "source": "https://arxiv.org/abs/2612.19209v1"
+    },
+    "sources": [
+      {
+        "name": "Mitigating Overfitting in RSI (v1)",
+        "url": "https://arxiv.org/html/2612.19209v1",
+        "locator": "Abstract and Experimental Evaluation",
+        "source_version": "2612.19209v1",
+        "first_release_date": "2026-12-11",
+        "source_version_date": "2026-12-11",
+        "metadata_checked_on": "2026-12-15",
+        "metadata_basis": "Official arXiv Atom API metadata and pinned primary rendering."
+      }
+    ]
+  },
+  {
+    "key": "searchevo_harness_rsi2026",
+    "title": "Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement",
+    "authors": "Xikai Liu and Chunyang Li and Yingxin Li and Kaiyu Jiang and Bin Wen and Tingting Gao",
+    "kind": "paper",
+    "arxiv_id": "2612.15230",
+    "doi": null,
+    "first_release": {
+      "value": "2026-12-09",
+      "precision": "day",
+      "basis": "First submission date in the arXiv version history.",
+      "source": "https://arxiv.org/abs/2612.15230v1"
+    },
+    "sources": [
+      {
+        "name": "SearchEvo (v1)",
+        "url": "https://arxiv.org/html/2612.15230v1",
+        "locator": "Abstract and Main Results",
+        "source_version": "2612.15230v1",
+        "first_release_date": "2026-12-09",
+        "source_version_date": "2026-12-09",
+        "metadata_checked_on": "2026-12-15",
+        "metadata_basis": "Official arXiv Atom API metadata and pinned primary rendering."
+      }
+    ]
+  },
+  {
+    "key": "harnessworld_lookahead2026",
+    "title": "HarnessWorld: Learning to Look Ahead for Efficient Recursive Self-Improvement of Agent Harnesses",
+    "authors": "Jiakang Yu and Yun Chen and Jian Yang and Pinyan Lu and Guanhua Chen",
+    "kind": "paper",
+    "arxiv_id": "2612.15249",
+    "doi": null,
+    "first_release": {
+      "value": "2026-12-09",
+      "precision": "day",
+      "basis": "First submission date in the arXiv version history.",
+      "source": "https://arxiv.org/abs/2612.15249v1"
+    },
+    "sources": [
+      {
+        "name": "HarnessWorld (v1)",
+        "url": "https://arxiv.org/html/2612.15249v1",
+        "locator": "Abstract and Main Results",
+        "source_version": "2612.15249v1",
+        "first_release_date": "2026-12-09",
+        "source_version_date": "2026-12-09",
+        "metadata_checked_on": "2026-12-15",
+        "metadata_basis": "Official arXiv Atom API metadata and pinned primary rendering."
+      }
+    ]
+  },
+  {
+    "key": "harnessweaver_continual2026",
+    "title": "HarnessWeaver: Continual Self-Improvement through Task-Conditioned Harness Composition and Model Routing",
+    "authors": "Xiaoqian Zhang and Jiacheng Yao and Pujun Zheng and Chenyang Gu and Yufeng Duan and Guoxiu He",
+    "kind": "paper",
+    "arxiv_id": "2612.16328",
+    "doi": null,
+    "first_release": {
+      "value": "2026-12-10",
+      "precision": "day",
+      "basis": "First submission date in the arXiv version history.",
+      "source": "https://arxiv.org/abs/2612.16328v1"
+    },
+    "sources": [
+      {
+        "name": "HarnessWeaver (v1)",
+        "url": "https://arxiv.org/html/2612.16328v1",
+        "locator": "Abstract and Main Results",
+        "source_version": "2612.16328v1",
+        "first_release_date": "2026-12-10",
+        "source_version_date": "2026-12-10",
+        "metadata_checked_on": "2026-12-15",
+        "metadata_basis": "Official arXiv Atom API metadata and pinned primary rendering."
+      }
+    ]
+  },
+  {
+    "key": "coevo_rsi2026",
+    "title": "CoEvo-RSI: A Recursive Self-Improvement Framework for Long-Horizon Model--Harness Co-Evolution",
+    "authors": "Junde Wu and Jiayuan Zhu and Minhao Hu and Weixiang Shen and Fenglin Liu and Jiazhen Pan and Qirong Ho and Min Xu",
+    "kind": "paper",
+    "arxiv_id": "2612.06756",
+    "doi": null,
+    "first_release": {
+      "value": "2026-12-04",
+      "precision": "day",
+      "basis": "First submission date in the arXiv version history.",
+      "source": "https://arxiv.org/abs/2612.06756v1"
+    },
+    "sources": [
+      {
+        "name": "CoEvo-RSI (v1)",
+        "url": "https://arxiv.org/html/2612.06756v1",
+        "locator": "Abstract and Main Results",
+        "source_version": "2612.06756v1",
+        "first_release_date": "2026-12-04",
+        "source_version_date": "2026-12-04",
+        "metadata_checked_on": "2026-12-15",
+        "metadata_basis": "Official arXiv Atom API metadata and pinned primary rendering."
+      }
+    ]
+  },
+  {
+    "key": "which_failure_intervention2026",
+    "title": "Which Failure Does an Intervention Repair? When Agent Interventions Help, and Where Self-Evolving Skills Stall",
+    "authors": "Zihan Jin and Gaoyuan Du and Jiate Li and Dongze Ye and Shawn Li and Yue Zhao and Defu Cao",
+    "kind": "paper",
+    "arxiv_id": "2611.29290",
+    "doi": null,
+    "first_release": {
+      "value": "2026-11-22",
+      "precision": "day",
+      "basis": "First submission date in the arXiv version history.",
+      "source": "https://arxiv.org/abs/2611.29290v1"
+    },
+    "sources": [
+      {
+        "name": "Which Failure Does an Intervention Repair? (v1)",
+        "url": "https://arxiv.org/html/2611.29290v1",
+        "locator": "Abstract and Factorial Study",
+        "source_version": "2611.29290v1",
+        "first_release_date": "2026-11-22",
+        "source_version_date": "2026-11-22",
+        "metadata_checked_on": "2026-12-15",
+        "metadata_basis": "Official arXiv Atom API metadata and pinned primary rendering."
+      }
+    ]
+  },
+  {
+    "key": "demystifying_autoresearch_harness2026",
+    "title": "Demystifying the Autoresearch Harness: How Context and Skills Shape Self-Evolving Agents",
+    "authors": "Kelvin Kiu-Wai Tam and Newt Hue-Nam K. Nguyen and Tianshi Zheng and Yunxiang Mo and Weihan Li and Zhongwei Xie and Chiu Yeung Tang and Jui-Yu Ho and Yangqiu Song and Ginny Y. Wong and Simon See",
+    "kind": "paper",
+    "arxiv_id": "2611.28244",
+    "doi": null,
+    "first_release": {
+      "value": "2026-11-20",
+      "precision": "day",
+      "basis": "First submission date in the arXiv version history.",
+      "source": "https://arxiv.org/abs/2611.28244v1"
+    },
+    "sources": [
+      {
+        "name": "Demystifying the Autoresearch Harness (MLEvolver) (v1)",
+        "url": "https://arxiv.org/html/2611.28244v1",
+        "locator": "Abstract and Main Results",
+        "source_version": "2611.28244v1",
+        "first_release_date": "2026-11-20",
+        "source_version_date": "2026-11-20",
+        "metadata_checked_on": "2026-12-15",
+        "metadata_basis": "Official arXiv Atom API metadata and pinned primary rendering."
+      }
+    ]
+  },
+  {
+    "key": "evaluating_rsi_token_efficiency2026",
+    "title": "Evaluating Recursive Self-Improvement for Agent Token Efficiency",
+    "authors": "Junle Li and Weijian Deng and Hehe Fan",
+    "kind": "paper",
+    "arxiv_id": "2612.22689",
+    "doi": null,
+    "first_release": {
+      "value": "2026-12-14",
+      "precision": "day",
+      "basis": "First submission date in the arXiv version history.",
+      "source": "https://arxiv.org/abs/2612.22689v1"
+    },
+    "sources": [
+      {
+        "name": "Evaluating RSI for Agent Token Efficiency (v1)",
+        "url": "https://arxiv.org/abs/2612.22689v1",
+        "locator": "Abstract",
+        "source_version": "2612.22689v1",
+        "first_release_date": "2026-12-14",
+        "source_version_date": "2026-12-14",
+        "metadata_checked_on": "2026-12-15",
+        "metadata_basis": "Official arXiv Atom API metadata and pinned primary rendering."
+      }
+    ]
+  },
+  {
+    "key": "robota_rsi2026",
+    "title": "Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents",
+    "authors": "Yunze Liu and Jing Wang and Jin Cao and Haonan Ge and Wenkun He and Zhuoyang Zhang and Dantong Niu and Yunong Liu and Boyi Li and Zhen Dong and Yuke Zhu and Linxi \"Jim\" Fan and Song Han and Han Cai",
+    "kind": "paper",
+    "arxiv_id": "2612.13193",
+    "doi": null,
+    "first_release": {
+      "value": "2026-12-08",
+      "precision": "day",
+      "basis": "First submission date in the arXiv version history.",
+      "source": "https://arxiv.org/abs/2612.13193v1"
+    },
+    "sources": [
+      {
+        "name": "Robota-RSI (v1)",
+        "url": "https://arxiv.org/html/2612.13193v1",
+        "locator": "Abstract and Main Results",
+        "source_version": "2612.13193v1",
+        "first_release_date": "2026-12-08",
+        "source_version_date": "2026-12-08",
+        "metadata_checked_on": "2026-12-15",
+        "metadata_basis": "Official arXiv Atom API metadata and pinned primary rendering."
+      }
+    ]
   }
 ]

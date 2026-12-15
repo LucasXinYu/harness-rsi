@@ -1,41 +1,44 @@
 {
-  "searched_on": "2026-12-14",
+  "searched_on": "2026-12-15",
   "window_start": "2026-11-11",
-  "window_end": "2026-12-14",
-  "last_completed_standard_query_date": "2026-12-14",
-  "previous_release_log": "v0.8.0/search-log.json",
-  "scope": "Targeted November 11–December 14, 2026 arXiv literature search and primary-source verification of five new harness optimization, continual RSI, experience-reuse and safety-confinement studies.",
+  "window_end": "2026-12-15",
+  "last_completed_standard_query_date": "2026-12-15",
+  "previous_release_log": "v0.9.0/search-log.json",
+  "scope": "Five broad arXiv Atom API queries covering November 11–December 15, 2026 (238 new CS/AI/CL/LG/SE/MA/RO candidates), plus reconciliation of three November 19 HF v0.9.0 evidence records and primary-source verification of ten new RSI/harness studies.",
   "queries": [
     {
-      "query": "(ti:harness OR abs:\"harness optimization\" OR abs:\"harness evolution\") AND submittedDate:[202611100000 TO 202611182359]",
-      "url": "https://export.arxiv.org/api/query?search_query=%28ti%3Aharness+OR+abs%3A%22harness+optimization%22+OR+abs%3A%22harness+evolution%22%29+AND+submittedDate%3A%5B202611100000+TO+202611182359%5D&start=0&max_results=500&sortBy=submittedDate&sortOrder=descending",
-      "checked_at": "2026-11-18T17:18:34.831963+00:00",
-      "count": 36,
-      "total_results": 36,
+      "query": "(ti:harness OR abs:\"harness optimization\" OR abs:\"harness evolution\" OR abs:\"agent harness\") AND submittedDate:[202611110000 TO 202612152359]",
+      "url": "https://export.arxiv.org/api/query?search_query=%28ti%3Aharness+OR+abs%3A%22harness+optimization%22+OR+abs%3A%22harness+evolution%22+OR+abs%3A%22agent+harness%22%29+AND+submittedDate%3A%5B202611110000+TO+202612152359%5D&start=0&max_results=100&sortBy=submittedDate&sortOrder=descending",
+      "total_results": 296,
+      "fetched": 100,
       "status": "complete"
     },
     {
-      "query": "(all:\"recursive self-improvement\" OR ti:\"self-evolving\" OR ti:\"self-improving\") AND submittedDate:[202611100000 TO 202611182359]",
-      "url": "https://export.arxiv.org/api/query?search_query=%28all%3A%22recursive+self-improvement%22+OR+ti%3A%22self-evolving%22+OR+ti%3A%22self-improving%22%29+AND+submittedDate%3A%5B202611100000+TO+202611182359%5D&start=0&max_results=500&sortBy=submittedDate&sortOrder=descending",
-      "checked_at": "2026-11-18T17:18:38.386003+00:00",
-      "count": 34,
-      "total_results": 34,
+      "query": "(all:\"recursive self-improvement\" OR ti:\"self-evolving\" OR ti:\"self-improving\") AND submittedDate:[202611110000 TO 202612152359]",
+      "url": "https://export.arxiv.org/api/query?search_query=%28all%3A%22recursive+self-improvement%22+OR+ti%3A%22self-evolving%22+OR+ti%3A%22self-improving%22%29+AND+submittedDate%3A%5B202611110000+TO+202612152359%5D&start=0&max_results=100&sortBy=submittedDate&sortOrder=descending",
+      "total_results": 264,
+      "fetched": 100,
       "status": "complete"
     },
     {
-      "query": "(ti:agent OR ti:agents) AND (ti:memory OR ti:skill OR ti:continual OR ti:workflow) AND submittedDate:[202611100000 TO 202611182359]",
-      "url": "https://export.arxiv.org/api/query?search_query=%28ti%3Aagent+OR+ti%3Aagents%29+AND+%28ti%3Amemory+OR+ti%3Askill+OR+ti%3Acontinual+OR+ti%3Aworkflow%29+AND+submittedDate%3A%5B202611100000+TO+202611182359%5D&start=0&max_results=500&sortBy=submittedDate&sortOrder=descending",
-      "checked_at": "2026-11-18T17:18:42.041752+00:00",
-      "count": 58,
-      "total_results": 58,
+      "query": "(ti:agent OR ti:agents) AND (ti:skill OR ti:skills OR ti:workflow OR ti:scaffold OR ti:memory) AND (abs:evolv* OR abs:self-improv* OR abs:optimiz*) AND submittedDate:[202611110000 TO 202612152359]",
+      "url": "https://export.arxiv.org/api/query?search_query=%28ti%3Aagent+OR+ti%3Aagents%29+AND+%28ti%3Askill+OR+ti%3Askills+OR+ti%3Aworkflow+OR+ti%3Ascaffold+OR+ti%3Amemory%29+AND+%28abs%3Aevolv%2A+OR+abs%3Aself-improv%2A+OR+abs%3Aoptimiz%2A%29+AND+submittedDate%3A%5B202611110000+TO+202612152359%5D&start=0&max_results=100&sortBy=submittedDate&sortOrder=descending",
+      "total_results": 56,
+      "fetched": 56,
       "status": "complete"
     },
     {
-      "query": "(ti:agent OR ti:harness) AND (ti:transfer OR ti:adaptation OR ti:evolution) AND submittedDate:[202611100000 TO 202611182359]",
-      "url": "https://export.arxiv.org/api/query?search_query=%28ti%3Aagent+OR+ti%3Aharness%29+AND+%28ti%3Atransfer+OR+ti%3Aadaptation+OR+ti%3Aevolution%29+AND+submittedDate%3A%5B202611100000+TO+202611182359%5D&start=0&max_results=500&sortBy=submittedDate&sortOrder=descending",
-      "checked_at": "2026-11-18T17:18:45.610045+00:00",
-      "count": 26,
-      "total_results": 26,
+      "query": "(abs:\"agentic\" OR abs:\"coding agent\") AND (abs:\"self-evolving\" OR abs:\"self-improving\" OR abs:\"skill library\" OR abs:\"harness\") AND submittedDate:[202611110000 TO 202612152359]",
+      "url": "https://export.arxiv.org/api/query?search_query=%28abs%3A%22agentic%22+OR+abs%3A%22coding+agent%22%29+AND+%28abs%3A%22self-evolving%22+OR+abs%3A%22self-improving%22+OR+abs%3A%22skill+library%22+OR+abs%3A%22harness%22%29+AND+submittedDate%3A%5B202611110000+TO+202612152359%5D&start=0&max_results=100&sortBy=submittedDate&sortOrder=descending",
+      "total_results": 656,
+      "fetched": 100,
+      "status": "complete"
+    },
+    {
+      "query": "(ti:\"continual\" OR ti:\"lifelong\") AND (ti:agent OR ti:agents) AND (abs:skill OR abs:memory OR abs:harness OR abs:self-improv*) AND submittedDate:[202611110000 TO 202612152359]",
+      "url": "https://export.arxiv.org/api/query?search_query=%28ti%3A%22continual%22+OR+ti%3A%22lifelong%22%29+AND+%28ti%3Aagent+OR+ti%3Aagents%29+AND+%28abs%3Askill+OR+abs%3Amemory+OR+abs%3Aharness+OR+abs%3Aself-improv%2A%29+AND+submittedDate%3A%5B202611110000+TO+202612152359%5D&start=0&max_results=100&sortBy=submittedDate&sortOrder=descending",
+      "total_results": 13,
+      "fetched": 13,
       "status": "complete"
     }
   ],

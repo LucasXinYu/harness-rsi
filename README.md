@@ -8,6 +8,8 @@
 
 <p align="center"><a href="#video-overview">Video</a> · <a href="#what-we-study">Our work</a> · <a href="#compare-the-mechanisms">Compare mechanisms</a> · <a href="#evidence-you-can-trace">Evidence</a> · <a href="#maintenance-and-versions">Maintenance</a> · <a href="#citation">Citation</a> · <a href="#authors">Authors</a></p>
 
+**December 15 broad RSI literature update (v0.10.0).** Broad five-query arXiv sweep (Nov 11–Dec 15) plus HF v0.9.0 reconciliation adds 24 papers (376 total) and 13 primary-checked evidence records covering meta-editing (Waiting for Gödel), overfitting verification, SearchEvo, HarnessWorld, HarnessWeaver, CoEvo-RSI, MLEvolver, token efficiency and Robota-RSI. [Read the comparisons](docs/LITERATURE_UPDATE_2026-12-15.md).
+
 **December 14 literature update.** Five studies examine continual self-improvement memory (SIM), structured workflow surfaces (SWO), verified shared skills (S-Code), cross-context disclosure confinement and behavioral-evidence skill consolidation (SkillContour). [Read the comparisons](docs/LITERATURE_UPDATE_2026-12-14.md).
 
 **November 18 literature update.** Four studies examine modular gates, skill repair, robot adaptation and stale skills. [Read the comparisons](docs/LITERATURE_UPDATE_2026-11-18.md).
@@ -67,11 +69,11 @@ The interactive site lets you choose **any two domains** and switch between inte
 
 ## Evidence dataset
 
-**Harness RSI Evidence Dataset v0.9.0** contains **175 category–source records, 142 distinct works and 75 scoped signals**. This release adds five records. [Release note](docs/LITERATURE_UPDATE_2026-12-14.md). Records are not independent interventions.
+**Harness RSI Evidence Dataset v0.10.0** contains **188 category–source records, 155 distinct works and 88 scoped signals**. This release adds thirteen records (reconciling HF v0.9.0 plus ten newly verified RSI studies). [Release note](docs/LITERATURE_UPDATE_2026-12-15.md). Records are not independent interventions.
 
-**90 records with documented primary-source checks · 85 inherited narrative records · 0 independently human-adjudicated records.** Review provenance, training boundaries, transfer regimes, selection rules and scientific corrections are explicit. Seventeen checked records carry no coded outcome.
+**103 records with documented primary-source checks · 85 inherited narrative records · 0 independently human-adjudicated records.** Review provenance, training boundaries, transfer regimes, selection rules and scientific corrections are explicit. Seventeen checked records carry no coded outcome.
 
-[Inspect the dataset](https://lucasxinyu.github.io/harness-rsi/dataset/) · [Hugging Face dataset](https://huggingface.co/datasets/lucas1026/harness-rsi-evidence) · [Dataset card](docs/dataset/v0.9.0/DATASET_CARD.md) · [Curation protocol](DATASET_PROTOCOL.md) · [JSON](docs/dataset/v0.9.0/dataset.json) · [Normalized CSV](docs/dataset/v0.9.0/records.csv) · [Schema](docs/dataset/v0.9.0/schema.json) · [Quality report](docs/dataset/v0.9.0/quality-report.json) · [Corrections](docs/dataset/v0.9.0/corrections.json)
+[Inspect the dataset](https://lucasxinyu.github.io/harness-rsi/dataset/) · [Hugging Face dataset](https://huggingface.co/datasets/lucas1026/harness-rsi-evidence) · [Dataset card](docs/dataset/v0.10.0/DATASET_CARD.md) · [Curation protocol](DATASET_PROTOCOL.md) · [JSON](docs/dataset/v0.10.0/dataset.json) · [Normalized CSV](docs/dataset/v0.10.0/records.csv) · [Schema](docs/dataset/v0.10.0/schema.json) · [Quality report](docs/dataset/v0.10.0/quality-report.json) · [Corrections](docs/dataset/v0.10.0/corrections.json)
 
 This is targeted AI-assisted source inspection, not independent reproduction or exhaustive coverage. **Project-owned annotations and compilation are CC BY 4.0; third-party rights are excluded.** See [the license scope](LICENSE-DATA.md). [Historical v0.1.0](docs/dataset/v0.1.0/dataset.json) is preserved byte-for-byte; its HarnessX hit-rate interpretation is superseded by the correction notice.
 
@@ -103,8 +105,8 @@ We will continue to add verified studies, benchmark-level harness changes and re
 | State | Date | What it means |
 | :-- | :-- | :-- |
 | **Frozen paper evidence** | 2026-10-01 | 95 category–source records; evidence export dated 2026-10-10 |
-| **Living literature collection** | 2026-12-14 | Search horizon; 352 papers and 11 official resources; collection updated 2026-12-14 |
-| **Website update** | 2026-12-14 | Continual self-improvement memory, structured surfaces, verified skills and safety confinement; see [release notes](docs/updates.json) for the scope of this update |
+| **Living literature collection** | 2026-12-15 | Search horizon; 376 papers and 11 official resources; collection updated 2026-12-15 |
+| **Website update** | 2026-12-15 | Broad Nov–Dec RSI sweep, HF v0.9.0 reconciliation and Evidence Dataset v0.10.0; see [release notes](docs/updates.json) for the scope of this update |
 
 **Our maintenance commitments**
 
@@ -122,11 +124,11 @@ The workflow is **find and screen → trace the actual change → revise compari
 
 ## Living collection
 
-**352 collected papers & manuscripts** · **11 official resources** · Collection updated **2026-12-14**
+**376 collected papers & manuscripts** · **11 official resources** · Collection updated **2026-12-15**
 
 ![Cumulative collected literature by release month](docs/assets/collection-growth.svg)
 
-This collection is broader and newer than the frozen domain evidence. It includes surveys, adjacent methods, benchmarks and supporting work. **338/352** papers have known release months; year-only and undated records stay in the total but are not plotted. Resources are counted separately. These are collection statistics, not a census of the field or a count of methods achieving RSI.
+This collection is broader and newer than the frozen domain evidence. It includes surveys, adjacent methods, benchmarks and supporting work. **362/376** papers have known release months; year-only and undated records stay in the total but are not plotted. Resources are counted separately. These are collection statistics, not a census of the field or a count of methods achieving RSI.
 
 <details><summary>Monthly counts and actual collection updates</summary>
 
@@ -136,11 +138,11 @@ Publication dates use the first arXiv submission where available, then recorded 
 
 | Collection snapshot | Papers | Resources |
 | :-- | --: | --: |
-| 2026-11-15 | 336 | 11 |
 | 2026-11-16 | 339 | 11 |
 | 2026-11-17 | 343 | 11 |
 | 2026-11-18 | 347 | 11 |
 | 2026-12-14 | 352 | 11 |
+| 2026-12-15 | 376 | 11 |
 
 </details>
 

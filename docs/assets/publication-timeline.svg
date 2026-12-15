@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="390" viewBox="0 0 1000 390" role="img" aria-labelledby="title desc">
 <title id="title">Collected papers by publication month · 2026</title>
-<desc id="desc">2026-01: 3; 2026-02: 2; 2026-03: 5; 2026-04: 6; 2026-05: 14; 2026-06: 12; 2026-07: 24; 2026-08: 34; 2026-09: 69; 2026-10: 75; 2026-11: 36; 2026-12: 3 (partial month). Counts describe the survey collection, including related work, not all papers in the field.</desc>
+<desc id="desc">2026-01: 3; 2026-02: 2; 2026-03: 5; 2026-04: 6; 2026-05: 14; 2026-06: 12; 2026-07: 24; 2026-08: 34; 2026-09: 69; 2026-10: 75; 2026-11: 43; 2026-12: 20 (partial month). Counts describe the survey collection, including related work, not all papers in the field.</desc>
 <rect width="1000" height="390" rx="12" fill="#0c1521"/>
 <g font-family="Arial,sans-serif" font-size="13" fill="#e9f2f6">
-<text x="28" y="34" font-size="21">Collected papers by publication month</text><text x="28" y="57" fill="#9eb3c6">2026 · Search through 2026-12-14</text>
+<text x="28" y="34" font-size="21">Collected papers by publication month</text><text x="28" y="57" fill="#9eb3c6">2026 · Search through 2026-12-15</text>
 <path d="M64 305.0h895" stroke="#283b4b"/>
 <text x="52" y="309.0" text-anchor="end" fill="#9eb3c6">0</text>
 <path d="M64 250.0h895" stroke="#283b4b"/>
@@ -44,10 +44,10 @@
 <rect x="751.7" y="98.8" width="41.8" height="206.2" rx="3" fill="#8ec6ff"/>
 <text x="772.5" y="88.8" text-anchor="middle">75</text>
 <text x="772.5" y="329" text-anchor="middle" fill="#9eb3c6">Oct</text>
-<rect x="826.2" y="206.0" width="41.8" height="99.0" rx="3" fill="#8ec6ff"/>
-<text x="847.1" y="196.0" text-anchor="middle">36</text>
+<rect x="826.2" y="186.8" width="41.8" height="118.2" rx="3" fill="#8ec6ff"/>
+<text x="847.1" y="176.8" text-anchor="middle">43</text>
 <text x="847.1" y="329" text-anchor="middle" fill="#9eb3c6">Nov</text>
-<rect x="900.8" y="296.8" width="41.8" height="8.2" rx="3" fill="#ffc080"/>
-<text x="921.7" y="286.8" text-anchor="middle">3</text>
+<rect x="900.8" y="250.0" width="41.8" height="55.0" rx="3" fill="#ffc080"/>
+<text x="921.7" y="240.0" text-anchor="middle">20</text>
 <text x="921.7" y="329" text-anchor="middle" fill="#9eb3c6">Dec*</text>
-<text x="28" y="368" fill="#9eb3c6">* Partial month. Known release months: 338/352 papers. Official resources are excluded.</text></g></svg>
+<text x="28" y="368" fill="#9eb3c6">* Partial month. Known release months: 362/376 papers. Official resources are excluded.</text></g></svg>

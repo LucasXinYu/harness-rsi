@@ -1,8 +1,8 @@
 {
-  "version": "0.9.0",
+  "version": "0.10.0",
   "status": "released",
-  "prepared_on": "2026-12-14",
-  "released_on": "2026-12-14",
-  "path": "dataset/v0.9.0/dataset.json",
-  "sha256": "6ca2d508a73e8efc4fd2cea2850425f672f3d780750cbf9f32b26e9f99a0c685"
+  "prepared_on": "2026-12-15",
+  "released_on": "2026-12-15",
+  "path": "dataset/v0.10.0/dataset.json",
+  "sha256": "4cfa03986772436904f94ddc2c73785a46b775db2101a3ad765264e02cd368d6"
 }

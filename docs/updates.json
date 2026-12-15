@@ -17,6 +17,18 @@
   ],
   "releases": [
     {
+      "id": "literature-2026-12-15",
+      "date": "2026-12-15",
+      "kind": "website",
+      "title": "Broad Nov–Dec RSI sweep, HF v0.9.0 reconciliation and Evidence Dataset v0.10.0",
+      "records": 95,
+      "changes": [
+        "Broad five-query arXiv sweep (Nov 11–Dec 15, 238 new candidates) plus HF v0.9.0 reconciliation brings the living bibliography to 376 papers and 11 resources (+24 papers).",
+        "Evidence v0.10.0 adds 13 primary-source-checked records (188 records, 155 works, 88 scoped signals, 103 primary checks), including Waiting for Gödel, SearchEvo, HarnessWorld, HarnessWeaver, CoEvo-RSI, MLEvolver and Robota-RSI.",
+        "Reconciles GitHub and Hugging Face histories cleanly at v0.10.0 without overwriting any published version."
+      ]
+    },
+    {
       "id": "literature-2026-12-14",
       "date": "2026-12-14",
       "kind": "website",

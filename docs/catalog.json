@@ -1,29 +1,29 @@
 {
   "config": {
     "title": "Harness RSI",
-    "search_cutoff": "2026-12-14",
-    "updated_on": "2026-12-14",
+    "search_cutoff": "2026-12-15",
+    "updated_on": "2026-12-15",
     "repository_url": "https://github.com/LucasXinYu/harness-rsi",
     "baseline_note": "Initial import of the existing survey collection. Earlier collection dates are unknown.",
     "source_sha256": "9e405ca467f8c9c586527bd9e79c36befe4d6f7f2fcc0f1600efe3f29b26d70f"
   },
   "stats": {
-    "papers": 352,
+    "papers": 376,
     "resources": 11,
     "categories": {
       "Surveys, Definitions, and Conceptual Frameworks": 35,
-      "Harness Optimization and Search Workflows": 56,
-      "Model and Policy Training, Harness Co-Evolution, and Distillation": 33,
-      "Self-Modification and Meta-Level Improvement": 22,
-      "Memory, Context, Skills, and Experience Reuse": 58,
-      "Benchmarks for Harness Optimization and Adaptation": 8,
-      "Generalization, Evaluation Methodology, and Safety": 44,
-      "Agent Architectures and Harness Infrastructure": 24,
+      "Harness Optimization and Search Workflows": 59,
+      "Model and Policy Training, Harness Co-Evolution, and Distillation": 34,
+      "Self-Modification and Meta-Level Improvement": 23,
+      "Memory, Context, Skills, and Experience Reuse": 61,
+      "Benchmarks for Harness Optimization and Adaptation": 12,
+      "Generalization, Evaluation Methodology, and Safety": 49,
+      "Agent Architectures and Harness Infrastructure": 26,
       "Prompt, Workflow, and Program Optimization": 20,
       "Task-Time Search and Output Refinement (Adjacent Work)": 6,
       "Downstream Task Benchmarks": 16,
       "Official Benchmark and Implementation Resources": 11,
-      "Additional Task-Domain Harness Evolution": 30
+      "Additional Task-Domain Harness Evolution": 35
     },
     "monthly": {
       "2022-10": 1,
@@ -62,8 +62,8 @@
       "2026-08": 34,
       "2026-09": 69,
       "2026-10": 75,
-      "2026-11": 36,
-      "2026-12": 3
+      "2026-11": 43,
+      "2026-12": 20
     },
     "focus_monthly": {
       "2026-02": 1,
@@ -75,12 +75,13 @@
       "2026-08": 6,
       "2026-09": 13,
       "2026-10": 14,
-      "2026-11": 5
+      "2026-11": 6,
+      "2026-12": 2
     },
-    "monthly_coverage": 338,
+    "monthly_coverage": 362,
     "date_precision": {
       "month": 8,
-      "day": 330,
+      "day": 354,
       "year": 13,
       "unknown": 1
     },
@@ -168,6 +169,11 @@
       {
         "date": "2026-12-14",
         "papers": 352,
+        "resources": 11
+      },
+      {
+        "date": "2026-12-15",
+        "papers": 376,
         "resources": 11
       }
     ]
@@ -7431,6 +7437,486 @@
         "precision": "day",
         "basis": "First submission date in the arXiv version history.",
         "source": "https://arxiv.org/abs/2612.10097v1"
+      }
+    },
+    {
+      "id": "ahe_beta_requirement_evolution2026",
+      "title": "Agentic Harness Engineering Beta: Requirement-Centered Evolution of Agent Harnesses",
+      "authors": "Jiahang Lin and Jiahao Chen and Yiding Wang and Shichun Liu and Chengjun Pan and Shihan Dou and Honglin Guo and Yuyang Hu and Changhao Jiang and Zhenhua Han and Hang Yan and Qi Zhang and Tao Gui and Xuanjing Huang",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2611.24924v1",
+      "venue": "arXiv preprint arXiv:2611.24924",
+      "doi": null,
+      "arxiv": "2611.24924",
+      "category": "Harness Optimization and Search Workflows",
+      "kind": "paper",
+      "summary": "Turns simulated-user sessions into verified issues, requirements and implemented harness changes through triage, design review and code review. On GLM-5.3, the unchanged Flash-evolved harness raised pass@1 from 23.7% to 39.5%, while execution tokens rose from 1.91M to 1.99M per task.",
+      "added_on": "2026-12-15",
+      "release": {
+        "value": "2026-11-18",
+        "precision": "day",
+        "basis": "First submission date in the arXiv version history.",
+        "source": "https://arxiv.org/abs/2611.24924v1"
+      }
+    },
+    {
+      "id": "guard_regret_guided_rsi2026",
+      "title": "GUARD: Stabilizing Recursive Self-Improvement with Regret Guidance",
+      "authors": "Minghe Zhang and Xuetao Kang and Yifei Ming and Yanfei Chen and Han Yu and Yufan Zhuang and Chen-Yu Lee",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2611.23476v1",
+      "venue": "arXiv preprint arXiv:2611.23476",
+      "doi": null,
+      "arxiv": "2611.23476",
+      "category": "Generalization, Evaluation Methodology, and Safety",
+      "kind": "paper",
+      "summary": "Uses task-derived checklists, regression-aware repair priorities and parallel candidate harnesses. A rejection ledger and a net-gain-versus-hurt gate guide subsequent edits. On hosted EvoHarnessBench Calendar, GUARD reported 80.80% final accuracy and 58.14% solved versus 71.91% and 48.84% for the static seed harness.",
+      "added_on": "2026-12-15",
+      "release": {
+        "value": "2026-11-17",
+        "precision": "day",
+        "basis": "First submission date in the arXiv version history.",
+        "source": "https://arxiv.org/abs/2611.23476v1"
+      }
+    },
+    {
+      "id": "arise_enterprise_memory2026",
+      "title": "ARISE: Practical Self-Evolving Memory for Accurate and Cost-Efficient Enterprise Agents",
+      "authors": "Jiangyun Zhang and Zhou Tang and Kristen Surrao and Zhiyu Chen and Albert Guan and Tor Nitayanont and Yupei Zhang and Roopali Singh and Yunkai Xiao and Shreya Pandit and Julia Huang and Shayan Ali Akbar and Erwin Cornejo and Yuan Li and Yi Zhang",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2611.23588v1",
+      "venue": "arXiv preprint arXiv:2611.23588",
+      "doi": null,
+      "arxiv": "2611.23588",
+      "category": "Memory, Context, Skills, and Experience Reuse",
+      "kind": "paper",
+      "summary": "Stores scoped failure corrections and consolidates them into a bounded set of reusable rules injected into an unchanged agent prompt and tool setup. For Sonnet 4.6 on tau2-bench airline tasks, ARISE-Teacher reduced pass^4 from 75.0% to 68.3% and mean trial success from 81.2% to 77.5%.",
+      "added_on": "2026-12-15",
+      "release": {
+        "value": "2026-11-17",
+        "precision": "day",
+        "basis": "First submission date in the arXiv version history.",
+        "source": "https://arxiv.org/abs/2611.23588v1"
+      }
+    },
+    {
+      "id": "skillbuffbench2026",
+      "title": "SkillBuffBench: Measuring What Agent Skills Contribute across Harnesses, Models, Skill Access Modes and Memory",
+      "authors": "Gengyue Dong and Ye Wei and Zheng Zhu and Yidong Han and Jiale Miao and Guanghui Li",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2611.22017v1",
+      "venue": "arXiv preprint arXiv:2611.22017",
+      "doi": null,
+      "arxiv": "2611.22017",
+      "category": "Benchmarks for Harness Optimization and Adaptation",
+      "kind": "paper",
+      "summary": "Protocol-only benchmark proposal measuring what agent skills contribute across harnesses, models, skill access modes, and memory; included from the November 19 HF v0.9.0 bibliography update without empirical signals.",
+      "added_on": "2026-12-15",
+      "release": {
+        "value": "2026-11-17",
+        "precision": "day",
+        "basis": "First submission date in the arXiv version history.",
+        "source": "https://arxiv.org/abs/2611.22017v1"
+      }
+    },
+    {
+      "id": "waiting_for_godel2026",
+      "title": "Waiting for Gödel: Do Self-Improving Agents Improve at Improving?",
+      "authors": "Anja Surina and Thomas Foster and Louis Kirsch and Edward Hughes",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2612.06167v1",
+      "venue": "arXiv preprint arXiv:2612.06167",
+      "doi": null,
+      "arxiv": "2612.06167",
+      "category": "Self-Modification and Meta-Level Improvement",
+      "kind": "paper",
+      "summary": "Recursive self-improvement (RSI) is a feedback loop in which improvements to a system also make it better at producing further improvements. As AI models contribute to the research and engineering behind their successors, measuring the strength of this feedback becomes increasingly important. Attempting to detect RSI by looking for accelerating benchmark performance can be misleading - benchmark improvements do not necessarily isolate changes in a system's ability to produce further improvements. We distinguish two roles of a self-improving agent: the editor making a modification and the target being modified. By comparing initial and self-mo",
+      "added_on": "2026-12-15",
+      "release": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "First submission date in the arXiv version history.",
+        "source": "https://arxiv.org/abs/2612.06167v1"
+      }
+    },
+    {
+      "id": "mitigating_overfitting_rsi2026",
+      "title": "Mitigating Overfitting in Recursive Self-Improvement via Information-Theoretic and Calibrated Semantic Verification",
+      "authors": "Jinyuan Liu and Zhicheng Zhao",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2612.19209v1",
+      "venue": "arXiv preprint arXiv:2612.19209",
+      "doi": null,
+      "arxiv": "2612.19209",
+      "category": "Generalization, Evaluation Methodology, and Safety",
+      "kind": "paper",
+      "summary": "Deploying LLM agents in evolving workflows relies on recursive self-improvement (RSI) of the agent harness---iteratively revising skill files (SKILL.md) and Python wrappers against a small operational suite ($D_{\\mathrm{ev}}$) around frozen weights. While harness updates improve $D_{\\mathrm{ev}}$, deployed agents frequently degrade under out-of-distribution traffic ($D_{\\mathrm{ood}}$). Existing regularizers pair task-ID denylists with token-cost penalties, missing paraphrased entity/PII leaks while favoring verification-omitting heuristics that cut token usage. We show harness overfitting spans two regimes: (i) information-inefficient memori",
+      "added_on": "2026-12-15",
+      "release": {
+        "value": "2026-12-11",
+        "precision": "day",
+        "basis": "First submission date in the arXiv version history.",
+        "source": "https://arxiv.org/abs/2612.19209v1"
+      }
+    },
+    {
+      "id": "searchevo_harness_rsi2026",
+      "title": "Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement",
+      "authors": "Xikai Liu and Chunyang Li and Yingxin Li and Kaiyu Jiang and Bin Wen and Tingting Gao",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2612.15230v1",
+      "venue": "arXiv preprint arXiv:2612.15230",
+      "doi": null,
+      "arxiv": "2612.15230",
+      "category": "Harness Optimization and Search Workflows",
+      "kind": "paper",
+      "summary": "A search agent's open-web capabilities depend not only on model weights but also on its harness, motivating test-time Harness Recursive Self-Improvement (Harness RSI). However, applying existing methods to open-web search presents challenges in verification, attribution, and editing: silent retrieval failures and noisy judge scores undermine verification, coupled layers without a causal ordering complicate failure attribution, and long, noisy execution trajectories make edit effects difficult to predict. We introduce SearchEvo, comprising two components: (1) a seven-layer decomposition that separates three Locked Evaluation Layers (sandbox, z",
+      "added_on": "2026-12-15",
+      "release": {
+        "value": "2026-12-09",
+        "precision": "day",
+        "basis": "First submission date in the arXiv version history.",
+        "source": "https://arxiv.org/abs/2612.15230v1"
+      }
+    },
+    {
+      "id": "harnessworld_lookahead2026",
+      "title": "HarnessWorld: Learning to Look Ahead for Efficient Recursive Self-Improvement of Agent Harnesses",
+      "authors": "Jiakang Yu and Yun Chen and Jian Yang and Pinyan Lu and Guanhua Chen",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2612.15249v1",
+      "venue": "arXiv preprint arXiv:2612.15249",
+      "doi": null,
+      "arxiv": "2612.15249",
+      "category": "Harness Optimization and Search Workflows",
+      "kind": "paper",
+      "summary": "Recursive self-improvement allows agents to automate part of harness design by revising the software that governs how they act. Testing candidate edits across tasks requires repeated model calls and environment interactions. A world model could reduce this cost by predicting edit effects before execution. Yet one-step scores can undervalue edits that enable later gains, and a fixed model may lose accuracy as state and edit distributions shift. We introduce HarnessWorld, which models harness edits as state transitions and jointly predicts agent behavior and task performance. During multi-step lookahead, HarnessWorld proposes follow-up edits fr",
+      "added_on": "2026-12-15",
+      "release": {
+        "value": "2026-12-09",
+        "precision": "day",
+        "basis": "First submission date in the arXiv version history.",
+        "source": "https://arxiv.org/abs/2612.15249v1"
+      }
+    },
+    {
+      "id": "harnessweaver_continual2026",
+      "title": "HarnessWeaver: Continual Self-Improvement through Task-Conditioned Harness Composition and Model Routing",
+      "authors": "Xiaoqian Zhang and Jiacheng Yao and Pujun Zheng and Chenyang Gu and Yufeng Duan and Guoxiu He",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2612.16328v1",
+      "venue": "arXiv preprint arXiv:2612.16328",
+      "doi": null,
+      "arxiv": "2612.16328",
+      "category": "Agent Architectures and Harness Infrastructure",
+      "kind": "paper",
+      "summary": "Continual self-improvement requires agents to use accumulated experience on subsequent tasks, yet failures may arise from limited executor capability or from inadequate planning, tool use, and execution control in the harness. We introduce HarnessWeaver, a two-timescale framework for continual self-improvement through task-conditioned model routing and harness composition without training model parameters. At task time, the Weaver uses accumulated evidence to select an executor and compatible components from a typed Living Pool. Between rounds, it proposes model, harness, or joint revisions according to failure mechanisms and uses execution-b",
+      "added_on": "2026-12-15",
+      "release": {
+        "value": "2026-12-10",
+        "precision": "day",
+        "basis": "First submission date in the arXiv version history.",
+        "source": "https://arxiv.org/abs/2612.16328v1"
+      }
+    },
+    {
+      "id": "coevo_rsi2026",
+      "title": "CoEvo-RSI: A Recursive Self-Improvement Framework for Long-Horizon Model–Harness Co-Evolution",
+      "authors": "Junde Wu and Jiayuan Zhu and Minhao Hu and Weixiang Shen and Fenglin Liu and Jiazhen Pan and Qirong Ho and Min Xu",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2612.06756v1",
+      "venue": "arXiv preprint arXiv:2612.06756",
+      "doi": null,
+      "arxiv": "2612.06756",
+      "category": "Model and Policy Training, Harness Co-Evolution, and Distillation",
+      "kind": "paper",
+      "summary": "LLM-based agents now often couple a foundation model with an execution harness that determines what the model observes and how its actions are carried out. Recent work has begun enabling agents to self-improve their own harnesses. However, evolving the harness alone can create a growing mismatch between the model and its execution interface. Recursive co-evolution addresses this asymmetry by updating both components iteratively, yet existing approaches struggle over long horizons in that feeding every trajectory to both updates introduces excessive noise and can cause collapse, while hand-crafted attribution rules become misaligned as the sys",
+      "added_on": "2026-12-15",
+      "release": {
+        "value": "2026-12-04",
+        "precision": "day",
+        "basis": "First submission date in the arXiv version history.",
+        "source": "https://arxiv.org/abs/2612.06756v1"
+      }
+    },
+    {
+      "id": "which_failure_intervention2026",
+      "title": "Which Failure Does an Intervention Repair? When Agent Interventions Help, and Where Self-Evolving Skills Stall",
+      "authors": "Zihan Jin and Gaoyuan Du and Jiate Li and Dongze Ye and Shawn Li and Yue Zhao and Defu Cao",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2611.29290v1",
+      "venue": "arXiv preprint arXiv:2611.29290",
+      "doi": null,
+      "arxiv": "2611.29290",
+      "category": "Generalization, Evaluation Methodology, and Safety",
+      "kind": "paper",
+      "summary": "An intervention that improves one agent can break another, and adding a stronger harness on top need not repair the damage. Agent interventions such as skills, harnesses, and extra inference budget are nonetheless usually credited with one average gain, measured under one setup. We ask instead when each intervention helps and which failure it repairs. A matched factorial study over nine benchmarks, four models, four skill conditions, four harness levels, and three budgets, with about 0.72 million trajectories, changes one axis at a time. No configuration is best everywhere, interventions interact rather than add, and a harness can absorb a sk",
+      "added_on": "2026-12-15",
+      "release": {
+        "value": "2026-11-22",
+        "precision": "day",
+        "basis": "First submission date in the arXiv version history.",
+        "source": "https://arxiv.org/abs/2611.29290v1"
+      }
+    },
+    {
+      "id": "demystifying_autoresearch_harness2026",
+      "title": "Demystifying the Autoresearch Harness: How Context and Skills Shape Self-Evolving Agents",
+      "authors": "Kelvin Kiu-Wai Tam and Newt Hue-Nam K. Nguyen and Tianshi Zheng and Yunxiang Mo and Weihan Li and Zhongwei Xie and Chiu Yeung Tang and Jui-Yu Ho and Yangqiu Song and Ginny Y. Wong and Simon See",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2611.28244v1",
+      "venue": "arXiv preprint arXiv:2611.28244",
+      "doi": null,
+      "arxiv": "2611.28244",
+      "category": "Memory, Context, Skills, and Experience Reuse",
+      "kind": "paper",
+      "summary": "Autoresearch agents, which autonomously design, run, and refine experiments, are accelerating scientific progress, particularly in AI research. However, existing agents rely on harnesses that combine multiple mechanisms, making it difficult to determine how individual components contribute to performance. We systematically study harness design for long-horizon, self-evolving autoresearch agents along two dimensions: context management, which determines what an agent retains from its past attempts, and skill management, which governs how it stores and reuses lessons from those attempts. Across MLE-Bench and KernelBench with gpt-oss-120b, gpt-6",
+      "added_on": "2026-12-15",
+      "release": {
+        "value": "2026-11-20",
+        "precision": "day",
+        "basis": "First submission date in the arXiv version history.",
+        "source": "https://arxiv.org/abs/2611.28244v1"
+      }
+    },
+    {
+      "id": "evaluating_rsi_token_efficiency2026",
+      "title": "Evaluating Recursive Self-Improvement for Agent Token Efficiency",
+      "authors": "Junle Li and Weijian Deng and Hehe Fan",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2612.22689v1",
+      "venue": "arXiv preprint arXiv:2612.22689",
+      "doi": null,
+      "arxiv": "2612.22689",
+      "category": "Generalization, Evaluation Methodology, and Safety",
+      "kind": "paper",
+      "summary": "Improving agent token efficiency requires more than shortening responses, as total cost depends on how the agent executes its workflow. Can recursive self-improvement (RSI) reduce this whole-task cost while keeping quality close to baseline? We adapt five representative methods to revise agent harnesses with the model fixed and select low-cost revisions under a quality constraint. Across five representative benchmarks with independent repetitions, three of the 15 method-benchmark pairs with candidates tested in both runs used fewer tokens at equal or higher mean test quality. AFlow cut token use by 79.7% on HotpotQA by sending fewer repeated ",
+      "added_on": "2026-12-15",
+      "release": {
+        "value": "2026-12-14",
+        "precision": "day",
+        "basis": "First submission date in the arXiv version history.",
+        "source": "https://arxiv.org/abs/2612.22689v1"
+      }
+    },
+    {
+      "id": "robota_rsi2026",
+      "title": "Robota-RSI: Toward Unified Harness Pre-Training, Consolidation, and Post-Training for Robot-Use Agents",
+      "authors": "Yunze Liu and Jing Wang and Jin Cao and Haonan Ge and Wenkun He and Zhuoyang Zhang and Dantong Niu and Yunong Liu and Boyi Li and Zhen Dong and Yuke Zhu and Linxi \"Jim\" Fan and Song Han and Han Cai",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2612.13193v1",
+      "venue": "arXiv preprint arXiv:2612.13193",
+      "doi": null,
+      "arxiv": "2612.13193",
+      "category": "Additional Task-Domain Harness Evolution",
+      "kind": "paper",
+      "summary": "Robota-RSI automates recursive self-improvement of robot-use harnesses. Coding agents revise harness instructions and executable tools using execution feedback while model weights remain fixed. Pre-training learns one shared strategy and executable library across source tasks. Consolidation packages tool compositions, checks, and recovery into skills exposed as native tools, producing Robota-Harness. Post-training adapts the strategy of a separate copy to each target task, retaining the inherited skills. On 34 RoboDojo configurations, Robota-Harness raises Opus 5.5 success from 9.1% to 49.4%. On jointly successful layouts, it runs 1.49 times ",
+      "added_on": "2026-12-15",
+      "release": {
+        "value": "2026-12-08",
+        "precision": "day",
+        "basis": "First submission date in the arXiv version history.",
+        "source": "https://arxiv.org/abs/2612.13193v1"
+      }
+    },
+    {
+      "id": "rsi_audit2026",
+      "title": "RSI-Audit: Measuring Frontier Agents on Auditing RL Environments for Recursive Self-Improvement",
+      "authors": "Zhengyan Shi and Yixuan Su and Anqing Zheng and Billy Porter and Jeonghye Kim and Yao Lu and Hyunwoo Kim and Qiang Zhang and Xingdi Yuan",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2612.22670v1",
+      "venue": "arXiv preprint arXiv:2612.22670",
+      "doi": null,
+      "arxiv": "2612.22670",
+      "category": "Benchmarks for Harness Optimization and Adaptation",
+      "kind": "paper",
+      "summary": "Automated evaluation and reinforcement learning (RL) rewards are a primary driving force of recursive self-improvement (RSI), yet as large language models (LLMs) generate benchmarks and RL environments faster than humans can validate them, ensuring their correctness has become a critical bottleneck. Left unchecked, flawed environments distort evaluation signals and corrupt RL training rewards, misdirecting self-improvement. We introduce RSI-Audit to measure autonomous auditing of benchmarks and training environments, curating 40 long-horizon software engineering environments where grader rejections can be verified by code execution and an LLM",
+      "added_on": "2026-12-15",
+      "release": {
+        "value": "2026-12-14",
+        "precision": "day",
+        "basis": "First submission date in the arXiv version history.",
+        "source": "https://arxiv.org/abs/2612.22670v1"
+      }
+    },
+    {
+      "id": "rsi_compass2026",
+      "title": "RSI-Compass: An Extensible Framework for Evaluating Autonomous Research, Self-Improvement, and Recursive Self-Improvement",
+      "authors": "Lucian Gu and Hugo Liu and Phoenix Yang and Qianjun Pan and Harold Liu and Daniel Zhao and Tong Li and Bob Ye and Cyrus Lin and Gilfoyle Xu and Yan Qiao and Orleans Ou and Kai Chen",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2612.18769v1",
+      "venue": "arXiv preprint arXiv:2612.18769",
+      "doi": null,
+      "arxiv": "2612.18769",
+      "category": "Benchmarks for Harness Optimization and Adaptation",
+      "kind": "paper",
+      "summary": "Whether an artificial intelligence (AI) system can learn from its own research experience to become a stronger researcher, and ultimately accelerate its own improvement, is one of the defining open problems of the field. As frontier agents begin executing long-horizon machine learning and scientific workflows, turning self-improvement (SI) and recursive self-improvement (RSI) from speculation into empirical science has become a central challenge. Yet existing evaluations leave a major blind spot: autonomous research benchmarks freeze the agent and grade only a single task outcome, whereas agent self-evolution benchmarks rely on short, simplif",
+      "added_on": "2026-12-15",
+      "release": {
+        "value": "2026-12-11",
+        "precision": "day",
+        "basis": "First submission date in the arXiv version history.",
+        "source": "https://arxiv.org/abs/2612.18769v1"
+      }
+    },
+    {
+      "id": "rsi_exam2026",
+      "title": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
+      "authors": "Xinyu Ye and Kaiwen Xiong and Haoqin Tu and Siwei Han and Haonian Ji and Junlin Chen and Meng Chen and Jianwen Chen and Shi Qiu and Wenhao Zheng and Zhaoyang Wang and Huichi Zhou and Sicong Jiang and Haoting Zhang and Jiaqi Liu and Xingbo Du and Yanqing Liu and Nuo Yi and Peng Xia and Xiaoke Huang and Lei Cai and Fang Wu and Zijun Wang and Juncheng Wu and Siyu Lin and Yixuan Wang and Yiyang Zhou and Brian R. Bartoldson and Mingyu Chen and Sasha Cui and Haoyue Dai and Daize Dong and Jiawen Du and Zhenbang Du and Ansel Kaplan Erol and Shicheng Fan and Yangzhenyu Gao and Yifeng Guan and Qijun Han and Yuwei Han and Jinghai He and Thorben Jansen and Nanshan Jia and Yingxin Jia and Yanqiong Jiang and Bhavya Kailkhura and Chenxin Li and Hangqi Li and Jiahan Li and Kaican Li and Shangzhe Li and Yiyao Li and Yuchen Li and Zhi Li and Zhixu Li and Zhongzhi Li and Zongxia Li and Yuanze Lin and Yue Liu and Zhiwei Liu and Mengyao Lu and Yifan Lu and Nanqing Luo and Satya Sai Srinath Namburi GNVV and Junzhi Ning and Peizhi Niu and Mika Okamoto and Shu Pu and Tianhao Qi and Sucheng Ren and Chandan Singh and Haoran Sun and Jiankai Sun and Yehui Tang and Bo Wang and Chao Wang and Feng Wang and Jiayu Wang and Kangrui Wang and Tianfu Wang and Yuhan Wang and Dongxia Wu and Huaijin Wu and Xiyang Wu and Renqiu Xia and Zhiqiu Xia and Weihang Xiao and Hao Xiong and Xinyu Yang and Yaolong Yu and Long Yuan and Kaide Zeng and Congyu Zhang and Rongzhi Zhang and Tiezheng Zhang and Yuhui Zhang and Zhixian Zhang and Zongzheng Zhang and Bingchen Zhao and Haoyu Zhao and Yusheng Zhao and Jie Zhu and Rojin Ziaei and Meng Fang and Jingshen Wang and Zilong Zheng and Yu An and Hector Liu and Jiawei Zhou and Yuejiang Liu and Weitong Zhang and Xiao Wang and Ying Wei and Yao Lu and Tong Xie and Sheng Wang and Dongruo Zhou and Ningyu Zhang and Jiaheng Zhang and Manling Li and Linjie Li and Zhen-Yu Zhang and Calvin Xiao and Huan-ang Gao and Patrick Diamond and Jianqing Fan and Peter Glynn and Yun Li and Tengyu Ma and Yejin Choi and David Pennock and Jun Wang and Lei Xing and Alan Yuille and James Zou and Chaithanya Bandi and Vincent Sunn Chen and Steven Dillmann and Zhen Dong and Yuyin Zhou and Junchi Yan and Hongyi Wang and Linjun Zhang and Zeyu Zheng and Cihang Xie and Huaxiu Yao",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2612.12838v1",
+      "venue": "arXiv preprint arXiv:2612.12838",
+      "doi": null,
+      "arxiv": "2612.12838",
+      "category": "Benchmarks for Harness Optimization and Adaptation",
+      "kind": "paper",
+      "summary": "Large language model (LLM) agents can autonomously perform the research loop for hours, revising code, running experiments, and incorporating the results into the next revision. However, a loop that runs is not a loop that improves: an agent can increase the metric that it observes while producing a method that fails on unseen inputs. Existing evaluations largely assess whether an agent can complete a task from a specification, leaving open whether it can improve a method that already works such that the gain holds on unseen inputs. We introduce RSI-Exam 1.0, a benchmark of 80 research tasks in six domains, with 35 public and 45 private tasks",
+      "added_on": "2026-12-15",
+      "release": {
+        "value": "2026-12-08",
+        "precision": "day",
+        "basis": "First submission date in the arXiv version history.",
+        "source": "https://arxiv.org/abs/2612.12838v1"
+      }
+    },
+    {
+      "id": "endless_harness2026",
+      "title": "Endless-Harness: Parallel Context Management and On-Demand Skill Routing for Long-Horizon Agents",
+      "authors": "Yan Wang and Guo Chen and Yijun Lu and Yichen Xiong and Ziyue Wang and Yifu Xu and Linfeng Zhang and Siheng Chen",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2612.22220v1",
+      "venue": "arXiv preprint arXiv:2612.22220",
+      "doi": null,
+      "arxiv": "2612.22220",
+      "category": "Agent Architectures and Harness Infrastructure",
+      "kind": "paper",
+      "summary": "An agent may realize that an observation matters only after it has disappeared from context. We introduce Endless-Context-Manager, a DeepSeek Harness (DSH) plugin that delegates memory management to a long-lived subagent. While the main agent works, the Context Manager records findings, tracks which claims the evidence supports, and can flag reasoning errors. It frees space by summarizing selected passages while keeping the originals accessible. We also release Skill Router, which lets the main agent load specialized procedures as the task evolves. Across four long-horizon benchmarks in mathematics, physics, and theoretical computer science, ",
+      "added_on": "2026-12-15",
+      "release": {
+        "value": "2026-12-14",
+        "precision": "day",
+        "basis": "First submission date in the arXiv version history.",
+        "source": "https://arxiv.org/abs/2612.22220v1"
+      }
+    },
+    {
+      "id": "process_sandbox_self_evolving2026",
+      "title": "Decide on a Copy, Act on Behalf: What a Process Sandbox, Can and Cannot Guarantee for Self-Evolving Agents",
+      "authors": "Yusheng Zheng and Wenhui Zhang and Cong Wang",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2612.20339v1",
+      "venue": "arXiv preprint arXiv:2612.20339",
+      "doi": null,
+      "arxiv": "2612.20339",
+      "category": "Generalization, Evaluation Methodology, and Safety",
+      "kind": "paper",
+      "summary": "An agent can write and run code over private data, saves successful scripts as skills, and call a hosted services using a secret key. A single poisoned input can turn this workflow against its owner: generated code may upload private data under an attacker's key, persist a malicious skill, or race the sandbox charged with containing it. Containment must hold even when the model is steered. We present SBX, an unprivileged Linux process sandbox for self-evolving agents. SBX combines Landlock, seccomp with staged writes and proxy-side credential injection. Its central challenge is a TOCTOU race in user notification: after a supervisor checks poi",
+      "added_on": "2026-12-15",
+      "release": {
+        "value": "2026-12-13",
+        "precision": "day",
+        "basis": "First submission date in the arXiv version history.",
+        "source": "https://arxiv.org/abs/2612.20339v1"
+      }
+    },
+    {
+      "id": "thinker_rsi2026",
+      "title": "Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot",
+      "authors": "Thinker Team and Peng Gao and Jichao Jiao and Wenhao Li and Chen Liao and Daqin Luo and Baiyu Pan and Xiao Ren and Jiyuan Wang and Yiming Wang and Xiongwei Zhao and Yu Zheng",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2612.18668v1",
+      "venue": "arXiv preprint arXiv:2612.18668",
+      "doi": null,
+      "arxiv": "2612.18668",
+      "category": "Additional Task-Domain Harness Evolution",
+      "kind": "paper",
+      "summary": "Building autonomous humanoid robots requires not only diverse motor skills but also the ability to reason, coordinate, and improve through experience. We introduce Thinker-RSI, a self-improving agentic robot harness that unifies high-level reasoning, skill orchestration, and real-time control for tabletop manipulation and whole-body loco-manipulation. {Thinker-RSI adopts a three-system architecture, integrating a reasoning agent (S2), a heterogeneous skill library (S1), and a real-time control system (S0). By combining vision-language-action models, world-action models, geometry-conditioned motion generation, and direct inverse kinematics, Th",
+      "added_on": "2026-12-15",
+      "release": {
+        "value": "2026-12-11",
+        "precision": "day",
+        "basis": "First submission date in the arXiv version history.",
+        "source": "https://arxiv.org/abs/2612.18668v1"
+      }
+    },
+    {
+      "id": "r2si_robot2026",
+      "title": "R^2SI: Recursive Robot Self-Improvement for Generalizable Embodied Agents",
+      "authors": "Honglin Zhang and Xvyuan Liu and Zhaolu Wang and Wentao Jiang and Zhiheng Zheng and Yuwei Du and Chunjia Zhu and Zinuo Zhang and Changxi Wen and Shengyuan Wang and Xiaoqian Qi and Xin Jin and Zhaokun Yue and Haisheng Su and Wei Wu and Fengli Xu and Chen Gao and Yong Li",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2612.11024v1",
+      "venue": "arXiv preprint arXiv:2612.11024",
+      "doi": null,
+      "arxiv": "2612.11024",
+      "category": "Additional Task-Domain Harness Evolution",
+      "kind": "paper",
+      "summary": "Robot agents can recover from a failed attempt, but improving later tasks requires retaining the correction in a form that applies to new objects and scenes. We present R$^2$SI (Recursive Robot Self-Improvement), which revises the shared instructions, Python tools, and execution settings used by one robot agent across tasks. The reasoning and policy model weights remain fixed. The Robot Agent uses a retrieved demonstration as a task example and shared Skills as instructions for operation, verification, and recovery. A Recursion Agent reviews records from completed episodes, proposes edits to the shared instructions and tools, and compares can",
+      "added_on": "2026-12-15",
+      "release": {
+        "value": "2026-12-07",
+        "precision": "day",
+        "basis": "First submission date in the arXiv version history.",
+        "source": "https://arxiv.org/abs/2612.11024v1"
+      }
+    },
+    {
+      "id": "evidence_grounded_robot_harness2026",
+      "title": "Evidence-Grounded Trajectory Diagnosis for Robot Harness Improvement",
+      "authors": "Sida He and Lingxi Xie and Yunning Cao and Pengfei Chen and Kaiwen Duan and Jiannan Ge and Xinyue Huo and Jiacheng Shao and Qi Tian",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2612.05648v1",
+      "venue": "arXiv preprint arXiv:2612.05648",
+      "doi": null,
+      "arxiv": "2612.05648",
+      "category": "Additional Task-Domain Harness Evolution",
+      "kind": "paper",
+      "summary": "Improving a robot harness requires understanding not just whether an execution failed, but exactly what happened and why. We introduce a four-stage trajectory diagnosis workflow that (1) describes the full execution chronologically, (2) organizes physical events alongside task progress and planner decisions, (3) evaluates candidate causes against observable facts, and (4) verifies the report against the original evidence to fix errors and omissions. Its central rule is to preserve visible physical events while checking their causes and claims about the planner's knowledge separately. Evaluated on 193 newly collected RoboCasa365 failure trajec",
+      "added_on": "2026-12-15",
+      "release": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "First submission date in the arXiv version history.",
+        "source": "https://arxiv.org/abs/2612.05648v1"
+      }
+    },
+    {
+      "id": "gamerecon_rsi2026",
+      "title": "GameRecon: Benchmarking and Advancing Interactive World Reconstruction through Recursive Self-Improvement",
+      "authors": "Hongmin Zhan and Fanrui Zhang and Guoxin Wang and Yunwei Jiang and Sizhuo Zhou and Tianqi You and Jiawei Liu and Zheng-Jun Zha and Kaipeng Zhang",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2612.08539v1",
+      "venue": "arXiv preprint arXiv:2612.08539",
+      "doi": null,
+      "arxiv": "2612.08539",
+      "category": "Additional Task-Domain Harness Evolution",
+      "kind": "paper",
+      "summary": "Games provide controllable microcosms of the real world, where reconstruction requires recovering visual appearance and the complex dynamics governing action-driven evolution. We introduce GameRecon-Bench, a benchmark comprising 32 games implemented using browser-based technologies, Three.js, and Godot, where multimodal agents use a unified action-observation interface to explore reference games without source-code access and reconstruct offline-runnable replicas within a fixed time budget. To assess reconstruction fidelity, we develop a function-aware evaluation framework based on game-specific semantic trees that organize runtime, visual, a",
+      "added_on": "2026-12-15",
+      "release": {
+        "value": "2026-12-05",
+        "precision": "day",
+        "basis": "First submission date in the arXiv version history.",
+        "source": "https://arxiv.org/abs/2612.08539v1"
+      }
+    },
+    {
+      "id": "autoseco_skill_evolution2026",
+      "title": "AutoSECO: Automated Skill Evolution for Cross-Problem Combinatorial Optimization with General-Purpose LLM Agents",
+      "authors": "Zirui Zhu and Cong Zhang and Ni Zhang and Kuan Xu and Zhiguang Cao",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2611.30139v1",
+      "venue": "arXiv preprint arXiv:2611.30139",
+      "doi": null,
+      "arxiv": "2611.30139",
+      "category": "Memory, Context, Skills, and Experience Reuse",
+      "kind": "paper",
+      "summary": "General-purpose large language model (LLM) agents can develop complete solvers for combinatorial optimization problems. Their specialization, however, often relies on workflows engineered for individual problems, limiting the reuse of development expertise. We propose AutoSECO, an automated skill evolution method that learns reusable solver-development guidance from experience. The challenge is that external evaluation measures the completed solver, while the skill guides decisions during development. AutoSECO connects this feedback to guidance deficiencies by tracing performance shortfalls through solver code and recorded development decisio",
+      "added_on": "2026-12-15",
+      "release": {
+        "value": "2026-11-23",
+        "precision": "day",
+        "basis": "First submission date in the arXiv version history.",
+        "source": "https://arxiv.org/abs/2611.30139v1"
       }
     }
   ]

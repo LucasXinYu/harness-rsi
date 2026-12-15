@@ -607,5 +607,173 @@
     "decision": "included",
     "reason": "Pinned primary text supports mixed-initiative skill consolidation review evaluation in Abstract and Sections 4–5.",
     "screened_on": "2026-12-14"
+  },
+  {
+    "key": "ahe_beta_requirement_evolution2026",
+    "url": "https://arxiv.org/abs/2611.24924v1",
+    "decision": "included",
+    "reason": "Pinned full text supports the scoped contrast in Sections 3, 4.1 and 4.4, Table 4, Appendix E.",
+    "screened_on": "2026-11-19"
+  },
+  {
+    "key": "guard_regret_guided_rsi2026",
+    "url": "https://arxiv.org/abs/2611.23476v1",
+    "decision": "included",
+    "reason": "Pinned full text supports the scoped contrast in Sections 4.4–5 and 6.2, Table 2.",
+    "screened_on": "2026-11-19"
+  },
+  {
+    "key": "arise_enterprise_memory2026",
+    "url": "https://arxiv.org/abs/2611.23588v1",
+    "decision": "included",
+    "reason": "Pinned full text supports the scoped contrast in Sections 3.3–4.3, Limitations and Appendix B.2.",
+    "screened_on": "2026-11-19"
+  },
+  {
+    "key": "skillbuffbench2026",
+    "url": "https://arxiv.org/abs/2611.22017v1",
+    "decision": "bibliography_only",
+    "reason": "Full-text benchmark protocol; evaluation ongoing. No empirical signal included.",
+    "screened_on": "2026-11-19"
+  },
+  {
+    "key": "waiting_for_godel2026",
+    "url": "https://arxiv.org/abs/2612.06167v1",
+    "decision": "included",
+    "reason": "Pinned primary text supports the scoped contrast in Abstract and Main Results.",
+    "screened_on": "2026-12-15"
+  },
+  {
+    "key": "mitigating_overfitting_rsi2026",
+    "url": "https://arxiv.org/abs/2612.19209v1",
+    "decision": "included",
+    "reason": "Pinned primary text supports the scoped contrast in Abstract and Experimental Evaluation.",
+    "screened_on": "2026-12-15"
+  },
+  {
+    "key": "searchevo_harness_rsi2026",
+    "url": "https://arxiv.org/abs/2612.15230v1",
+    "decision": "included",
+    "reason": "Pinned primary text supports the scoped contrast in Abstract and Main Results.",
+    "screened_on": "2026-12-15"
+  },
+  {
+    "key": "harnessworld_lookahead2026",
+    "url": "https://arxiv.org/abs/2612.15249v1",
+    "decision": "included",
+    "reason": "Pinned primary text supports the scoped contrast in Abstract and Main Results.",
+    "screened_on": "2026-12-15"
+  },
+  {
+    "key": "harnessweaver_continual2026",
+    "url": "https://arxiv.org/abs/2612.16328v1",
+    "decision": "included",
+    "reason": "Pinned primary text supports the scoped contrast in Abstract and Main Results.",
+    "screened_on": "2026-12-15"
+  },
+  {
+    "key": "coevo_rsi2026",
+    "url": "https://arxiv.org/abs/2612.06756v1",
+    "decision": "included",
+    "reason": "Pinned primary text supports the scoped contrast in Abstract and Main Results.",
+    "screened_on": "2026-12-15"
+  },
+  {
+    "key": "which_failure_intervention2026",
+    "url": "https://arxiv.org/abs/2611.29290v1",
+    "decision": "included",
+    "reason": "Pinned primary text supports the scoped contrast in Abstract and Factorial Study.",
+    "screened_on": "2026-12-15"
+  },
+  {
+    "key": "demystifying_autoresearch_harness2026",
+    "url": "https://arxiv.org/abs/2611.28244v1",
+    "decision": "included",
+    "reason": "Pinned primary text supports the scoped contrast in Abstract and Main Results.",
+    "screened_on": "2026-12-15"
+  },
+  {
+    "key": "evaluating_rsi_token_efficiency2026",
+    "url": "https://arxiv.org/abs/2612.22689v1",
+    "decision": "included",
+    "reason": "Pinned primary text supports the scoped contrast in Abstract.",
+    "screened_on": "2026-12-15"
+  },
+  {
+    "key": "robota_rsi2026",
+    "url": "https://arxiv.org/abs/2612.13193v1",
+    "decision": "included",
+    "reason": "Pinned primary text supports the scoped contrast in Abstract and Main Results.",
+    "screened_on": "2026-12-15"
+  },
+  {
+    "key": "rsi_audit2026",
+    "url": "https://arxiv.org/abs/2612.22670v1",
+    "decision": "bibliography_only",
+    "reason": "Added to living bibliography from December 15 broad arXiv sweep; full evidence-record extraction pending.",
+    "screened_on": "2026-12-15"
+  },
+  {
+    "key": "rsi_compass2026",
+    "url": "https://arxiv.org/abs/2612.18769v1",
+    "decision": "bibliography_only",
+    "reason": "Added to living bibliography from December 15 broad arXiv sweep; full evidence-record extraction pending.",
+    "screened_on": "2026-12-15"
+  },
+  {
+    "key": "rsi_exam2026",
+    "url": "https://arxiv.org/abs/2612.12838v1",
+    "decision": "bibliography_only",
+    "reason": "Added to living bibliography from December 15 broad arXiv sweep; full evidence-record extraction pending.",
+    "screened_on": "2026-12-15"
+  },
+  {
+    "key": "endless_harness2026",
+    "url": "https://arxiv.org/abs/2612.22220v1",
+    "decision": "bibliography_only",
+    "reason": "Added to living bibliography from December 15 broad arXiv sweep; full evidence-record extraction pending.",
+    "screened_on": "2026-12-15"
+  },
+  {
+    "key": "process_sandbox_self_evolving2026",
+    "url": "https://arxiv.org/abs/2612.20339v1",
+    "decision": "bibliography_only",
+    "reason": "Added to living bibliography from December 15 broad arXiv sweep; full evidence-record extraction pending.",
+    "screened_on": "2026-12-15"
+  },
+  {
+    "key": "thinker_rsi2026",
+    "url": "https://arxiv.org/abs/2612.18668v1",
+    "decision": "bibliography_only",
+    "reason": "Added to living bibliography from December 15 broad arXiv sweep; full evidence-record extraction pending.",
+    "screened_on": "2026-12-15"
+  },
+  {
+    "key": "r2si_robot2026",
+    "url": "https://arxiv.org/abs/2612.11024v1",
+    "decision": "bibliography_only",
+    "reason": "Added to living bibliography from December 15 broad arXiv sweep; full evidence-record extraction pending.",
+    "screened_on": "2026-12-15"
+  },
+  {
+    "key": "evidence_grounded_robot_harness2026",
+    "url": "https://arxiv.org/abs/2612.05648v1",
+    "decision": "bibliography_only",
+    "reason": "Added to living bibliography from December 15 broad arXiv sweep; full evidence-record extraction pending.",
+    "screened_on": "2026-12-15"
+  },
+  {
+    "key": "gamerecon_rsi2026",
+    "url": "https://arxiv.org/abs/2612.08539v1",
+    "decision": "bibliography_only",
+    "reason": "Added to living bibliography from December 15 broad arXiv sweep; full evidence-record extraction pending.",
+    "screened_on": "2026-12-15"
+  },
+  {
+    "key": "autoseco_skill_evolution2026",
+    "url": "https://arxiv.org/abs/2611.30139v1",
+    "decision": "bibliography_only",
+    "reason": "Added to living bibliography from December 15 broad arXiv sweep; full evidence-record extraction pending.",
+    "screened_on": "2026-12-15"
   }
 ]
