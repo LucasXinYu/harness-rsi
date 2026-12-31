@@ -4,9 +4,9 @@ This repository publishes a source-traceable evidence dataset and research atlas
 
 ## Evidence dataset releases
 
-The current release is maintained in `data/dataset_v020/`, built by `scripts/dataset_v020.py` through `catalog.py`. The directory/module name is retained for compatibility. Its `release.json` selects the current version and pins input hashes plus every published release through v0.10.0. The historical `docs/evidence.json`, original annotations and published v0.1.0 remain unchanged. Review new/changed inputs before updating their hashes; a hash change alone is not approval.
+The current release is maintained in `data/dataset_v020/`, built by `scripts/dataset_v020.py` through `catalog.py`. The directory/module name is retained for compatibility. Its `release.json` selects the current version and pins input hashes plus every published release through v0.11.0. The historical `docs/evidence.json`, original annotations and published v0.1.0 remain unchanged. Review new/changed inputs before updating their hashes; a hash change alone is not approval.
 
-Read `DATASET_PROTOCOL.md` and the current dataset card. Run `python3 -m pip install -r requirements-validation.txt` and `python3 scripts/validate_dataset.py` in addition to the checks below. A local `--source-cache` argument additionally verifies short primary-source anchors against the inspected HTML hashes. CI does not independently verify scientific interpretations. Candidate exports use `dataset/candidate.json`; `latest.json` changes only when the release state is `released`. Preserve truthful review/rights states and do not report a candidate as the stable public release.
+Read `DATASET_PROTOCOL.md` and the current dataset card. Run `python3 -m pip install -r requirements-validation.txt` and `python3 scripts/validate_dataset.py` in addition to the checks below. A local `--source-cache` argument additionally verifies short primary-source anchors against the inspected HTML or PDF hashes. CI does not independently verify scientific interpretations. Candidate exports use `dataset/candidate.json`; `latest.json` changes only when the release state is `released`. Preserve truthful review/rights states and do not report a candidate as the stable public release.
 
 The following v0.1 instructions remain relevant to the frozen baseline:
 
@@ -85,6 +85,8 @@ git rev-parse HEAD
 The remote and local commit IDs must match. Check the Pages run for that same commit and the changed public site data before marking publication complete. A dry run verifies authentication and push negotiation, but does not publish a commit. A successful manual publication does not establish that a scheduled run can start, write files or complete unattended.
 
 After a folder move, verify the scheduled chat's actual working directory and write access, not just the project's sidebar name. Keep separate local status fields for the completed literature search, commit/push, deployment, and scheduled-run test. If any stage fails, record the specific failure and resume that stage on the next run; do not advance research dates or create duplicate commits to mask a failure.
+
+For each release, compare the structured search log with the previous collection and record IDs. Keep the release log test and the exact previous-release hashes in sync. Identify the source file by its pinned URL type when checking the local cache.
 
 ## Data definitions
 

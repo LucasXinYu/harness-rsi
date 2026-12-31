@@ -1,0 +1,297 @@
+{
+  "searched_on": "2026-12-31",
+  "window_start": "2026-12-08",
+  "window_end": "2026-12-31",
+  "last_completed_standard_query_date": "2026-12-31",
+  "previous_release_log": "v0.11.0/search-log.json",
+  "scope": "Targeted arXiv query results available at the recorded UTC times. Newest returned submission was 2026-12-30T18:29:12Z. Later announcements and revisions may appear in the next overlap.",
+  "queries": [
+    {
+      "query": "(ti:harness OR abs:\"harness optimization\" OR abs:\"harness evolution\" OR abs:\"agent harness\" OR abs:\"workflow optimization\") AND submittedDate:[202612080000 TO 202612312359]",
+      "url": "https://export.arxiv.org/api/query?search_query=%28ti%3Aharness+OR+abs%3A%22harness+optimization%22+OR+abs%3A%22harness+evolution%22+OR+abs%3A%22agent+harness%22+OR+abs%3A%22workflow+optimization%22%29+AND+submittedDate%3A%5B202612080000+TO+202612312359%5D&start=0&max_results=1000&sortBy=submittedDate&sortOrder=descending",
+      "checked_at": "2026-12-31T16:51:00.965543+00:00",
+      "count": 174,
+      "total_results": 174,
+      "status": "complete"
+    },
+    {
+      "query": "(all:\"recursive self-improvement\" OR ti:\"self-evolving\" OR ti:\"self-improving\") AND submittedDate:[202612080000 TO 202612312359]",
+      "url": "https://export.arxiv.org/api/query?search_query=%28all%3A%22recursive+self-improvement%22+OR+ti%3A%22self-evolving%22+OR+ti%3A%22self-improving%22%29+AND+submittedDate%3A%5B202612080000+TO+202612312359%5D&start=0&max_results=1000&sortBy=submittedDate&sortOrder=descending",
+      "checked_at": "2026-12-31T16:51:04.972413+00:00",
+      "count": 204,
+      "total_results": 204,
+      "status": "complete"
+    },
+    {
+      "query": "(ti:agent OR ti:agents) AND (ti:memory OR ti:skill OR ti:continual OR ti:workflow) AND submittedDate:[202612080000 TO 202612312359]",
+      "url": "https://export.arxiv.org/api/query?search_query=%28ti%3Aagent+OR+ti%3Aagents%29+AND+%28ti%3Amemory+OR+ti%3Askill+OR+ti%3Acontinual+OR+ti%3Aworkflow%29+AND+submittedDate%3A%5B202612080000+TO+202612312359%5D&start=0&max_results=1000&sortBy=submittedDate&sortOrder=descending",
+      "checked_at": "2026-12-31T16:51:10.260244+00:00",
+      "count": 195,
+      "total_results": 195,
+      "status": "complete"
+    },
+    {
+      "query": "(ti:agent OR ti:harness) AND (ti:transfer OR ti:adaptation OR ti:evolution) AND submittedDate:[202612080000 TO 202612312359]",
+      "url": "https://export.arxiv.org/api/query?search_query=%28ti%3Aagent+OR+ti%3Aharness%29+AND+%28ti%3Atransfer+OR+ti%3Aadaptation+OR+ti%3Aevolution%29+AND+submittedDate%3A%5B202612080000+TO+202612312359%5D&start=0&max_results=1000&sortBy=submittedDate&sortOrder=descending",
+      "checked_at": "2026-12-31T16:51:14.261294+00:00",
+      "count": 93,
+      "total_results": 93,
+      "status": "complete"
+    }
+  ],
+  "unique_query_ids": 581,
+  "new_collection_papers": 10,
+  "new_evidence_records": 11,
+  "cumulative_pending_count": 992,
+  "included": [
+    {
+      "key": "evimap_edit_retests2026",
+      "source": "https://arxiv.org/html/2612.48915v1",
+      "locator": "Sections 3.3, 4.1 and 5.3, Table 4",
+      "scope": "scoped_reported_outcome",
+      "new_to_collection": true
+    },
+    {
+      "key": "streamevolve_memory_transfer2026",
+      "source": "https://arxiv.org/html/2612.46088v1",
+      "locator": "Sections 3.5 and 4, Table 4(c)",
+      "scope": "scoped_reported_outcome",
+      "new_to_collection": true
+    },
+    {
+      "key": "seams_modification_scope2026",
+      "source": "https://arxiv.org/html/2612.44407v1",
+      "locator": "Sections 3.2–3.3 and 4.1–4.3, Table 2",
+      "scope": "scoped_reported_outcome",
+      "new_to_collection": true
+    },
+    {
+      "key": "rsibench_pi_harness2026",
+      "source": "https://arxiv.org/html/2612.41450v1",
+      "locator": "Sections 3, 4.3 and 6, Figure 4 and Table 11",
+      "scope": "scoped_reported_outcome",
+      "new_to_collection": true
+    },
+    {
+      "key": "rsi_galaxy_joint_pass2026",
+      "source": "https://arxiv.org/html/2612.41368v1",
+      "locator": "Sections 3.1–3.3 and 4.2, Table 1",
+      "scope": "scoped_reported_outcome",
+      "new_to_collection": true
+    },
+    {
+      "key": "leah_joint_revision2026",
+      "source": "https://arxiv.org/html/2612.36154v1",
+      "locator": "Sections 4 and 5.2, Table 3",
+      "scope": "scoped_reported_outcome",
+      "new_to_collection": true
+    },
+    {
+      "key": "double_checked_acceptance2026",
+      "source": "https://arxiv.org/html/2612.35155v1",
+      "locator": "Sections 3 and 5, Table 2 and Figure 3",
+      "scope": "scoped_reported_outcome",
+      "new_to_collection": true
+    },
+    {
+      "key": "rsi_kernel_policy2026",
+      "source": "https://arxiv.org/html/2612.33075v1",
+      "locator": "Sections 2 and 3.2, Table 4",
+      "scope": "scoped_reported_outcome",
+      "new_to_collection": true
+    },
+    {
+      "key": "harees_latency2026",
+      "source": "https://arxiv.org/html/2612.45020v1",
+      "locator": "Sections 3, 5 and 6, Tables 1–2",
+      "scope": "scoped_reported_outcome",
+      "new_to_collection": true
+    },
+    {
+      "key": "spatial_rsi_simspace2026",
+      "source": "https://arxiv.org/pdf/2612.42406v1",
+      "locator": "Abstract and Table 2 on PDF page 7",
+      "scope": "scoped_reported_outcome",
+      "new_to_collection": true
+    },
+    {
+      "key": "her_bench_research_harness2026",
+      "source": "https://arxiv.org/html/2612.09903v2",
+      "locator": "Sections 3.3–3.4 and 4.1–4.2, Table 2",
+      "scope": "scoped_reported_outcome",
+      "new_to_collection": false
+    }
+  ],
+  "version_audit": {
+    "requested_count": 406,
+    "returned": 406,
+    "status": "complete",
+    "recent_updates": [
+      {
+        "version": "2603.19639v2",
+        "date": "2026-12-13",
+        "decision": "keep_previous_version_pending_review"
+      },
+      {
+        "version": "2608.25593v3",
+        "date": "2026-12-26",
+        "decision": "keep_previous_version_pending_review"
+      },
+      {
+        "version": "2607.13104v2",
+        "date": "2026-12-16",
+        "decision": "keep_previous_version_pending_review"
+      },
+      {
+        "version": "2609.35530v2",
+        "date": "2026-12-21",
+        "decision": "keep_previous_version_pending_review"
+      },
+      {
+        "version": "2609.11873v4",
+        "date": "2026-12-29",
+        "decision": "keep_previous_version_pending_review"
+      },
+      {
+        "version": "2610.08432v2",
+        "date": "2026-12-16",
+        "decision": "keep_previous_version_pending_review"
+      },
+      {
+        "version": "2610.34977v2",
+        "date": "2026-12-23",
+        "decision": "keep_previous_version_pending_review"
+      },
+      {
+        "version": "2610.36077v3",
+        "date": "2026-12-17",
+        "decision": "keep_previous_version_pending_review"
+      },
+      {
+        "version": "2611.22017v3",
+        "date": "2026-12-20",
+        "decision": "bibliography"
+      },
+      {
+        "version": "2612.12582v2",
+        "date": "2026-12-14",
+        "decision": "keep_previous_version_pending_review"
+      },
+      {
+        "version": "2612.08766v2",
+        "date": "2026-12-08",
+        "decision": "bibliography"
+      },
+      {
+        "version": "2612.07857v2",
+        "date": "2026-12-08",
+        "decision": "keep_previous_version_pending_review"
+      },
+      {
+        "version": "2612.09903v2",
+        "date": "2026-12-28",
+        "decision": "bibliography_and_evidence"
+      },
+      {
+        "version": "2612.14010v2",
+        "date": "2026-12-11",
+        "decision": "keep_previous_version_pending_review"
+      },
+      {
+        "version": "2612.18668v4",
+        "date": "2026-12-21",
+        "decision": "keep_previous_version_pending_review"
+      },
+      {
+        "version": "2612.11024v2",
+        "date": "2026-12-18",
+        "decision": "keep_previous_version_pending_review"
+      },
+      {
+        "version": "2612.06911v2",
+        "date": "2026-12-08",
+        "decision": "keep_previous_version_pending_review"
+      },
+      {
+        "version": "2506.07982v2",
+        "date": "2026-12-23",
+        "decision": "keep_previous_version_pending_review"
+      },
+      {
+        "version": "2607.22688v2",
+        "date": "2026-12-14",
+        "decision": "keep_previous_version_pending_review"
+      }
+    ],
+    "note": "Metadata check of prior arXiv identifiers. Six Preprints.org numeric substrings initially matched by the broad parser were excluded from the identifier set. Revisions without a new scoped review do not supersede pinned evidence."
+  },
+  "screening_note": "The local queue unions unresolved November 19 leads and this search, excluding known identifiers and normalized titles. Its count is a reconstruction, not a measure of eligible studies. Older December logs do not supply a reproducible cumulative queue.",
+  "historical_reconciliation": {
+    "from_commit": "371ce6e",
+    "to_commit": "4692e51",
+    "new_paper_keys": [
+      "charmed_medication_harness2026",
+      "clasharness_conflict2026",
+      "code_as_orchestration2026",
+      "colorgui_coevolution2026",
+      "component_routing_gui2026",
+      "discoveryrsi_hypotheses2026",
+      "embodied_harness_manipulation2026",
+      "emerge_harness_vla2026",
+      "evolving_agent_interfaces2026",
+      "exercised_rarely_recovered2026",
+      "fantasyevo_video_harness2026",
+      "gate_presence_semantic_floors2026",
+      "genie_master_harness2026",
+      "gui_harvest_harness2026",
+      "harness_sensitivity_audit2026",
+      "harness_tax_gui2026",
+      "harnesskg_hypergraph_memory2026",
+      "harnessnet_neural_feedback2026",
+      "her_bench_research_harness2026",
+      "improving_the_improver_search2026",
+      "inventa_science_agents2026",
+      "labapprentice_wetlab2026",
+      "leaderboard_model_specific_harness2026",
+      "livelock_agent_harness2026",
+      "mash_multiagent_harness2026",
+      "matquant_coding_harness2026",
+      "minimax_code_harness2026",
+      "more_than_model_harness_safety2026",
+      "novaharness_finance_rsi2026",
+      "omniharness_rsi2026",
+      "organon_science_rsi2026",
+      "recurnav_vln_harness2026",
+      "revise_replan_audiovisual2026",
+      "roboevo2_coevolution2026",
+      "robot_daily_exam2026",
+      "scimars_closed_loop2026",
+      "seg_rsi_coevolution2026",
+      "semg_pose_rsi_harness2026",
+      "social_harness_robot2026",
+      "t2i_seh_harness2026",
+      "underpar_lean_harness2026",
+      "vharness_microkernel2026",
+      "vision_era_agents_rsi2026",
+      "worldolympiad2_harness2026",
+      "xharness_agentic_robotics2026"
+    ],
+    "new_record_ids": [
+      "browser-mediated-interaction--gui_harvest_harness2026",
+      "browser-mediated-interaction--harness_tax_gui2026",
+      "image-perception-and-question-answering--seg_rsi_coevolution2026",
+      "multi-domain-agent-evaluation--harness_sensitivity_audit2026",
+      "multi-domain-agent-evaluation--mash_multiagent_harness2026",
+      "open-web-information-seeking--improving_the_improver_search2026",
+      "qa-over-supplied-records--novaharness_finance_rsi2026",
+      "robot-manipulation--embodied_harness_manipulation2026",
+      "robot-manipulation--roboevo2_coevolution2026",
+      "robot-manipulation--xharness_agentic_robotics2026"
+    ],
+    "explanation": "The frozen v0.11.0 log repeated earlier structured counts and included keys. The release comparison above identifies 45 paper additions and 10 new records. Historical query totals exceeding the returned rows are partial. No historical coverage claim is inferred."
+  },
+  "access_notes": [
+    "OpenReview direct search unavailable. No completeness claim for OpenReview or proceedings.",
+    "Spatial-RSI and the historical token-efficiency study used versioned PDFs after HTML was unavailable."
+  ]
+}

@@ -1090,5 +1090,96 @@
     "decision": "bibliography_only",
     "reason": "Added to living bibliography from December 15 cross-domain harness sweep (robotics, vision, GUI, science, finance, safety); full evidence-record extraction pending.",
     "screened_on": "2026-12-15"
+  },
+  {
+    "key": "skillbuffbench2026",
+    "url": "https://arxiv.org/abs/2611.22017v3",
+    "decision": "bibliography_only",
+    "reason": "SkillBuffBench v3 extends the original protocol with preliminary results. Section 3 distinguishes consistency from correctness and separates historical trials of an earlier skill from the current suite. Evaluation is ongoing.",
+    "screened_on": "2026-12-31"
+  },
+  {
+    "key": "social_harness_robot2026",
+    "url": "https://arxiv.org/abs/2612.08766v2",
+    "decision": "bibliography_only",
+    "reason": "Social Harness v2 reports a one-week Jibo deployment with six adults. Ratings rose over three visits as the system incorporated 40 modifications. The small repeated-visit study does not isolate harness changes from familiarity.",
+    "screened_on": "2026-12-31"
+  },
+  {
+    "key": "evimap_edit_retests2026",
+    "url": "https://arxiv.org/abs/2612.48915v1",
+    "decision": "included",
+    "reason": "Pinned full text supports the scoped contrast in Sections 3.3, 4.1 and 5.3, Table 4.",
+    "screened_on": "2026-12-31"
+  },
+  {
+    "key": "streamevolve_memory_transfer2026",
+    "url": "https://arxiv.org/abs/2612.46088v1",
+    "decision": "included",
+    "reason": "Pinned full text supports the scoped contrast in Sections 3.5 and 4, Table 4(c).",
+    "screened_on": "2026-12-31"
+  },
+  {
+    "key": "seams_modification_scope2026",
+    "url": "https://arxiv.org/abs/2612.44407v1",
+    "decision": "included",
+    "reason": "Pinned full text supports the scoped contrast in Sections 3.2–3.3 and 4.1–4.3, Table 2.",
+    "screened_on": "2026-12-31"
+  },
+  {
+    "key": "rsibench_pi_harness2026",
+    "url": "https://arxiv.org/abs/2612.41450v1",
+    "decision": "included",
+    "reason": "Pinned full text supports the scoped contrast in Sections 3, 4.3 and 6, Figure 4 and Table 11.",
+    "screened_on": "2026-12-31"
+  },
+  {
+    "key": "rsi_galaxy_joint_pass2026",
+    "url": "https://arxiv.org/abs/2612.41368v1",
+    "decision": "included",
+    "reason": "Pinned full text supports the scoped contrast in Sections 3.1–3.3 and 4.2, Table 1.",
+    "screened_on": "2026-12-31"
+  },
+  {
+    "key": "leah_joint_revision2026",
+    "url": "https://arxiv.org/abs/2612.36154v1",
+    "decision": "included",
+    "reason": "Pinned full text supports the scoped contrast in Sections 4 and 5.2, Table 3.",
+    "screened_on": "2026-12-31"
+  },
+  {
+    "key": "double_checked_acceptance2026",
+    "url": "https://arxiv.org/abs/2612.35155v1",
+    "decision": "included",
+    "reason": "Pinned full text supports the scoped contrast in Sections 3 and 5, Table 2 and Figure 3.",
+    "screened_on": "2026-12-31"
+  },
+  {
+    "key": "rsi_kernel_policy2026",
+    "url": "https://arxiv.org/abs/2612.33075v1",
+    "decision": "included",
+    "reason": "Pinned full text supports the scoped contrast in Sections 2 and 3.2, Table 4.",
+    "screened_on": "2026-12-31"
+  },
+  {
+    "key": "harees_latency2026",
+    "url": "https://arxiv.org/abs/2612.45020v1",
+    "decision": "included",
+    "reason": "Pinned full text supports the scoped contrast in Sections 3, 5 and 6, Tables 1–2.",
+    "screened_on": "2026-12-31"
+  },
+  {
+    "key": "spatial_rsi_simspace2026",
+    "url": "https://arxiv.org/abs/2612.42406v1",
+    "decision": "included",
+    "reason": "Pinned full text supports the scoped contrast in Abstract and Table 2 on PDF page 7.",
+    "screened_on": "2026-12-31"
+  },
+  {
+    "key": "her_bench_research_harness2026",
+    "url": "https://arxiv.org/abs/2612.09903v2",
+    "decision": "included",
+    "reason": "Pinned full text supports the scoped contrast in Sections 3.3–3.4 and 4.1–4.2, Table 2.",
+    "screened_on": "2026-12-31"
   }
 ]

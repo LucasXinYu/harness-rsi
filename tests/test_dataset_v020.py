@@ -22,22 +22,44 @@ class ReviewedDatasetTests(unittest.TestCase):
         release=ROOT/'docs/dataset'/('v'+config['version'])
         payload=json.loads(files[release/'dataset.json'])
         self.assertEqual(payload['records'],self.records)
-        self.assertEqual(len(payload['records']),198)
-        self.assertEqual(payload['metadata']['primary_checked_record_count'],113)
-        self.assertEqual(payload['metadata']['signal_count'],98)
+        self.assertEqual(len(payload['records']),209)
+        self.assertEqual(payload['metadata']['primary_checked_record_count'],124)
+        self.assertEqual(payload['metadata']['signal_count'],109)
         records=list(csv.DictReader(io.StringIO(files[release/'records.csv'])))
         signals=list(csv.DictReader(io.StringIO(files[release/'signals.csv'])))
-        self.assertEqual(len(records),198);self.assertEqual(len(signals),98)
+        self.assertEqual(len(records),209);self.assertEqual(len(signals),109)
         self.assertTrue({s['record_id'] for s in signals}<={r['id'] for r in records})
         self.assertEqual(len({s['signal_id'] for s in signals}),len(signals))
         checked=[json.loads(line) for line in files[release/'primary-checked.records.jsonl'].splitlines()]
-        self.assertEqual(len(checked),113)
+        self.assertEqual(len(checked),124)
         self.assertTrue(all(r['review']['status']=='primary_source_checked' for r in checked))
         queue=list(csv.DictReader(io.StringIO(files[release/'review-queue.csv'])))
         self.assertEqual(sum(r['next_action']=='primary_source_review' for r in queue),85)
         manifest=json.loads(files[release/'checksums.json'])
         for name,h in manifest.items():self.assertEqual(hashlib.sha256(files[release/name].encode()).hexdigest(),h)
-        self.assertFalse(any('/v0.1.0/' in str(p) or '/v0.2.0/' in str(p) or '/v0.3.0/' in str(p) or '/v0.4.0/' in str(p) or '/v0.4.1/' in str(p) or '/v0.5.0/' in str(p) or '/v0.6.0/' in str(p) or '/v0.7.0/' in str(p) or '/v0.8.0/' in str(p) or '/v0.9.0/' in str(p) or '/v0.10.0/' in str(p) for p in files))
+        pinned = {ROOT / name for field, hashes in config.items()
+                  if field.startswith("frozen_v") and field.endswith("_sha256")
+                  for name in hashes}
+        self.assertTrue(pinned.isdisjoint(files))
+        self.assertIn(ROOT / "docs/dataset/v0.11.0/checksums.json", pinned)
+
+    def test_release_log_matches_membership(self):
+        log = json.loads((ROOT / "data/dataset_v020/search-log.json").read_text())
+        history = json.loads((ROOT / "data/history.json").read_text())
+        included = log["included"]
+        current = json.loads((ROOT / "data/dataset_v020/release.json").read_text())
+        self.assertEqual(log["window_end"], current["literature_search_through"])
+        self.assertEqual(log["searched_on"], history[-1]["date"])
+        new_keys = set(history[-1]["paper_ids"]) - set(history[-2]["paper_ids"])
+        self.assertEqual(len(new_keys), log["new_collection_papers"])
+        self.assertEqual(new_keys, {row["key"] for row in included if row["new_to_collection"]})
+        new_records = [r for r in self.records if r["provenance"]["introduced_in"] == current["version"]]
+        self.assertEqual(len(new_records), log["new_evidence_records"])
+        self.assertEqual(sorted(r["key"] for r in new_records),
+                         sorted(row["key"] for row in included if row["scope"] == "scoped_reported_outcome"))
+        for query in log["queries"]:
+            if query["status"] == "complete":
+                self.assertEqual(query["count"], query["total_results"])
 
     def test_cross_benchmark_attribution_and_missingness_are_enforced(self):
         bad=copy.deepcopy(self.records);r=next(r for r in bad if r['signals'])

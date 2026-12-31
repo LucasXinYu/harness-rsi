@@ -4,9 +4,11 @@
 
 <p align="center"><a href="https://lucasxinyu.github.io/harness-rsi/paper/Harness_RSI_Preprint_2026-11-14.pdf"><strong>Read the paper (PDF) ↗</strong></a> · <a href="https://lucasxinyu.github.io/harness-rsi/paper/">Abstract &amp; citation ↗</a> · <a href="https://lucasxinyu.github.io/harness-rsi/">Interactive website ↗</a> · <a href="https://lucasxinyu.github.io/harness-rsi/#benchmarks">Benchmark evidence</a> · <a href="https://lucasxinyu.github.io/harness-rsi/#activity">Literature growth</a></p>
 
-**Author preprint · 2026-11-14 · Not peer-reviewed.** The 93-page November 14 reading version integrates continual forgetting, total improvement cost, statistical acceptance, verifier validity and transfer boundaries. The original 95-record October 1 domain snapshot remains frozen. The November 14 PDF cites dataset v0.5.0. [Revision note](docs/EDITORIAL_UPDATE_2026-11-14.md). [November 4 reading version](docs/paper/Harness_RSI_Preprint_2026-11-04_revised.pdf) and earlier PDFs remain archived. [Preprints.org v2](https://doi.org/10.20944/preprints202610.2293.v2), posted October 30, is a separate version; this update does not replace submitted manuscripts.
+**Author preprint · 2026-11-14 · Not peer-reviewed.** The 93-page November 14 reading version integrates continual forgetting, total improvement cost, statistical acceptance, verifier validity and transfer boundaries. The original 95-record October 1 domain snapshot remains frozen. The November 14 PDF cites dataset v0.5.0. [Revision note](docs/EDITORIAL_UPDATE_2026-11-14.md). [November 4 reading version](docs/paper/Harness_RSI_Preprint_2026-11-04_revised.pdf) and earlier PDFs remain archived. [Preprints.org v3](https://doi.org/10.20944/preprints202610.2293.v3), posted December 2, is the latest posted preprint.
 
 <p align="center"><a href="#video-overview">Video</a> · <a href="#what-we-study">Our work</a> · <a href="#compare-the-mechanisms">Compare mechanisms</a> · <a href="#evidence-you-can-trace">Evidence</a> · <a href="#maintenance-and-versions">Maintenance</a> · <a href="#citation">Citation</a> · <a href="#authors">Authors</a></p>
+
+**December 31 update · 431 papers.** [When does an edit transfer?](docs/LITERATURE_UPDATE_2026-12-31.md) Ten new papers and three revised entries. The same video harness helped historical recall on two executors but reduced real-time perception on one. Dataset v0.12.0 adds eleven comparisons and corrects ten support entries.
 
 **December 15 cross-domain expansion (v0.11.0).** Adds 45 cross-domain harness & RSI studies (421 papers total) across Robotics/Embodied AI (X-Harness, Embodied-Harness, RoboEvo²), GUI/OS (GUI-HARVEST, Harness Tax), Vision (Seg-RSI), Finance (NovaHarness), Multi-Agent (MASH) and Harness Sensitivity Audits, with 10 newly primary-checked evidence records. [Read the comparisons](docs/LITERATURE_UPDATE_2026-12-15_CROSS_DOMAIN.md).
 
@@ -71,11 +73,11 @@ The interactive site lets you choose **any two domains** and switch between inte
 
 ## Evidence dataset
 
-**Harness RSI Evidence Dataset v0.11.0** contains **198 category–source records, 165 distinct works and 98 scoped signals**. This cross-domain release adds ten records across robotics, GUI, vision, finance, multi-agent and benchmark audits. [Release note](docs/LITERATURE_UPDATE_2026-12-15_CROSS_DOMAIN.md). Records are not independent interventions.
+**Harness RSI Evidence Dataset v0.12.0** contains **209 category–source records, 176 distinct works and 109 scoped signals**. The eleven new comparisons include benchmark transfer, search bias and the cost of successful traces. [Read the comparison notes](docs/LITERATURE_UPDATE_2026-12-31.md).
 
-**113 records with documented primary-source checks · 85 inherited narrative records · 0 independently human-adjudicated records.** Review provenance, training boundaries, transfer regimes, selection rules and scientific corrections are explicit. Seventeen checked records carry no coded outcome.
+**124 records with documented primary-source checks · 85 inherited narrative records · 0 independently human-adjudicated records.** Review provenance, training boundaries, transfer regimes, selection rules and scientific corrections are explicit. Seventeen checked records carry no coded outcome.
 
-[Inspect the dataset](https://lucasxinyu.github.io/harness-rsi/dataset/) · [Hugging Face dataset](https://huggingface.co/datasets/lucas1026/harness-rsi-evidence) · [Dataset card](docs/dataset/v0.11.0/DATASET_CARD.md) · [Curation protocol](DATASET_PROTOCOL.md) · [JSON](docs/dataset/v0.11.0/dataset.json) · [Normalized CSV](docs/dataset/v0.11.0/records.csv) · [Schema](docs/dataset/v0.11.0/schema.json) · [Quality report](docs/dataset/v0.11.0/quality-report.json) · [Corrections](docs/dataset/v0.11.0/corrections.json)
+[Inspect the dataset](https://lucasxinyu.github.io/harness-rsi/dataset/) · [Hugging Face dataset](https://huggingface.co/datasets/lucas1026/harness-rsi-evidence) · [Dataset card](docs/dataset/v0.12.0/DATASET_CARD.md) · [Curation protocol](DATASET_PROTOCOL.md) · [JSON](docs/dataset/v0.12.0/dataset.json) · [Normalized CSV](docs/dataset/v0.12.0/records.csv) · [Schema](docs/dataset/v0.12.0/schema.json) · [Quality report](docs/dataset/v0.12.0/quality-report.json) · [Corrections](docs/dataset/v0.12.0/corrections.json)
 
 This is targeted AI-assisted source inspection, not independent reproduction or exhaustive coverage. **Project-owned annotations and compilation are CC BY 4.0; third-party rights are excluded.** See [the license scope](LICENSE-DATA.md). [Historical v0.1.0](docs/dataset/v0.1.0/dataset.json) is preserved byte-for-byte; its HarnessX hit-rate interpretation is superseded by the correction notice.
 
@@ -102,13 +104,13 @@ The frozen survey evidence covers work through **2026-10-01**. A record is one s
 
 We will continue to add verified studies, benchmark-level harness changes and revised syntheses as new evidence becomes available. Each evidence release will be dated and traceable; the paper’s frozen snapshot will remain identifiable.
 
-**Literature synthesis through November 14, 2026.** [Read the November 14 comparison supplement](docs/LITERATURE_UPDATE_2026-11-14.md). The batch adds 17 inspected papers and checks MemSkill v3, RSI-Dojo v2 and Multi-Task Self-Evolving Harnesses v2. The cumulative queue contains 334 unresolved keyword candidates; coverage is targeted, not exhaustive. [November 4](docs/LITERATURE_UPDATE_2026-11-04.md), [November 1](docs/LITERATURE_UPDATE_2026-11-01.md), and earlier syntheses remain traceable. Previous PDFs, dataset releases and submitted preprints retain separate version dates.
+**Archived synthesis from November 14, 2026.** [Read the November 14 comparison supplement](docs/LITERATURE_UPDATE_2026-11-14.md). The batch adds 17 inspected papers and checks MemSkill v3, RSI-Dojo v2 and Multi-Task Self-Evolving Harnesses v2. The November 14 queue contained 334 unresolved keyword candidates; coverage is targeted, not exhaustive. [November 4](docs/LITERATURE_UPDATE_2026-11-04.md), [November 1](docs/LITERATURE_UPDATE_2026-11-01.md), and earlier syntheses remain traceable. Previous PDFs, dataset releases and submitted preprints retain separate version dates.
 
 | State | Date | What it means |
 | :-- | :-- | :-- |
 | **Frozen paper evidence** | 2026-10-01 | 95 category–source records; evidence export dated 2026-10-10 |
-| **Living literature collection** | 2026-12-15 | Search horizon; 421 papers and 11 official resources; collection updated 2026-12-15 |
-| **Website update** | 2026-12-15 | Cross-domain expansion (Robotics, GUI, Vision, Science, Finance, Audits) and Evidence Dataset v0.11.0; see [release notes](docs/updates.json) for the scope of this update |
+| **Living literature collection** | 2026-12-31 | Search horizon; 431 papers and 11 official resources; collection updated 2026-12-31 |
+| **Website update** | 2026-12-31 | When a harness change travels and when it fails; see [release notes](docs/updates.json) for the scope of this update |
 
 **Our maintenance commitments**
 
@@ -126,11 +128,11 @@ The workflow is **find and screen → trace the actual change → revise compari
 
 ## Living collection
 
-**421 collected papers & manuscripts** · **11 official resources** · Collection updated **2026-12-15**
+**431 collected papers & manuscripts** · **11 official resources** · Collection updated **2026-12-31**
 
 ![Cumulative collected literature by release month](docs/assets/collection-growth.svg)
 
-This collection is broader and newer than the frozen domain evidence. It includes surveys, adjacent methods, benchmarks and supporting work. **407/421** papers have known release months; year-only and undated records stay in the total but are not plotted. Resources are counted separately. These are collection statistics, not a census of the field or a count of methods achieving RSI.
+This collection is broader and newer than the frozen domain evidence. It includes surveys, adjacent methods, benchmarks and supporting work. **417/431** papers have known release months; year-only and undated records stay in the total but are not plotted. Resources are counted separately. These are collection statistics, not a census of the field or a count of methods achieving RSI.
 
 <details><summary>Monthly counts and actual collection updates</summary>
 
@@ -140,11 +142,11 @@ Publication dates use the first arXiv submission where available, then recorded 
 
 | Collection snapshot | Papers | Resources |
 | :-- | --: | --: |
-| 2026-11-16 | 339 | 11 |
 | 2026-11-17 | 343 | 11 |
 | 2026-11-18 | 347 | 11 |
 | 2026-12-14 | 352 | 11 |
 | 2026-12-15 | 421 | 11 |
+| 2026-12-31 | 431 | 11 |
 
 </details>
 
@@ -165,14 +167,14 @@ Open http://localhost:8000 for a local preview. Validated website changes pushed
 Choose the BibTeX entry matching the version you cite (also available on the [paper page](https://lucasxinyu.github.io/harness-rsi/paper/#cite)):
 
 ```bibtex
-@misc{yu2026harnessrsi_preprints_v2,
+@misc{yu2026harnessrsi_preprints_v3,
   title = {From Harness Optimization to Recursive Self-Improvement: A Survey of Language Model Agents},
   author = {Yu, Xin and Liu, Chengyuan and Long, Wenxin and Zhang, Haochen and Xue, Lingzhou},
   year = {2026},
-  month = oct,
-  doi = {10.20944/preprints202610.2293.v2},
-  url = {https://doi.org/10.20944/preprints202610.2293.v2},
-  note = {Preprints.org, version 2, posted October 30, 2026. Not peer-reviewed}
+  month = dec,
+  doi = {10.20944/preprints202610.2293.v3},
+  url = {https://doi.org/10.20944/preprints202610.2293.v3},
+  note = {Preprints.org, version 3, posted December 2, 2026. Not peer-reviewed}
 }
 ```
 
@@ -195,7 +197,7 @@ Correspondence: [lzxue@psu.edu](mailto:lzxue@psu.edu)
 Department of Statistics, The Pennsylvania State University<br>
 University Park, PA 16802, USA
 
-The author-hosted reading copy and [Preprints.org v2](https://www.preprints.org/manuscript/202610.2293) are available. DOI: [10.20944/preprints202610.2293.v2](https://doi.org/10.20944/preprints202610.2293.v2). Neither version implies peer review or acceptance.
+The author-hosted reading copy and [Preprints.org v3](https://www.preprints.org/manuscript/202610.2293) are available. DOI: [10.20944/preprints202610.2293.v3](https://doi.org/10.20944/preprints202610.2293.v3). Neither version implies peer review or acceptance.
 
 ## Contributors
 

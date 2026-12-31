@@ -2,40 +2,42 @@
 
 ## Status and purpose
 
-**v0.11.0, December 15, 2026.** Maintained by the Harness RSI project team as a companion to *From Harness Optimization to Recursive Self-Improvement: A Survey of Language Model Agents*. Xin Yu leads the project. AI assistants assisted search, extraction and validation; they are not scholarly authors. No additional funding is asserted for this dataset release.
+**v0.12.0, December 31, 2026.** Maintained by the Harness RSI project team as a companion to *From Harness Optimization to Recursive Self-Improvement: A Survey of Language Model Agents*. Xin Yu leads the project. AI assistants assisted search, extraction and validation; they are not scholarly authors. No additional funding is asserted for this dataset release.
 
 This resource documents what agent harnesses change, how changes are selected, what outcomes are reported, and what the evidence cannot establish. It is a curated evidence collection, not a new benchmark or a collection of reproduced experiments.
 
 ## Composition and coverage
 
-| Quantity | v0.1.0 | v0.2.0 | v0.3.0 | v0.4.0 / v0.4.1 | v0.5.0 | v0.6.0 | v0.7.0 | v0.8.0 | v0.9.0 | v0.10.0 | v0.11.0 |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Category-source records | 95 | 113 | 132 | 145 | 159 | 162 | 166 | 170 | 175 | 188 | 198 |
-| Distinct works | 63 | 81 | 100 | 113 | 126 | 129 | 133 | 137 | 142 | 155 | 165 |
-| Records with structured signals | 4 | 22 | 30 | 43 | 57 | 60 | 64 | 68 | 73 | 86 | 96 |
-| Scoped signals | 6 | 24 | 32 | 45 | 59 | 62 | 66 | 70 | 75 | 88 | 98 |
-| Documented primary-source checks | Not claimed | 28 | 47 | 60 | 74 | 77 | 81 | 85 | 90 | 103 | 113 |
-| Inherited records without a new primary audit | 95 | 85 | 85 | 85 | 85 | 85 | 85 | 85 | 85 | 85 | 85 |
-| Populated selection/control fields | 0 | 28 | 47 | 60 | 74 | 77 | 81 | 85 | 90 | 103 | 113 |
-| Independently human-adjudicated records | Not claimed | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Quantity | v0.1.0 | v0.2.0 | v0.3.0 | v0.4.0 / v0.4.1 | v0.5.0 | v0.6.0 | v0.7.0 | v0.8.0 | v0.9.0 | v0.10.0 | v0.11.0 | v0.12.0 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Category-source records | 95 | 113 | 132 | 145 | 159 | 162 | 166 | 170 | 175 | 188 | 198 | 209 |
+| Distinct works | 63 | 81 | 100 | 113 | 126 | 129 | 133 | 137 | 142 | 155 | 165 | 176 |
+| Records with structured signals | 4 | 22 | 30 | 43 | 57 | 60 | 64 | 68 | 73 | 86 | 96 | 107 |
+| Scoped signals | 6 | 24 | 32 | 45 | 59 | 62 | 66 | 70 | 75 | 88 | 98 | 109 |
+| Documented primary-source checks | Not claimed | 28 | 47 | 60 | 74 | 77 | 81 | 85 | 90 | 103 | 113 | 124 |
+| Inherited records without a new primary audit | 95 | 85 | 85 | 85 | 85 | 85 | 85 | 85 | 85 | 85 | 85 | 85 |
+| Populated selection/control fields | 0 | 28 | 47 | 60 | 74 | 77 | 81 | 85 | 90 | 103 | 113 | 124 |
+| Independently human-adjudicated records | Not claimed | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 
-This cross-domain release expands coverage across Robotics/Embodied AI, Vision/Multimodal, GUI/OS, Science/Finance/Multi-Agent, and General Harness Engineering & Safety Audits (+45 bibliography papers, +10 primary-source-checked evidence records). The living bibliography now contains 421 papers and 11 resources. The original 95-record atlas and all previously published dataset versions are preserved.
+The historical counts in this table refer to GitHub snapshots. The earlier Hugging Face v0.9.0 has a different manifest (173 records, 140 works). Use its exact repository commit when citing that snapshot.
+
+This release adds ten papers to the bibliography and updates HER-Bench, SkillBuffBench and Social Harness. The evidence set gains eleven comparisons, including one from the previously catalogued HER-Bench. The collection now contains 431 papers and 11 resources. The original 95-record atlas and earlier releases remain frozen.
 
 ## Collection and review
 
-The November 10–18 submission-date queries returned 135 distinct arXiv IDs. We also screened official announcement titles and earlier candidates. The search log records URLs, query counts, revision checks and the pending queue size (423). These are targeted searches, not an exhaustive census.
+Four overlapping arXiv queries for December 8–31, 2026 returned 581 distinct works as of the UTC times in the log. The newest submission returned was dated December 30. The metadata check covered 406 prior arXiv identifiers and flagged 19 revisions in the window. Three catalogue entries were updated. Other revisions retain their prior evidence versions pending review. Search coverage is selective.
 
-The new records distinguish modular cost–accuracy tradeoffs, a joint repair/screening ablation, simulated robot adaptation with trained auxiliary modules, and an uncertain task-performance decline after skill maintenance. Each observation remains attached to its original setting and limitations. A one-event maintenance test is not evidence of sustained continual improvement.
+This release compares cross-executor recall with real-time perception, separates validation selection from held-out effects and records the cost denominator for first-success trajectories. The local candidate queue combines the November 19 backlog with this search. It cannot reconstruct all intervening leads. See search-log.json for the December 15 count reconciliation.
 
-Evidence uses pinned papers and locators. First release, inspected revision, metadata check and claim review are distinct dates. Full third-party papers are not distributed. Short support anchors and hashes identify inspected HTML renderings; arXiv can regenerate HTML without changing the PDF version.
+Evidence uses pinned papers and locators. First release, inspected revision, metadata check and claim review are distinct dates. Full third-party papers are not distributed. Short support anchors and hashes identify the HTML or PDF inspected for each entry. An HTML rendering may change without a change in the version number.
 
 `primary_source_checked` means AI-assisted inspection of the specified claim, protocol and limitations. It is not experimental reproduction or independent dual annotation. The 85 inherited records remain `legacy_curated`. Human adjudication is pending; no agreement statistic is fabricated. Automatic excerpt matching checks traceability, not scientific truth.
 
 ## Files and loading
 
-`dataset.json` and `records.jsonl` preserve the nested representation; `schema.json` specifies it. `primary-checked.records.jsonl` contains only the 85 targeted primary-checked records. Seventeen have no structured outcome; use `signals.csv` for the 70 scoped observations. This subset is not independently human-adjudicated.
+`dataset.json` and `records.jsonl` preserve the nested representation; `schema.json` specifies it. `primary-checked.records.jsonl` contains only the 124 targeted primary-checked records. Seventeen have no structured outcome; use `signals.csv` for the 109 scoped observations. This subset is not independently human-adjudicated.
 
-`sources.json`, `screening.json`, `search-log.json`, `corrections.json`, `quality-report.json`, `citation.bib` and `checksums.json` accompany every version. The v0.8.0 search log records its query counts, source URLs and pending queue size; the historical logs remain separately archived.
+`sources.json`, `screening.json`, `search-log.json`, `corrections.json`, `quality-report.json`, `citation.bib` and `checksums.json` accompany every version. The v0.12.0 search log records its query counts, source URLs and pending queue size; the historical logs remain separately archived.
 
 Normalized tables avoid nested JSON strings inside CSV cells:
 
@@ -50,7 +52,7 @@ Normalized tables avoid nested JSON strings inside CSV cells:
 | `signal_components.csv` | Signal/component relation |
 | `signal_benchmarks.csv` | Explicit signal applicability |
 | `reviews.csv` | Review provenance per record |
-| `review-queue.csv` | 85 primary-source reviews and 85 human-adjudication tasks; reviewer fields are blank |
+| `review-queue.csv` | 85 primary-source reviews and 124 human-adjudication tasks; reviewer fields are blank |
 
 Flat JSONL files for papers, all records, the primary-checked subset and signals support separate HF configurations. The split is called `data`; no training/test partition is invented. Randomly splitting related literature rows would not produce a valid model benchmark.
 
@@ -80,6 +82,8 @@ Retain the versioned files, manifest and HF commit. A moving `main` or `latest.j
 - Empty benchmark applicability does not mean every benchmark. Unknown dates remain null or retain original precision.
 
 ## Corrections
+
+The December 31 release replaces eight non-exact passages with short contiguous anchors, refreshes the GUI-HARVEST rendering hash at the same version and cites the token-efficiency study’s full PDF. The prior evidence and hashes remain in v0.11.0. The support checks cover text and artifact identity. Scientific interpretation still requires reading the cited comparison.
 
 HarnessX's `unused-color-tool` is superseded by `color-tool-zero-hit-rate`: the paper measures affected tasks flipped to success, not tool invocation frequency. Zero is a scoped edit outcome, not an isolated causal test. See the pinned source, Figures 8 and 10, in the versioned `corrections.json`.
 
