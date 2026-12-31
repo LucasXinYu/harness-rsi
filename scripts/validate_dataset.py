@@ -24,8 +24,10 @@ def main():
             if record['review'].get('primary_support'):supports.append(record['review']['primary_support'])
             for support in supports:
                 version=re.search(r'\d{4}\.\d{4,5}v\d+',support['url'])[0]
-                html=args.source_cache/(version+'.html');text=args.source_cache/(version+'.txt')
-                if hashlib.sha256(html.read_bytes()).hexdigest()!=support['artifact_sha256']:
+                extension = '.pdf' if '/pdf/' in support['url'] else '.html'
+                artifact = args.source_cache / (version + extension)
+                text = args.source_cache / (version + '.txt')
+                if hashlib.sha256(artifact.read_bytes()).hexdigest()!=support['artifact_sha256']:
                     raise ValueError('Inspected artifact hash mismatch: '+version)
                 if support['excerpt'] not in ' '.join(text.read_text().split()):
                     raise ValueError('Primary excerpt not found: '+version)

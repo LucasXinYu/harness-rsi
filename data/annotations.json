@@ -4394,7 +4394,7 @@
   "skillbuffbench2026": {
     "category": "Benchmarks for Harness Optimization and Adaptation",
     "kind": "paper",
-    "summary": "Protocol-only benchmark proposal measuring what agent skills contribute across harnesses, models, skill access modes, and memory; included from the November 19 HF v0.9.0 bibliography update without empirical signals.",
+    "summary": "SkillBuffBench v3 extends the original protocol with preliminary results. Section 3 distinguishes consistency from correctness and separates historical trials of an earlier skill from the current suite. Evaluation is ongoing.",
     "added_on": "2026-12-15",
     "release": {
       "value": "2026-11-17",
@@ -4502,7 +4502,7 @@
   "evaluating_rsi_token_efficiency2026": {
     "category": "Generalization, Evaluation Methodology, and Safety",
     "kind": "paper",
-    "summary": "Improving agent token efficiency requires more than shortening responses, as total cost depends on how the agent executes its workflow. Can recursive self-improvement (RSI) reduce this whole-task cost while keeping quality close to baseline? We adapt five representative methods to revise agent harnesses with the model fixed and select low-cost revisions under a quality constraint. Across five representative benchmarks with independent repetitions, three of the 15 method-benchmark pairs with candidates tested in both runs used fewer tokens at equal or higher mean test quality. AFlow cut token use by 79.7% on HotpotQA by sending fewer repeated ",
+    "summary": "Adapts five representative RSI methods to revise agent harnesses with fixed model weights and select low-token-cost revisions subject to a quality constraint across five benchmarks with independent repetitions. Three of the 15 pairs used fewer mean tokens at equal or better mean test quality. AFlow saved 79.70% on HotpotQA and RRSI saved 22.68% on ALFWorld. Only 15 method–benchmark pairs had a candidate tested in both runs. The authors report 40 searches, of which 29 produced a qualifying policy. A diagnostic finalist is distinct from a qualifying policy.",
     "added_on": "2026-12-15",
     "release": {
       "value": "2026-12-14",
@@ -4706,7 +4706,7 @@
   "social_harness_robot2026": {
     "category": "Additional Task-Domain Harness Evolution",
     "kind": "paper",
-    "summary": "Social robots encounter diverse people, environments, and interaction contexts that cannot be fully anticipated at design time. Consequently, both the failures that emerge and the social capabilities needed to address them are often revealed only through real-world interactions. Yet, most deployed social robotic systems remain static, relying on developers to manually identify failures, diagnose their causes, and implement improvements. We introduce Social Harness, a framework that treats real-world interactions as supervision for continual self-improvement of the robot's harness to improve robot social intelligence. The framework records mul",
+    "summary": "Social Harness v2 reports a one-week Jibo deployment with six adults. Ratings rose over three visits as the system incorporated 40 modifications. The small repeated-visit study does not isolate harness changes from familiarity.",
     "added_on": "2026-12-15",
     "release": {
       "value": "2026-12-05",
@@ -4958,7 +4958,7 @@
   "her_bench_research_harness2026": {
     "category": "Benchmarks for Harness Optimization and Adaptation",
     "kind": "paper",
-    "summary": "We introduce HER-Bench (Harness Evolution for Research), a benchmark evaluating the ability of LLM agents to build and evolve the harness that drives another LLM agent through research tasks. A builder, i.e., an LLM working inside an agent harness, writes an executor harness from a specification without seeing any task, evolves it over several rounds using its evaluation records on a development set, and selects the version it considers best. Every version is also evaluated on a held-out set built from different papers, which the builder never sees. We reconstruct tasks from 37 ICLR 2025 papers with public code, covering literature review, id",
+    "summary": "Each builder constructs an executor harness for research tasks, revises it, and picks a checkpoint from development feedback. For the Opus 5.5 / Claude Code builder, H3 raised the overall score from 2.22 to 2.72 out of four while the idea score fell from 2.73 to 2.67. One trial per task does not characterize variance. Task-type scores can move in different directions, and the judge is model-based.",
     "added_on": "2026-12-15",
     "release": {
       "value": "2026-12-06",
@@ -5181,6 +5181,126 @@
       "precision": "day",
       "basis": "First submission date in the arXiv version history.",
       "source": "https://arxiv.org/abs/2612.17860v1"
+    }
+  },
+  "evimap_edit_retests2026": {
+    "category": "Harness Optimization and Search Workflows",
+    "kind": "paper",
+    "summary": "Records per-question histories and reruns promising harness edits to separate apparent repairs from execution variability. Of 63 selected edit–question pairs, the edit won 30 strict comparisons. Even among the 23 prior all-failure cases, the parent passed 31.9% of retests and the edit passed 50.0%. These are selected pairs and repeated attempts. The 30 wins do not estimate a search-wide success rate or measure the value of the memory component alone.",
+    "added_on": "2026-12-31",
+    "release": {
+      "value": "2026-12-30",
+      "precision": "day",
+      "basis": "First submission date in the arXiv version history.",
+      "source": "https://arxiv.org/abs/2612.48915v1"
+    }
+  },
+  "streamevolve_memory_transfer2026": {
+    "category": "Additional Task-Domain Harness Evolution",
+    "kind": "paper",
+    "summary": "Evolves memory tools, their descriptions and skills for streaming video, then moves the selected bundle from Qwen3.8-27B to other executors. On Qwen3.5-9B, historical recall rose from 6.3% to 23.6% while real-time perception fell from 40.7% to 32.7%. On Gemini-3.1-Flash-Lite the two scores rose from 9.8% to 29.9% and from 45.2% to 47.9%. The comparator lacks historical retrieval tools. Against the human-designed bundle, recall was 1.4 points higher on Qwen and 0.5 lower on Gemini. The contrast cannot isolate the effect of evolution from tool availability.",
+    "added_on": "2026-12-31",
+    "release": {
+      "value": "2026-12-29",
+      "precision": "day",
+      "basis": "First submission date in the arXiv version history.",
+      "source": "https://arxiv.org/abs/2612.46088v1"
+    }
+  },
+  "seams_modification_scope2026": {
+    "category": "Harness Optimization and Search Workflows",
+    "kind": "paper",
+    "summary": "Probes editable components, then changes write access using a window of paired gains while retaining earlier implementations. On SWE-bench Verified, Muse resolution increased from 44.6% to 48.4% while execution tokens rose from 5.06M to 5.57M per task. Qwen3.5 rose from 59.4% to 60.0% with tokens falling from 1.48M to 1.46M. The main Terminal-Bench score reuses selection tasks. The reported target execution counts exclude evolution cost. These seed contrasts bundle component selection and implementation changes.",
+    "added_on": "2026-12-31",
+    "release": {
+      "value": "2026-12-28",
+      "precision": "day",
+      "basis": "First submission date in the arXiv version history.",
+      "source": "https://arxiv.org/abs/2612.44407v1"
+    }
+  },
+  "rsibench_pi_harness2026": {
+    "category": "Benchmarks for Harness Optimization and Adaptation",
+    "kind": "paper",
+    "summary": "A fixed-weight model edits its Pi harness. Accepted changes can affect both execution and the next proposal. Mean cross-domain lift over 12 directions was +5.00 points for Claude Opus 5, −0.89 for GPT-5.6-Sol and −0.53 for GPT-5.5. Even Opus had four declines and two ties. One main search per model and domain. Shared proposal and execution code leaves the separate contribution of proposer evolution unidentified. This is distinct from Scale’s RSI Bench.",
+    "added_on": "2026-12-31",
+    "release": {
+      "value": "2026-12-24",
+      "precision": "day",
+      "basis": "First submission date in the arXiv version history.",
+      "source": "https://arxiv.org/abs/2612.41450v1"
+    }
+  },
+  "rsi_galaxy_joint_pass2026": {
+    "category": "Model and Policy Training, Harness Co-Evolution, and Distillation",
+    "kind": "paper",
+    "summary": "Evolves task-specific modules for planning, tools, memory and context, then uses selected trajectories for separate supervised training. Median assistant turns fell from 40 to 24, and median tool calls from 85 to 69 on matched successful traces. Turns fell on 75.6% of matched tasks. The denominator excludes unsolved tasks. First-success costs omit failed retries and evolution, and this contrast precedes supervised training. It cannot establish lower end-to-end cost or effects of updating weights.",
+    "added_on": "2026-12-31",
+    "release": {
+      "value": "2026-12-24",
+      "precision": "day",
+      "basis": "First submission date in the arXiv version history.",
+      "source": "https://arxiv.org/abs/2612.41368v1"
+    }
+  },
+  "leah_joint_revision2026": {
+    "category": "Model and Policy Training, Harness Co-Evolution, and Distillation",
+    "kind": "paper",
+    "summary": "Jointly trains the agent to act and to revise its harness, with credit assigned at the revision and execution timescales. LEAH averaged 95.95% success (SD 2.36) on ALFWorld compared with 90.23% (SD 3.21) for on-demand PPO. Both policies are trained. This comparison estimates a difference between training procedures and cannot support a frozen-executor inference-time editing claim.",
+    "added_on": "2026-12-31",
+    "release": {
+      "value": "2026-12-22",
+      "precision": "day",
+      "basis": "First submission date in the arXiv version history.",
+      "source": "https://arxiv.org/abs/2612.36154v1"
+    }
+  },
+  "double_checked_acceptance2026": {
+    "category": "Generalization, Evaluation Methodology, and Safety",
+    "kind": "paper",
+    "summary": "Studies selection bias when an agent chooses scaffold edits and scores them on the same validation tasks. The proposed check swaps the roles of two data splits. The pooled greedy arm’s mean change in held-out solve rate shifted from +2.67 points at two proposals to −2.83 at sixteen. Its estimated confirmation bias rose from 1.95 to 5.33 points. The comparison varies proposal count and therefore search effort. It concerns one benchmark and backbone. The cross-fit guarantee assumes a fixed candidate pool and fresh independent tasks.",
+    "added_on": "2026-12-31",
+    "release": {
+      "value": "2026-12-21",
+      "precision": "day",
+      "basis": "First submission date in the arXiv version history.",
+      "source": "https://arxiv.org/abs/2612.35155v1"
+    }
+  },
+  "rsi_kernel_policy2026": {
+    "category": "Self-Modification and Meta-Level Improvement",
+    "kind": "paper",
+    "summary": "An outer loop converts past kernel-search traces into conditional rules. The inner controller keeps those rules fixed during each task. In the long QuantMatmul ablation, P1 gained 0.54 benchmark points over P0, winning five of five repeats in one order and four of five in the other. The two arms evaluated 24 and 32 candidates respectively. This is a policy comparison on one hardware workload. Equal token ceilings allow different candidate counts. The contrast does not establish continued gains over generations.",
+    "added_on": "2026-12-31",
+    "release": {
+      "value": "2026-12-20",
+      "precision": "day",
+      "basis": "First submission date in the arXiv version history.",
+      "source": "https://arxiv.org/abs/2612.33075v1"
+    }
+  },
+  "harees_latency2026": {
+    "category": "Harness Optimization and Search Workflows",
+    "kind": "paper",
+    "summary": "Trains probes around a frozen small reasoning model and jointly sets when to start thinking, when to stop and which answer to return. The reported geometric mean speedup over full thinking was 2.8× across the six model–dataset settings. Individual speedups ranged from 1.1× to 5.4×. The probes require training and the speedups depend on hardware and the chosen accuracy target. These measurements do not establish transfer of a single configuration to new devices.",
+    "added_on": "2026-12-31",
+    "release": {
+      "value": "2026-12-28",
+      "precision": "day",
+      "basis": "First submission date in the arXiv version history.",
+      "source": "https://arxiv.org/abs/2612.45020v1"
+    }
+  },
+  "spatial_rsi_simspace2026": {
+    "category": "Additional Task-Domain Harness Evolution",
+    "kind": "paper",
+    "summary": "Tests proposed spatial workflow changes in SimSpace using geometric answers from simulated scenes, keeping model weights fixed. For Gemma-4-31B, Spatial-RSI averaged 68.4 versus 63.2 for SpatialClaw on SPBench, MindCube, VSI-U and DSI. DSI was 66.2 versus 63.2. Table 2 covers a subset of the nine main benchmarks. The full systems differ in more than their verifier. Results across backbones alone do not establish unchanged harness transfer.",
+    "added_on": "2026-12-31",
+    "release": {
+      "value": "2026-12-25",
+      "precision": "day",
+      "basis": "First submission date in the arXiv version history.",
+      "source": "https://arxiv.org/abs/2612.42406v1"
     }
   }
 }

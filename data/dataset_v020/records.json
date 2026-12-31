@@ -14235,9 +14235,9 @@
         "primary_support": {
           "url": "https://arxiv.org/html/2612.06334v1",
           "locator": "Abstract, Sections 3.2–5.1 and Appendix A",
-          "excerpt": "up to a 21.0-point Pass^1 improvement on the tau-bench benchmark family and a 6.7-point improvement on VitaBench",
+          "excerpt": "improvement on VitaBench, while reducing optimization-token usage",
           "artifact_sha256": "60017e9fe17f9012b72fd594316ea5118d1e7ac6a008382c905a2eeb51d16b3b",
-          "checked_on": "2026-12-14"
+          "checked_on": "2026-12-31"
         }
       }
     ],
@@ -15056,9 +15056,9 @@
         "primary_support": {
           "url": "https://arxiv.org/html/2612.19209v1",
           "locator": "Abstract and Experimental Evaluation",
-          "excerpt": "raises cross-repo SWE-bench OOD resolve rate from 50.00% to 62.50% while halving regression breakage",
+          "excerpt": "raises cross-repository SWE-bench OOD resolve rate",
           "artifact_sha256": "112eb47e4d83042591ce62442f799e28ba338067174aaaac940a349b489e2aa6",
-          "checked_on": "2026-12-15"
+          "checked_on": "2026-12-31"
         }
       }
     ],
@@ -15160,9 +15160,9 @@
         "primary_support": {
           "url": "https://arxiv.org/html/2612.15230v1",
           "locator": "Abstract and Main Results",
-          "excerpt": "improving DRACO scores by up to 10.1 points over the strongest external baseline",
+          "excerpt": "points over the strongest external baseline, reducing tool calls",
           "artifact_sha256": "40e7516c672737caf06106205d4d20389d287cc652d39e6cf9314f25dfd24db8",
-          "checked_on": "2026-12-15"
+          "checked_on": "2026-12-31"
         }
       }
     ],
@@ -15466,9 +15466,9 @@
         "primary_support": {
           "url": "https://arxiv.org/html/2612.06756v1",
           "locator": "Abstract and Main Results",
-          "excerpt": "Across 40 rounds on four benchmarks, CoEvo-RSI continues to improve as several published allocation strategies plateau or decline",
+          "excerpt": "Across 40 rounds on four benchmarks under equal rollout caps",
           "artifact_sha256": "e708761d28e8ff6fecb9293ed1eae9f23b8e4191343155382d097bed9b8c9d36",
-          "checked_on": "2026-12-15"
+          "checked_on": "2026-12-31"
         }
       }
     ],
@@ -15568,9 +15568,9 @@
         "primary_support": {
           "url": "https://arxiv.org/html/2611.29290v1",
           "locator": "Abstract and Factorial Study",
-          "excerpt": "Skills that evolve from the agent's own experience hit a bottleneck: they rarely beat a short human-written skill",
+          "excerpt": "they rarely beat a short human-written skill, can learn dataset shortcuts",
           "artifact_sha256": "6e0acf14bb82ef61273ad26499f69eb0015d446e4e489099512ea4f2dcbd2c1f",
-          "checked_on": "2026-12-15"
+          "checked_on": "2026-12-31"
         }
       }
     ],
@@ -15669,9 +15669,9 @@
         "primary_support": {
           "url": "https://arxiv.org/html/2611.28244v1",
           "locator": "Abstract and Main Results",
-          "excerpt": "achieves a 72.7% medal rate on MLE-Bench Lite and a 94% fast_1 score on KernelBench Level 3",
+          "excerpt": "achieves a 72.7% medal rate on MLE-Bench Lite",
           "artifact_sha256": "8a88480a85f80f3ac739023b8d3ae44cc1713cbd6409152066272175b230285c",
-          "checked_on": "2026-12-15"
+          "checked_on": "2026-12-31"
         }
       }
     ],
@@ -15713,23 +15713,23 @@
       },
       {
         "label": "Reported observation",
-        "text": "Only 3 of 15 method-benchmark pairs with candidates tested in both runs used fewer tokens at equal or higher mean test quality: AFlow cut token use by 79.7% on HotpotQA and RRSI cut it by 22.7% on ALFWorld with little change in call counts, while whether inheritance beats direct edits at equal cost remains open."
+        "text": "Three of the 15 pairs used fewer mean tokens at equal or better mean test quality. AFlow saved 79.70% on HotpotQA and RRSI saved 22.68% on ALFWorld."
       },
       {
         "label": "Evidence and limits",
-        "text": "Most method-benchmark pairs (12/15) did not achieve lower token cost at equal or higher quality across repeated runs; HTML rendering unavailable at check time (verified against arXiv abs)."
+        "text": "Only 15 method–benchmark pairs had a candidate tested in both runs. The authors report 40 searches, of which 29 produced a qualifying policy. A diagnostic finalist is distinct from a qualifying policy."
       }
     ],
     "sources": [
       {
         "name": "Evaluating RSI for Agent Token Efficiency (v1)",
-        "url": "https://arxiv.org/abs/2612.22689v1",
-        "locator": "Abstract",
+        "url": "https://arxiv.org/pdf/2612.22689v1",
+        "locator": "Section 5.1, PDF page 4, Table 4 and Figure 3",
         "source_version": "2612.22689v1",
         "first_release_date": "2026-12-14",
         "source_version_date": "2026-12-14",
-        "metadata_checked_on": "2026-12-15",
-        "metadata_basis": "Official arXiv Atom API metadata and pinned primary rendering."
+        "metadata_checked_on": "2026-12-31",
+        "metadata_basis": "arXiv metadata and pinned full-text PDF"
       }
     ],
     "benchmarks": [
@@ -15753,27 +15753,27 @@
         "benchmark_ids": [
           "hotpotqa"
         ],
-        "scope": "Abstract. Most method-benchmark pairs (12/15) did not achieve lower token cost at equal or higher quality across repeated runs; HTML rendering unavailable at check time (verified against arXiv abs).",
-        "summary": "Only 3 of 15 method-benchmark pairs with candidates tested in both runs used fewer tokens at equal or higher mean test quality: AFlow cut token use by 79.7% on HotpotQA and RRSI cut it by 22.7% on ALFWorld with little change in call counts, while whether inheritance beats direct edits at equal cost remains open.",
+        "scope": "Section 5.1, PDF page 4, Table 4 and Figure 3. Only 15 method–benchmark pairs had a candidate tested in both runs. The authors report 40 searches, of which 29 produced a qualifying policy. A diagnostic finalist is distinct from a qualifying policy.",
+        "summary": "Three of the 15 pairs used fewer mean tokens at equal or better mean test quality. AFlow saved 79.70% on HotpotQA and RRSI saved 22.68% on ALFWorld.",
         "section": "Reported observation",
-        "evidence_quote": "Only 3 of 15 method-benchmark pairs with candidates tested in both runs used fewer tokens at equal or higher mean test quality: AFlow cut token use by 79.7% on HotpotQA and RRSI cut it by 22.7% on ALFWorld with little change in call counts, while whether inheritance beats direct edits at equal cost remains open.",
+        "evidence_quote": "Three of the 15 pairs used fewer mean tokens at equal or better mean test quality. AFlow saved 79.70% on HotpotQA and RRSI saved 22.68% on ALFWorld.",
         "source_index": 0,
         "primary_source": {
           "name": "Evaluating RSI for Agent Token Efficiency (v1)",
-          "url": "https://arxiv.org/abs/2612.22689v1",
-          "locator": "Abstract",
+          "url": "https://arxiv.org/pdf/2612.22689v1",
+          "locator": "Section 5.1, PDF page 4, Table 4 and Figure 3",
           "source_version": "2612.22689v1",
           "first_release_date": "2026-12-14",
           "source_version_date": "2026-12-14",
-          "metadata_checked_on": "2026-12-15",
-          "metadata_basis": "Official arXiv Atom API metadata and pinned primary rendering."
+          "metadata_checked_on": "2026-12-31",
+          "metadata_basis": "arXiv metadata and pinned full-text PDF"
         },
         "primary_support": {
-          "url": "https://arxiv.org/abs/2612.22689v1",
-          "locator": "Abstract",
-          "excerpt": "three of the 15 method-benchmark pairs with candidates tested in both runs used fewer tokens at equal or higher mean test quality",
-          "artifact_sha256": "6678532c7b204bf195a85430eb46fcb259e7ca7310491352425e1d82709c3c79",
-          "checked_on": "2026-12-15"
+          "url": "https://arxiv.org/pdf/2612.22689v1",
+          "locator": "Section 5.1, PDF page 4, Table 4 and Figure 3",
+          "excerpt": "AFlow saved 79.70% on HotpotQA, RRSI saved 22.68% on ALFWorld",
+          "artifact_sha256": "41667d63affbdd7eaea57182b054c84aece74d93750f0f3476b60c4f7179b04b",
+          "checked_on": "2026-12-31"
         }
       }
     ],
@@ -15795,10 +15795,10 @@
     },
     "review": {
       "status": "primary_source_checked",
-      "reviewed_on": "2026-12-15",
-      "reviewer": "Antigravity (AI-assisted source inspection)",
+      "reviewed_on": "2026-12-31",
+      "reviewer": "Codex (AI-assisted source inspection)",
       "human_review_status": "pending",
-      "scope": "Targeted inspection of the pinned Evaluating RSI for Agent Token Efficiency contrast, protocol and limits."
+      "scope": "Checked full-text denominator, test quality and token savings in Section 5.1."
     }
   },
   {
@@ -15977,9 +15977,9 @@
         "primary_support": {
           "url": "https://arxiv.org/html/2611.34778v1",
           "locator": "Abstract and Controlled Harness Studies",
-          "excerpt": "lifting base policies up to +42.8 points across memory, reasoning, and domain shifts",
+          "excerpt": "points across memory, reasoning, and domain shifts",
           "artifact_sha256": "c7ec1e0c8efa4ac0120f2bc6a790a27e2d7c3aee1e2cf385e2848eee6563e2c5",
-          "checked_on": "2026-12-15"
+          "checked_on": "2026-12-31"
         }
       }
     ],
@@ -16288,8 +16288,8 @@
           "url": "https://arxiv.org/html/2610.00948v1",
           "locator": "Abstract and Main Results",
           "excerpt": "Frozen-harness transfer improves GPT-5 by 13.87 percentage points on WindowsAgentArena at 50 steps",
-          "artifact_sha256": "0bdd44bb418e4086136a7ee1341787d7df20435da89c0dd3939052c127781120",
-          "checked_on": "2026-12-15"
+          "artifact_sha256": "44a9c97eea1efd317168cdaf88160d480116e1ddf26384a37b746ffe094cd948",
+          "checked_on": "2026-12-31"
         }
       }
     ],
@@ -16901,9 +16901,9 @@
         "primary_support": {
           "url": "https://arxiv.org/html/2612.06911v1",
           "locator": "Abstract and SOP-Bench Audit",
-          "excerpt": "A short re-query rule recovers 57-70% of success lost to transient empty results, beyond noise in two of three models",
+          "excerpt": "A short re-query rule recovers 57–70% of success lost to transient empty results",
           "artifact_sha256": "f655d94e9e39338fc0a9e6baf84abd112a0d70cdbebaae2ed7e13c2b27d11bd2",
-          "checked_on": "2026-12-15"
+          "checked_on": "2026-12-31"
         }
       }
     ],
@@ -16929,6 +16929,1138 @@
       "reviewer": "Antigravity (AI-assisted source inspection)",
       "human_review_status": "pending",
       "scope": "Targeted inspection of the pinned Harness Sensitivity Audit (HSA) contrast, protocol and limits."
+    }
+  },
+  {
+    "id": "qa-over-supplied-records--evimap_edit_retests2026",
+    "key": "evimap_edit_retests2026",
+    "domain": "reasoning",
+    "category": "QA over Supplied Records",
+    "category_id": "qa-over-supplied-records",
+    "title": "EviMap",
+    "evidence_status": "reported",
+    "sections": [
+      {
+        "label": "Mechanism",
+        "text": "Records per-question histories and reruns promising harness edits to separate apparent repairs from execution variability."
+      },
+      {
+        "label": "Reported observation",
+        "text": "Of 63 selected edit–question pairs, the edit won 30 strict comparisons. Even among the 23 prior all-failure cases, the parent passed 31.9% of retests and the edit passed 50.0%."
+      },
+      {
+        "label": "Evidence and limits",
+        "text": "These are selected pairs and repeated attempts. The 30 wins do not estimate a search-wide success rate or measure the value of the memory component alone."
+      }
+    ],
+    "sources": [
+      {
+        "name": "EviMap (v1)",
+        "url": "https://arxiv.org/html/2612.48915v1",
+        "locator": "Sections 3.3, 4.1 and 5.3, Table 4",
+        "source_version": "2612.48915v1",
+        "first_release_date": "2026-12-30",
+        "source_version_date": "2026-12-30",
+        "metadata_checked_on": "2026-12-31",
+        "metadata_basis": "arXiv Atom metadata and pinned HTML full text."
+      }
+    ],
+    "benchmarks": [
+      {
+        "id": "officeqa",
+        "role": "evaluated setting for the stated contrast"
+      }
+    ],
+    "annotation_status": "record_screened",
+    "signals": [
+      {
+        "id": "scoped-observation",
+        "outcome": "mixed",
+        "retention": "not_assessed",
+        "attribution": "reported_proposal_test",
+        "components": [
+          "memory",
+          "control"
+        ],
+        "benchmark_ids": [
+          "officeqa"
+        ],
+        "scope": "Sections 3.3, 4.1 and 5.3, Table 4. These are selected pairs and repeated attempts. The 30 wins do not estimate a search-wide success rate or measure the value of the memory component alone.",
+        "summary": "Of 63 selected edit–question pairs, the edit won 30 strict comparisons. Even among the 23 prior all-failure cases, the parent passed 31.9% of retests and the edit passed 50.0%.",
+        "section": "Reported observation",
+        "evidence_quote": "Of 63 selected edit–question pairs, the edit won 30 strict comparisons. Even among the 23 prior all-failure cases, the parent passed 31.9% of retests and the edit passed 50.0%.",
+        "source_index": 0,
+        "primary_source": {
+          "name": "EviMap (v1)",
+          "url": "https://arxiv.org/html/2612.48915v1",
+          "locator": "Sections 3.3, 4.1 and 5.3, Table 4",
+          "source_version": "2612.48915v1",
+          "first_release_date": "2026-12-30",
+          "source_version_date": "2026-12-30",
+          "metadata_checked_on": "2026-12-31",
+          "metadata_basis": "arXiv Atom metadata and pinned HTML full text."
+        },
+        "primary_support": {
+          "url": "https://arxiv.org/html/2612.48915v1",
+          "locator": "Sections 3.3, 4.1 and 5.3, Table 4",
+          "excerpt": "The edited harness wins 30 of the 63 comparisons",
+          "artifact_sha256": "42cbe69411d55bf316ebff3478a5036ed0460cbcf76daf2e6d9e7cc08aea71f5",
+          "checked_on": "2026-12-31"
+        }
+      }
+    ],
+    "provenance": {
+      "introduced_in": "0.12.0",
+      "original_record_id": null,
+      "legacy_evidence_cutoff": null
+    },
+    "weight_update_boundary": "fixed_executor",
+    "transfer_regime": "within_task_retest",
+    "selection_protocol": "Rerun a positive screening leader and require a positive confirmation gain and a mean gain above the noise threshold. The independent retest compares each edit with its parent.",
+    "controlled_variables": [
+      "Fixed 27B executor",
+      "same OfficeQA question for both versions",
+      "six independent retests per version and question"
+    ],
+    "missingness": {
+      "selection_protocol": "reported",
+      "controlled_variables": "reported"
+    },
+    "review": {
+      "status": "primary_source_checked",
+      "reviewed_on": "2026-12-31",
+      "reviewer": "Codex (AI-assisted source inspection)",
+      "human_review_status": "pending",
+      "scope": "Targeted inspection of the pinned contrast, selection protocol and limits."
+    }
+  },
+  {
+    "id": "video-question-answering--streamevolve_memory_transfer2026",
+    "key": "streamevolve_memory_transfer2026",
+    "domain": "visual",
+    "category": "Video Question Answering",
+    "category_id": "video-question-answering",
+    "title": "StreamEvolve",
+    "evidence_status": "reported",
+    "sections": [
+      {
+        "label": "Mechanism",
+        "text": "Evolves memory tools, their descriptions and skills for streaming video, then moves the selected bundle from Qwen3.8-27B to other executors."
+      },
+      {
+        "label": "Reported observation",
+        "text": "On Qwen3.5-9B, historical recall rose from 6.3% to 23.6% while real-time perception fell from 40.7% to 32.7%. On Gemini-3.1-Flash-Lite the two scores rose from 9.8% to 29.9% and from 45.2% to 47.9%."
+      },
+      {
+        "label": "Evidence and limits",
+        "text": "The comparator lacks historical retrieval tools. Against the human-designed bundle, recall was 1.4 points higher on Qwen and 0.5 lower on Gemini. The contrast cannot isolate the effect of evolution from tool availability."
+      }
+    ],
+    "sources": [
+      {
+        "name": "StreamEvolve (v1)",
+        "url": "https://arxiv.org/html/2612.46088v1",
+        "locator": "Sections 3.5 and 4, Table 4(c)",
+        "source_version": "2612.46088v1",
+        "first_release_date": "2026-12-29",
+        "source_version_date": "2026-12-29",
+        "metadata_checked_on": "2026-12-31",
+        "metadata_basis": "arXiv Atom metadata and pinned HTML full text."
+      }
+    ],
+    "benchmarks": [
+      {
+        "id": "streamarena",
+        "role": "evaluated setting for the stated contrast"
+      }
+    ],
+    "annotation_status": "record_screened",
+    "signals": [
+      {
+        "id": "scoped-observation",
+        "outcome": "mixed",
+        "retention": "not_assessed",
+        "attribution": "full_system_comparison",
+        "components": [
+          "tools",
+          "memory",
+          "instructions"
+        ],
+        "benchmark_ids": [
+          "streamarena"
+        ],
+        "scope": "Sections 3.5 and 4, Table 4(c). The comparator lacks historical retrieval tools. Against the human-designed bundle, recall was 1.4 points higher on Qwen and 0.5 lower on Gemini. The contrast cannot isolate the effect of evolution from tool availability.",
+        "summary": "On Qwen3.5-9B, historical recall rose from 6.3% to 23.6% while real-time perception fell from 40.7% to 32.7%. On Gemini-3.1-Flash-Lite the two scores rose from 9.8% to 29.9% and from 45.2% to 47.9%.",
+        "section": "Reported observation",
+        "evidence_quote": "On Qwen3.5-9B, historical recall rose from 6.3% to 23.6% while real-time perception fell from 40.7% to 32.7%. On Gemini-3.1-Flash-Lite the two scores rose from 9.8% to 29.9% and from 45.2% to 47.9%.",
+        "source_index": 0,
+        "primary_source": {
+          "name": "StreamEvolve (v1)",
+          "url": "https://arxiv.org/html/2612.46088v1",
+          "locator": "Sections 3.5 and 4, Table 4(c)",
+          "source_version": "2612.46088v1",
+          "first_release_date": "2026-12-29",
+          "source_version_date": "2026-12-29",
+          "metadata_checked_on": "2026-12-31",
+          "metadata_basis": "arXiv Atom metadata and pinned HTML full text."
+        },
+        "primary_support": {
+          "url": "https://arxiv.org/html/2612.46088v1",
+          "locator": "Sections 3.5 and 4, Table 4(c)",
+          "excerpt": "RTP increases by 2.7 points on Gemini but decreases by 8.0 on Qwen",
+          "artifact_sha256": "3d06560fa9c9b854d5bcb60886115c6126831a94f83b280b6c430f99239aa56c",
+          "checked_on": "2026-12-31"
+        }
+      }
+    ],
+    "provenance": {
+      "introduced_in": "0.12.0",
+      "original_record_id": null,
+      "legacy_evidence_cutoff": null
+    },
+    "weight_update_boundary": "fixed_executor",
+    "transfer_regime": "unchanged_cross_executor_model",
+    "selection_protocol": "Require gains on both video-disjoint development partitions before promoting a bundle. Apply it unchanged to each target executor.",
+    "controlled_variables": [
+      "Same StreamArena evaluation",
+      "within-executor comparison against initialization without evolution",
+      "no further target-model evolution"
+    ],
+    "missingness": {
+      "selection_protocol": "reported",
+      "controlled_variables": "reported"
+    },
+    "review": {
+      "status": "primary_source_checked",
+      "reviewed_on": "2026-12-31",
+      "reviewer": "Codex (AI-assisted source inspection)",
+      "human_review_status": "pending",
+      "scope": "Targeted inspection of the pinned contrast, selection protocol and limits."
+    }
+  },
+  {
+    "id": "repository-level-software-engineering--seams_modification_scope2026",
+    "key": "seams_modification_scope2026",
+    "domain": "coding",
+    "category": "Repository-Level Software Engineering",
+    "category_id": "repository-level-software-engineering",
+    "title": "SEAMS",
+    "evidence_status": "reported",
+    "sections": [
+      {
+        "label": "Mechanism",
+        "text": "Probes editable components, then changes write access using a window of paired gains while retaining earlier implementations."
+      },
+      {
+        "label": "Reported observation",
+        "text": "On SWE-bench Verified, Muse resolution increased from 44.6% to 48.4% while execution tokens rose from 5.06M to 5.57M per task. Qwen3.5 rose from 59.4% to 60.0% with tokens falling from 1.48M to 1.46M."
+      },
+      {
+        "label": "Evidence and limits",
+        "text": "The main Terminal-Bench score reuses selection tasks. The reported target execution counts exclude evolution cost. These seed contrasts bundle component selection and implementation changes."
+      }
+    ],
+    "sources": [
+      {
+        "name": "SEAMS (v1)",
+        "url": "https://arxiv.org/html/2612.44407v1",
+        "locator": "Sections 3.2–3.3 and 4.1–4.3, Table 2",
+        "source_version": "2612.44407v1",
+        "first_release_date": "2026-12-28",
+        "source_version_date": "2026-12-28",
+        "metadata_checked_on": "2026-12-31",
+        "metadata_basis": "arXiv Atom metadata and pinned HTML full text."
+      }
+    ],
+    "benchmarks": [
+      {
+        "id": "swe-bench-verified",
+        "role": "evaluated setting for the stated contrast"
+      }
+    ],
+    "annotation_status": "record_screened",
+    "signals": [
+      {
+        "id": "scoped-observation",
+        "outcome": "mixed",
+        "retention": "not_assessed",
+        "attribution": "full_system_comparison",
+        "components": [
+          "control"
+        ],
+        "benchmark_ids": [
+          "swe-bench-verified"
+        ],
+        "scope": "Sections 3.2–3.3 and 4.1–4.3, Table 2. The main Terminal-Bench score reuses selection tasks. The reported target execution counts exclude evolution cost. These seed contrasts bundle component selection and implementation changes.",
+        "summary": "On SWE-bench Verified, Muse resolution increased from 44.6% to 48.4% while execution tokens rose from 5.06M to 5.57M per task. Qwen3.5 rose from 59.4% to 60.0% with tokens falling from 1.48M to 1.46M.",
+        "section": "Reported observation",
+        "evidence_quote": "On SWE-bench Verified, Muse resolution increased from 44.6% to 48.4% while execution tokens rose from 5.06M to 5.57M per task. Qwen3.5 rose from 59.4% to 60.0% with tokens falling from 1.48M to 1.46M.",
+        "source_index": 0,
+        "primary_source": {
+          "name": "SEAMS (v1)",
+          "url": "https://arxiv.org/html/2612.44407v1",
+          "locator": "Sections 3.2–3.3 and 4.1–4.3, Table 2",
+          "source_version": "2612.44407v1",
+          "first_release_date": "2026-12-28",
+          "source_version_date": "2026-12-28",
+          "metadata_checked_on": "2026-12-31",
+          "metadata_basis": "arXiv Atom metadata and pinned HTML full text."
+        },
+        "primary_support": {
+          "url": "https://arxiv.org/html/2612.44407v1",
+          "locator": "Sections 3.2–3.3 and 4.1–4.3, Table 2",
+          "excerpt": "evaluate it on SWE-bench Verified without adaptation",
+          "artifact_sha256": "ab0b78dfaedb23df015083f67ccab9dfa8d083d5a5b531bf710cd4595b923a26",
+          "checked_on": "2026-12-31"
+        }
+      }
+    ],
+    "provenance": {
+      "introduced_in": "0.12.0",
+      "original_record_id": null,
+      "legacy_evidence_cutoff": null
+    },
+    "weight_update_boundary": "fixed_executor",
+    "transfer_regime": "unchanged_cross_benchmark",
+    "selection_protocol": "Select a checkpoint on all 89 Terminal-Bench 2.1 tasks and transfer it to SWE-bench Verified without adaptation.",
+    "controlled_variables": [
+      "Seed and evolved harness use the same backbone in each contrast",
+      "unchanged target benchmark",
+      "fixed model parameters"
+    ],
+    "missingness": {
+      "selection_protocol": "reported",
+      "controlled_variables": "reported"
+    },
+    "review": {
+      "status": "primary_source_checked",
+      "reviewed_on": "2026-12-31",
+      "reviewer": "Codex (AI-assisted source inspection)",
+      "human_review_status": "pending",
+      "scope": "Targeted inspection of the pinned contrast, selection protocol and limits."
+    }
+  },
+  {
+    "id": "multi-domain-agent-evaluation--rsibench_pi_harness2026",
+    "key": "rsibench_pi_harness2026",
+    "domain": "cross_domain",
+    "category": "Multi-Domain Agent Evaluation",
+    "category_id": "multi-domain-agent-evaluation",
+    "title": "RSIBench (Pi)",
+    "evidence_status": "reported",
+    "sections": [
+      {
+        "label": "Mechanism",
+        "text": "A fixed-weight model edits its Pi harness. Accepted changes can affect both execution and the next proposal."
+      },
+      {
+        "label": "Reported observation",
+        "text": "Mean cross-domain lift over 12 directions was +5.00 points for Claude Opus 5, −0.89 for GPT-5.6-Sol and −0.53 for GPT-5.5. Even Opus had four declines and two ties."
+      },
+      {
+        "label": "Evidence and limits",
+        "text": "One main search per model and domain. Shared proposal and execution code leaves the separate contribution of proposer evolution unidentified. This is distinct from Scale’s RSI Bench."
+      }
+    ],
+    "sources": [
+      {
+        "name": "RSIBench (Pi) (v1)",
+        "url": "https://arxiv.org/html/2612.41450v1",
+        "locator": "Sections 3, 4.3 and 6, Figure 4 and Table 11",
+        "source_version": "2612.41450v1",
+        "first_release_date": "2026-12-24",
+        "source_version_date": "2026-12-24",
+        "metadata_checked_on": "2026-12-31",
+        "metadata_basis": "arXiv Atom metadata and pinned HTML full text."
+      }
+    ],
+    "benchmarks": [
+      {
+        "id": "rsibench-pi",
+        "role": "evaluated setting for the stated contrast"
+      }
+    ],
+    "annotation_status": "record_screened",
+    "signals": [
+      {
+        "id": "scoped-observation",
+        "outcome": "mixed",
+        "retention": "not_assessed",
+        "attribution": "full_system_comparison",
+        "components": [
+          "instructions",
+          "tools",
+          "control"
+        ],
+        "benchmark_ids": [
+          "rsibench-pi"
+        ],
+        "scope": "Sections 3, 4.3 and 6, Figure 4 and Table 11. One main search per model and domain. Shared proposal and execution code leaves the separate contribution of proposer evolution unidentified. This is distinct from Scale’s RSI Bench.",
+        "summary": "Mean cross-domain lift over 12 directions was +5.00 points for Claude Opus 5, −0.89 for GPT-5.6-Sol and −0.53 for GPT-5.5. Even Opus had four declines and two ties.",
+        "section": "Reported observation",
+        "evidence_quote": "Mean cross-domain lift over 12 directions was +5.00 points for Claude Opus 5, −0.89 for GPT-5.6-Sol and −0.53 for GPT-5.5. Even Opus had four declines and two ties.",
+        "source_index": 0,
+        "primary_source": {
+          "name": "RSIBench (Pi) (v1)",
+          "url": "https://arxiv.org/html/2612.41450v1",
+          "locator": "Sections 3, 4.3 and 6, Figure 4 and Table 11",
+          "source_version": "2612.41450v1",
+          "first_release_date": "2026-12-24",
+          "source_version_date": "2026-12-24",
+          "metadata_checked_on": "2026-12-31",
+          "metadata_basis": "arXiv Atom metadata and pinned HTML full text."
+        },
+        "primary_support": {
+          "url": "https://arxiv.org/html/2612.41450v1",
+          "locator": "Sections 3, 4.3 and 6, Figure 4 and Table 11",
+          "excerpt": "with six gains, four declines, and two ties",
+          "artifact_sha256": "8a5c0380879bf9a9898826f69f0f0bc1b8406cc5f821481a8f34163c6516a304",
+          "checked_on": "2026-12-31"
+        }
+      }
+    ],
+    "provenance": {
+      "introduced_in": "0.12.0",
+      "original_record_id": null,
+      "legacy_evidence_cutoff": null
+    },
+    "weight_update_boundary": "fixed_executor",
+    "transfer_regime": "unchanged_cross_domain",
+    "selection_protocol": "Use training-task feedback for five rounds in each source domain and apply the selected harness unchanged to the other three domains.",
+    "controlled_variables": [
+      "Within-model initial Pi baseline per target",
+      "four domains yielding 12 directed off-diagonal pairs per model",
+      "common held-out tasks and verification budgets"
+    ],
+    "missingness": {
+      "selection_protocol": "reported",
+      "controlled_variables": "reported"
+    },
+    "review": {
+      "status": "primary_source_checked",
+      "reviewed_on": "2026-12-31",
+      "reviewer": "Codex (AI-assisted source inspection)",
+      "human_review_status": "pending",
+      "scope": "Targeted inspection of the pinned contrast, selection protocol and limits."
+    }
+  },
+  {
+    "id": "multi-domain-agent-evaluation--rsi_galaxy_joint_pass2026",
+    "key": "rsi_galaxy_joint_pass2026",
+    "domain": "cross_domain",
+    "category": "Multi-Domain Agent Evaluation",
+    "category_id": "multi-domain-agent-evaluation",
+    "title": "RSI-Galaxy",
+    "evidence_status": "reported",
+    "sections": [
+      {
+        "label": "Mechanism",
+        "text": "Evolves task-specific modules for planning, tools, memory and context, then uses selected trajectories for separate supervised training."
+      },
+      {
+        "label": "Reported observation",
+        "text": "Median assistant turns fell from 40 to 24, and median tool calls from 85 to 69 on matched successful traces. Turns fell on 75.6% of matched tasks."
+      },
+      {
+        "label": "Evidence and limits",
+        "text": "The denominator excludes unsolved tasks. First-success costs omit failed retries and evolution, and this contrast precedes supervised training. It cannot establish lower end-to-end cost or effects of updating weights."
+      }
+    ],
+    "sources": [
+      {
+        "name": "RSI-Galaxy (v1)",
+        "url": "https://arxiv.org/html/2612.41368v1",
+        "locator": "Sections 3.1–3.3 and 4.2, Table 1",
+        "source_version": "2612.41368v1",
+        "first_release_date": "2026-12-24",
+        "source_version_date": "2026-12-24",
+        "metadata_checked_on": "2026-12-31",
+        "metadata_basis": "arXiv Atom metadata and pinned HTML full text."
+      }
+    ],
+    "benchmarks": [
+      {
+        "id": "rsi-task-galaxy",
+        "role": "evaluated setting for the stated contrast"
+      }
+    ],
+    "annotation_status": "record_screened",
+    "signals": [
+      {
+        "id": "scoped-observation",
+        "outcome": "improvement",
+        "retention": "not_assessed",
+        "attribution": "usage_observation",
+        "components": [
+          "tools",
+          "memory",
+          "control"
+        ],
+        "benchmark_ids": [
+          "rsi-task-galaxy"
+        ],
+        "scope": "Sections 3.1–3.3 and 4.2, Table 1. The denominator excludes unsolved tasks. First-success costs omit failed retries and evolution, and this contrast precedes supervised training. It cannot establish lower end-to-end cost or effects of updating weights.",
+        "summary": "Median assistant turns fell from 40 to 24, and median tool calls from 85 to 69 on matched successful traces. Turns fell on 75.6% of matched tasks.",
+        "section": "Reported observation",
+        "evidence_quote": "Median assistant turns fell from 40 to 24, and median tool calls from 85 to 69 on matched successful traces. Turns fell on 75.6% of matched tasks.",
+        "source_index": 0,
+        "primary_source": {
+          "name": "RSI-Galaxy (v1)",
+          "url": "https://arxiv.org/html/2612.41368v1",
+          "locator": "Sections 3.1–3.3 and 4.2, Table 1",
+          "source_version": "2612.41368v1",
+          "first_release_date": "2026-12-24",
+          "source_version_date": "2026-12-24",
+          "metadata_checked_on": "2026-12-31",
+          "metadata_basis": "arXiv Atom metadata and pinned HTML full text."
+        },
+        "primary_support": {
+          "url": "https://arxiv.org/html/2612.41368v1",
+          "locator": "Sections 3.1–3.3 and 4.2, Table 1",
+          "excerpt": "excluding failed retries and evolution overhead",
+          "artifact_sha256": "60d1492c324927be0bd9afc9eae07465d7ce1b6df9662049b48b0de2b8db11a9",
+          "checked_on": "2026-12-31"
+        }
+      }
+    ],
+    "provenance": {
+      "introduced_in": "0.12.0",
+      "original_record_id": null,
+      "legacy_evidence_cutoff": null
+    },
+    "weight_update_boundary": "not_assessed",
+    "transfer_regime": "within_training_pool",
+    "selection_protocol": "For each training task solved on both sides, compare the first full-score trajectory of each method and sum its context windows.",
+    "controlled_variables": [
+      "Same jointly solved training tasks",
+      "first passing trace on each side",
+      "failed retries and evolution overhead omitted from both trace totals"
+    ],
+    "missingness": {
+      "selection_protocol": "reported",
+      "controlled_variables": "reported"
+    },
+    "review": {
+      "status": "primary_source_checked",
+      "reviewed_on": "2026-12-31",
+      "reviewer": "Codex (AI-assisted source inspection)",
+      "human_review_status": "pending",
+      "scope": "Targeted inspection of the pinned contrast, selection protocol and limits."
+    }
+  },
+  {
+    "id": "application-and-service-workflows--leah_joint_revision2026",
+    "key": "leah_joint_revision2026",
+    "domain": "interactive",
+    "category": "Application and Service Workflows",
+    "category_id": "application-and-service-workflows",
+    "title": "LEAH",
+    "evidence_status": "reported",
+    "sections": [
+      {
+        "label": "Mechanism",
+        "text": "Jointly trains the agent to act and to revise its harness, with credit assigned at the revision and execution timescales."
+      },
+      {
+        "label": "Reported observation",
+        "text": "LEAH averaged 95.95% success (SD 2.36) on ALFWorld compared with 90.23% (SD 3.21) for on-demand PPO."
+      },
+      {
+        "label": "Evidence and limits",
+        "text": "Both policies are trained. This comparison estimates a difference between training procedures and cannot support a frozen-executor inference-time editing claim."
+      }
+    ],
+    "sources": [
+      {
+        "name": "LEAH (v1)",
+        "url": "https://arxiv.org/html/2612.36154v1",
+        "locator": "Sections 4 and 5.2, Table 3",
+        "source_version": "2612.36154v1",
+        "first_release_date": "2026-12-22",
+        "source_version_date": "2026-12-22",
+        "metadata_checked_on": "2026-12-31",
+        "metadata_basis": "arXiv Atom metadata and pinned HTML full text."
+      }
+    ],
+    "benchmarks": [
+      {
+        "id": "alfworld",
+        "role": "evaluated setting for the stated contrast"
+      }
+    ],
+    "annotation_status": "record_screened",
+    "signals": [
+      {
+        "id": "scoped-observation",
+        "outcome": "improvement",
+        "retention": "not_assessed",
+        "attribution": "full_system_comparison",
+        "components": [
+          "instructions",
+          "control"
+        ],
+        "benchmark_ids": [
+          "alfworld"
+        ],
+        "scope": "Sections 4 and 5.2, Table 3. Both policies are trained. This comparison estimates a difference between training procedures and cannot support a frozen-executor inference-time editing claim.",
+        "summary": "LEAH averaged 95.95% success (SD 2.36) on ALFWorld compared with 90.23% (SD 3.21) for on-demand PPO.",
+        "section": "Reported observation",
+        "evidence_quote": "LEAH averaged 95.95% success (SD 2.36) on ALFWorld compared with 90.23% (SD 3.21) for on-demand PPO.",
+        "source_index": 0,
+        "primary_source": {
+          "name": "LEAH (v1)",
+          "url": "https://arxiv.org/html/2612.36154v1",
+          "locator": "Sections 4 and 5.2, Table 3",
+          "source_version": "2612.36154v1",
+          "first_release_date": "2026-12-22",
+          "source_version_date": "2026-12-22",
+          "metadata_checked_on": "2026-12-31",
+          "metadata_basis": "arXiv Atom metadata and pinned HTML full text."
+        },
+        "primary_support": {
+          "url": "https://arxiv.org/html/2612.36154v1",
+          "locator": "Sections 4 and 5.2, Table 3",
+          "excerpt": "Comparison with flat PPO over training seeds",
+          "artifact_sha256": "1b5c8eeb4af35da4274998c829ffb52d22f494984010119f77919134bf61ec8f",
+          "checked_on": "2026-12-31"
+        }
+      }
+    ],
+    "provenance": {
+      "introduced_in": "0.12.0",
+      "original_record_id": null,
+      "legacy_evidence_cutoff": null
+    },
+    "weight_update_boundary": "executor_weights_trained",
+    "transfer_regime": "within_benchmark_validation",
+    "selection_protocol": "Compare the hierarchical training objective against flat on-demand PPO using the reported three-seed ALFWorld evaluation.",
+    "controlled_variables": [
+      "ALFWorld validation success",
+      "on-demand revision available to both policies",
+      "three training seeds per method"
+    ],
+    "missingness": {
+      "selection_protocol": "reported",
+      "controlled_variables": "reported"
+    },
+    "review": {
+      "status": "primary_source_checked",
+      "reviewed_on": "2026-12-31",
+      "reviewer": "Codex (AI-assisted source inspection)",
+      "human_review_status": "pending",
+      "scope": "Targeted inspection of the pinned contrast, selection protocol and limits."
+    }
+  },
+  {
+    "id": "program-generation-and-editing--double_checked_acceptance2026",
+    "key": "double_checked_acceptance2026",
+    "domain": "coding",
+    "category": "Program Generation and Editing",
+    "category_id": "program-generation-and-editing",
+    "title": "Double-Checked Acceptance",
+    "evidence_status": "reported",
+    "sections": [
+      {
+        "label": "Mechanism",
+        "text": "Studies selection bias when an agent chooses scaffold edits and scores them on the same validation tasks. The proposed check swaps the roles of two data splits."
+      },
+      {
+        "label": "Reported observation",
+        "text": "The pooled greedy arm’s mean change in held-out solve rate shifted from +2.67 points at two proposals to −2.83 at sixteen. Its estimated confirmation bias rose from 1.95 to 5.33 points."
+      },
+      {
+        "label": "Evidence and limits",
+        "text": "The comparison varies proposal count and therefore search effort. It concerns one benchmark and backbone. The cross-fit guarantee assumes a fixed candidate pool and fresh independent tasks."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Double-Checked Acceptance (v1)",
+        "url": "https://arxiv.org/html/2612.35155v1",
+        "locator": "Sections 3 and 5, Table 2 and Figure 3",
+        "source_version": "2612.35155v1",
+        "first_release_date": "2026-12-21",
+        "source_version_date": "2026-12-21",
+        "metadata_checked_on": "2026-12-31",
+        "metadata_basis": "arXiv Atom metadata and pinned HTML full text."
+      }
+    ],
+    "benchmarks": [
+      {
+        "id": "humaneval-plus",
+        "role": "evaluated setting for the stated contrast"
+      }
+    ],
+    "annotation_status": "record_screened",
+    "signals": [
+      {
+        "id": "scoped-observation",
+        "outcome": "regression",
+        "retention": "not_assessed",
+        "attribution": "component_ablation",
+        "components": [
+          "control"
+        ],
+        "benchmark_ids": [
+          "humaneval-plus"
+        ],
+        "scope": "Sections 3 and 5, Table 2 and Figure 3. The comparison varies proposal count and therefore search effort. It concerns one benchmark and backbone. The cross-fit guarantee assumes a fixed candidate pool and fresh independent tasks.",
+        "summary": "The pooled greedy arm’s mean change in held-out solve rate shifted from +2.67 points at two proposals to −2.83 at sixteen. Its estimated confirmation bias rose from 1.95 to 5.33 points.",
+        "section": "Reported observation",
+        "evidence_quote": "The pooled greedy arm’s mean change in held-out solve rate shifted from +2.67 points at two proposals to −2.83 at sixteen. Its estimated confirmation bias rose from 1.95 to 5.33 points.",
+        "source_index": 0,
+        "primary_source": {
+          "name": "Double-Checked Acceptance (v1)",
+          "url": "https://arxiv.org/html/2612.35155v1",
+          "locator": "Sections 3 and 5, Table 2 and Figure 3",
+          "source_version": "2612.35155v1",
+          "first_release_date": "2026-12-21",
+          "source_version_date": "2026-12-21",
+          "metadata_checked_on": "2026-12-31",
+          "metadata_basis": "arXiv Atom metadata and pinned HTML full text."
+        },
+        "primary_support": {
+          "url": "https://arxiv.org/html/2612.35155v1",
+          "locator": "Sections 3 and 5, Table 2 and Figure 3",
+          "excerpt": "Each half selects a winner",
+          "artifact_sha256": "1dcb7a37718f5ec422015be1de6366b6ddaaf96b1a59d8e2fe8ead29cf9ed309",
+          "checked_on": "2026-12-31"
+        }
+      }
+    ],
+    "provenance": {
+      "introduced_in": "0.12.0",
+      "original_record_id": null,
+      "legacy_evidence_cutoff": null
+    },
+    "weight_update_boundary": "not_assessed",
+    "transfer_regime": "held_out_tasks",
+    "selection_protocol": "In the pooled greedy AIDE2 arm, increase proposals per step from two to sixteen under the same 15-step horizon.",
+    "controlled_variables": [
+      "HumanEval+ with Claude Sonnet 4",
+      "64 validation and 100 held-out tasks",
+      "12 splits per setting"
+    ],
+    "missingness": {
+      "selection_protocol": "reported",
+      "controlled_variables": "reported"
+    },
+    "review": {
+      "status": "primary_source_checked",
+      "reviewed_on": "2026-12-31",
+      "reviewer": "Codex (AI-assisted source inspection)",
+      "human_review_status": "pending",
+      "scope": "Targeted inspection of the pinned contrast, selection protocol and limits."
+    }
+  },
+  {
+    "id": "program-generation-and-editing--rsi_kernel_policy2026",
+    "key": "rsi_kernel_policy2026",
+    "domain": "coding",
+    "category": "Program Generation and Editing",
+    "category_id": "program-generation-and-editing",
+    "title": "RSI-Kernel",
+    "evidence_status": "reported",
+    "sections": [
+      {
+        "label": "Mechanism",
+        "text": "An outer loop converts past kernel-search traces into conditional rules. The inner controller keeps those rules fixed during each task."
+      },
+      {
+        "label": "Reported observation",
+        "text": "In the long QuantMatmul ablation, P1 gained 0.54 benchmark points over P0, winning five of five repeats in one order and four of five in the other. The two arms evaluated 24 and 32 candidates respectively."
+      },
+      {
+        "label": "Evidence and limits",
+        "text": "This is a policy comparison on one hardware workload. Equal token ceilings allow different candidate counts. The contrast does not establish continued gains over generations."
+      }
+    ],
+    "sources": [
+      {
+        "name": "RSI-Kernel (v1)",
+        "url": "https://arxiv.org/html/2612.33075v1",
+        "locator": "Sections 2 and 3.2, Table 4",
+        "source_version": "2612.33075v1",
+        "first_release_date": "2026-12-20",
+        "source_version_date": "2026-12-20",
+        "metadata_checked_on": "2026-12-31",
+        "metadata_basis": "arXiv Atom metadata and pinned HTML full text."
+      }
+    ],
+    "benchmarks": [
+      {
+        "id": "quantmatmul",
+        "role": "evaluated setting for the stated contrast"
+      }
+    ],
+    "annotation_status": "record_screened",
+    "signals": [
+      {
+        "id": "scoped-observation",
+        "outcome": "improvement",
+        "retention": "not_assessed",
+        "attribution": "component_ablation",
+        "components": [
+          "instructions",
+          "control"
+        ],
+        "benchmark_ids": [
+          "quantmatmul"
+        ],
+        "scope": "Sections 2 and 3.2, Table 4. This is a policy comparison on one hardware workload. Equal token ceilings allow different candidate counts. The contrast does not establish continued gains over generations.",
+        "summary": "In the long QuantMatmul ablation, P1 gained 0.54 benchmark points over P0, winning five of five repeats in one order and four of five in the other. The two arms evaluated 24 and 32 candidates respectively.",
+        "section": "Reported observation",
+        "evidence_quote": "In the long QuantMatmul ablation, P1 gained 0.54 benchmark points over P0, winning five of five repeats in one order and four of five in the other. The two arms evaluated 24 and 32 candidates respectively.",
+        "source_index": 0,
+        "primary_source": {
+          "name": "RSI-Kernel (v1)",
+          "url": "https://arxiv.org/html/2612.33075v1",
+          "locator": "Sections 2 and 3.2, Table 4",
+          "source_version": "2612.33075v1",
+          "first_release_date": "2026-12-20",
+          "source_version_date": "2026-12-20",
+          "metadata_checked_on": "2026-12-31",
+          "metadata_basis": "arXiv Atom metadata and pinned HTML full text."
+        },
+        "primary_support": {
+          "url": "https://arxiv.org/html/2612.33075v1",
+          "locator": "Sections 2 and 3.2, Table 4",
+          "excerpt": "five post-warmup repeats per shape in each order",
+          "artifact_sha256": "4c6a674e8de698af25e8573abc8735e2cac35d915f2eec61448d4fd53ab649ca",
+          "checked_on": "2026-12-31"
+        }
+      }
+    ],
+    "provenance": {
+      "introduced_in": "0.12.0",
+      "original_record_id": null,
+      "legacy_evidence_cutoff": null
+    },
+    "weight_update_boundary": "not_assessed",
+    "transfer_regime": "policy_reuse",
+    "selection_protocol": "With the full controller fixed, compare the acquired search policy P1 with P0 under the baseline token ceiling. Time final kernels in both execution orders.",
+    "controlled_variables": [
+      "Same QuantMatmul workload and controller",
+      "66M tokens per arm in the long run, including 16M for policy acquisition in P1",
+      "paired hardware measurements in both orders"
+    ],
+    "missingness": {
+      "selection_protocol": "reported",
+      "controlled_variables": "reported"
+    },
+    "review": {
+      "status": "primary_source_checked",
+      "reviewed_on": "2026-12-31",
+      "reviewer": "Codex (AI-assisted source inspection)",
+      "human_review_status": "pending",
+      "scope": "Targeted inspection of the pinned contrast, selection protocol and limits."
+    }
+  },
+  {
+    "id": "qa-over-supplied-records--harees_latency2026",
+    "key": "harees_latency2026",
+    "domain": "reasoning",
+    "category": "QA over Supplied Records",
+    "category_id": "qa-over-supplied-records",
+    "title": "HAREES",
+    "evidence_status": "reported",
+    "sections": [
+      {
+        "label": "Mechanism",
+        "text": "Trains probes around a frozen small reasoning model and jointly sets when to start thinking, when to stop and which answer to return."
+      },
+      {
+        "label": "Reported observation",
+        "text": "The reported geometric mean speedup over full thinking was 2.8× across the six model–dataset settings. Individual speedups ranged from 1.1× to 5.4×."
+      },
+      {
+        "label": "Evidence and limits",
+        "text": "The probes require training and the speedups depend on hardware and the chosen accuracy target. These measurements do not establish transfer of a single configuration to new devices."
+      }
+    ],
+    "sources": [
+      {
+        "name": "HAREES (v1)",
+        "url": "https://arxiv.org/html/2612.45020v1",
+        "locator": "Sections 3, 5 and 6, Tables 1–2",
+        "source_version": "2612.45020v1",
+        "first_release_date": "2026-12-28",
+        "source_version_date": "2026-12-28",
+        "metadata_checked_on": "2026-12-31",
+        "metadata_basis": "arXiv Atom metadata and pinned HTML full text."
+      }
+    ],
+    "benchmarks": [
+      {
+        "id": "harees-six-settings",
+        "role": "evaluated setting for the stated contrast"
+      }
+    ],
+    "annotation_status": "record_screened",
+    "signals": [
+      {
+        "id": "scoped-observation",
+        "outcome": "improvement",
+        "retention": "not_assessed",
+        "attribution": "full_system_comparison",
+        "components": [
+          "control"
+        ],
+        "benchmark_ids": [
+          "harees-six-settings"
+        ],
+        "scope": "Sections 3, 5 and 6, Tables 1–2. The probes require training and the speedups depend on hardware and the chosen accuracy target. These measurements do not establish transfer of a single configuration to new devices.",
+        "summary": "The reported geometric mean speedup over full thinking was 2.8× across the six model–dataset settings. Individual speedups ranged from 1.1× to 5.4×.",
+        "section": "Reported observation",
+        "evidence_quote": "The reported geometric mean speedup over full thinking was 2.8× across the six model–dataset settings. Individual speedups ranged from 1.1× to 5.4×.",
+        "source_index": 0,
+        "primary_source": {
+          "name": "HAREES (v1)",
+          "url": "https://arxiv.org/html/2612.45020v1",
+          "locator": "Sections 3, 5 and 6, Tables 1–2",
+          "source_version": "2612.45020v1",
+          "first_release_date": "2026-12-28",
+          "source_version_date": "2026-12-28",
+          "metadata_checked_on": "2026-12-31",
+          "metadata_basis": "arXiv Atom metadata and pinned HTML full text."
+        },
+        "primary_support": {
+          "url": "https://arxiv.org/html/2612.45020v1",
+          "locator": "Sections 3, 5 and 6, Tables 1–2",
+          "excerpt": "HAREES reaches the accuracy of full thinking 2.8 times as fast",
+          "artifact_sha256": "1190cdbb34093c71039a5bc18a7a7676e7a3687374f3748c030a026a2fe3b1e8",
+          "checked_on": "2026-12-31"
+        }
+      }
+    ],
+    "provenance": {
+      "introduced_in": "0.12.0",
+      "original_record_id": null,
+      "legacy_evidence_cutoff": null
+    },
+    "weight_update_boundary": "auxiliary_weights_trained",
+    "transfer_regime": "per_setting_tuning",
+    "selection_protocol": "Fit probes on training data, select hyperparameters on validation data, and compare latency at the accuracy of full thinking.",
+    "controlled_variables": [
+      "Qwen 3.5 9B and Gemma 4 12B",
+      "MedQA, MMLU-Pro and MedCalc-Bench",
+      "per-setting full-thinking accuracy target"
+    ],
+    "missingness": {
+      "selection_protocol": "reported",
+      "controlled_variables": "reported"
+    },
+    "review": {
+      "status": "primary_source_checked",
+      "reviewed_on": "2026-12-31",
+      "reviewer": "Codex (AI-assisted source inspection)",
+      "human_review_status": "pending",
+      "scope": "Targeted inspection of the pinned contrast, selection protocol and limits."
+    }
+  },
+  {
+    "id": "image-perception-and-question-answering--spatial_rsi_simspace2026",
+    "key": "spatial_rsi_simspace2026",
+    "domain": "visual",
+    "category": "Image Perception and Question Answering",
+    "category_id": "image-perception-and-question-answering",
+    "title": "Spatial-RSI",
+    "evidence_status": "reported",
+    "sections": [
+      {
+        "label": "Mechanism",
+        "text": "Tests proposed spatial workflow changes in SimSpace using geometric answers from simulated scenes, keeping model weights fixed."
+      },
+      {
+        "label": "Reported observation",
+        "text": "For Gemma-4-31B, Spatial-RSI averaged 68.4 versus 63.2 for SpatialClaw on SPBench, MindCube, VSI-U and DSI. DSI was 66.2 versus 63.2."
+      },
+      {
+        "label": "Evidence and limits",
+        "text": "Table 2 covers a subset of the nine main benchmarks. The full systems differ in more than their verifier. Results across backbones alone do not establish unchanged harness transfer."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Spatial-RSI (v1)",
+        "url": "https://arxiv.org/pdf/2612.42406v1",
+        "locator": "Abstract and Table 2 on PDF page 7",
+        "source_version": "2612.42406v1",
+        "first_release_date": "2026-12-25",
+        "source_version_date": "2026-12-25",
+        "metadata_checked_on": "2026-12-31",
+        "metadata_basis": "arXiv Atom metadata and pinned PDF full text."
+      }
+    ],
+    "benchmarks": [
+      {
+        "id": "spatial-rsi-four-benchmark-subset",
+        "role": "evaluated setting for the stated contrast"
+      }
+    ],
+    "annotation_status": "record_screened",
+    "signals": [
+      {
+        "id": "scoped-observation",
+        "outcome": "improvement",
+        "retention": "not_assessed",
+        "attribution": "full_system_comparison",
+        "components": [
+          "tools",
+          "control"
+        ],
+        "benchmark_ids": [
+          "spatial-rsi-four-benchmark-subset"
+        ],
+        "scope": "Abstract and Table 2 on PDF page 7. Table 2 covers a subset of the nine main benchmarks. The full systems differ in more than their verifier. Results across backbones alone do not establish unchanged harness transfer.",
+        "summary": "For Gemma-4-31B, Spatial-RSI averaged 68.4 versus 63.2 for SpatialClaw on SPBench, MindCube, VSI-U and DSI. DSI was 66.2 versus 63.2.",
+        "section": "Reported observation",
+        "evidence_quote": "For Gemma-4-31B, Spatial-RSI averaged 68.4 versus 63.2 for SpatialClaw on SPBench, MindCube, VSI-U and DSI. DSI was 66.2 versus 63.2.",
+        "source_index": 0,
+        "primary_source": {
+          "name": "Spatial-RSI (v1)",
+          "url": "https://arxiv.org/pdf/2612.42406v1",
+          "locator": "Abstract and Table 2 on PDF page 7",
+          "source_version": "2612.42406v1",
+          "first_release_date": "2026-12-25",
+          "source_version_date": "2026-12-25",
+          "metadata_checked_on": "2026-12-31",
+          "metadata_basis": "arXiv Atom metadata and pinned PDF full text."
+        },
+        "primary_support": {
+          "url": "https://arxiv.org/pdf/2612.42406v1",
+          "locator": "Abstract and Table 2 on PDF page 7",
+          "excerpt": "SimSpace, supplies these tests by building simple scenes",
+          "artifact_sha256": "c64f98dbfea176e2545ef9f897ee0bec0bb38d5654a6a5b57769a87b532e2e62",
+          "checked_on": "2026-12-31"
+        }
+      }
+    ],
+    "provenance": {
+      "introduced_in": "0.12.0",
+      "original_record_id": null,
+      "legacy_evidence_cutoff": null
+    },
+    "weight_update_boundary": "fixed_executor",
+    "transfer_regime": "within_backbone_comparison",
+    "selection_protocol": "Use simulated tests to decide which workflow changes to retain. Compare the four-benchmark average with SpatialClaw within the Gemma block.",
+    "controlled_variables": [
+      "Gemma-4-31B backbone",
+      "same four Table 2 benchmarks",
+      "same reported four-task average convention"
+    ],
+    "missingness": {
+      "selection_protocol": "reported",
+      "controlled_variables": "reported"
+    },
+    "review": {
+      "status": "primary_source_checked",
+      "reviewed_on": "2026-12-31",
+      "reviewer": "Codex (AI-assisted source inspection)",
+      "human_review_status": "pending",
+      "scope": "Targeted inspection of the pinned contrast, selection protocol and limits."
+    }
+  },
+  {
+    "id": "multi-domain-agent-evaluation--her_bench_research_harness2026",
+    "key": "her_bench_research_harness2026",
+    "domain": "cross_domain",
+    "category": "Multi-Domain Agent Evaluation",
+    "category_id": "multi-domain-agent-evaluation",
+    "title": "HER-Bench",
+    "evidence_status": "reported",
+    "sections": [
+      {
+        "label": "Mechanism",
+        "text": "Each builder constructs an executor harness for research tasks, revises it, and picks a checkpoint from development feedback."
+      },
+      {
+        "label": "Reported observation",
+        "text": "For the Opus 5.5 / Claude Code builder, H3 raised the overall score from 2.22 to 2.72 out of four while the idea score fell from 2.73 to 2.67."
+      },
+      {
+        "label": "Evidence and limits",
+        "text": "One trial per task does not characterize variance. Task-type scores can move in different directions, and the judge is model-based."
+      }
+    ],
+    "sources": [
+      {
+        "name": "HER-Bench (v2)",
+        "url": "https://arxiv.org/html/2612.09903v2",
+        "locator": "Sections 3.3–3.4 and 4.1–4.2, Table 2",
+        "source_version": "2612.09903v2",
+        "first_release_date": "2026-12-06",
+        "source_version_date": "2026-12-28",
+        "metadata_checked_on": "2026-12-31",
+        "metadata_basis": "arXiv Atom metadata and pinned HTML full text."
+      }
+    ],
+    "benchmarks": [
+      {
+        "id": "her-bench-research",
+        "role": "evaluated setting for the stated contrast"
+      }
+    ],
+    "annotation_status": "record_screened",
+    "signals": [
+      {
+        "id": "scoped-observation",
+        "outcome": "mixed",
+        "retention": "not_assessed",
+        "attribution": "full_system_comparison",
+        "components": [
+          "control"
+        ],
+        "benchmark_ids": [
+          "her-bench-research"
+        ],
+        "scope": "Sections 3.3–3.4 and 4.1–4.2, Table 2. One trial per task does not characterize variance. Task-type scores can move in different directions, and the judge is model-based.",
+        "summary": "For the Opus 5.5 / Claude Code builder, H3 raised the overall score from 2.22 to 2.72 out of four while the idea score fell from 2.73 to 2.67.",
+        "section": "Reported observation",
+        "evidence_quote": "For the Opus 5.5 / Claude Code builder, H3 raised the overall score from 2.22 to 2.72 out of four while the idea score fell from 2.73 to 2.67.",
+        "source_index": 0,
+        "primary_source": {
+          "name": "HER-Bench (v2)",
+          "url": "https://arxiv.org/html/2612.09903v2",
+          "locator": "Sections 3.3–3.4 and 4.1–4.2, Table 2",
+          "source_version": "2612.09903v2",
+          "first_release_date": "2026-12-06",
+          "source_version_date": "2026-12-28",
+          "metadata_checked_on": "2026-12-31",
+          "metadata_basis": "arXiv Atom metadata and pinned HTML full text."
+        },
+        "primary_support": {
+          "url": "https://arxiv.org/html/2612.09903v2",
+          "locator": "Sections 3.3–3.4 and 4.1–4.2, Table 2",
+          "excerpt": "Every version is run and judged once on each development task",
+          "artifact_sha256": "58ffd853e9083390fcd94cbf3050d802ca1414a766f040c597a0a72c7abfcf01",
+          "checked_on": "2026-12-31"
+        }
+      }
+    ],
+    "provenance": {
+      "introduced_in": "0.12.0",
+      "original_record_id": null,
+      "legacy_evidence_cutoff": null
+    },
+    "weight_update_boundary": "fixed_executor",
+    "transfer_regime": "held_out_research_tasks",
+    "selection_protocol": "Select among H0 through H4 on development tasks, then compare the chosen harness with H0 on 66 held-out tasks.",
+    "controlled_variables": [
+      "Same Claude Haiku 5.5 executor",
+      "same Claude Opus 5.5 judge",
+      "one execution and judgment per task and version"
+    ],
+    "missingness": {
+      "selection_protocol": "reported",
+      "controlled_variables": "reported"
+    },
+    "review": {
+      "status": "primary_source_checked",
+      "reviewed_on": "2026-12-31",
+      "reviewer": "Codex (AI-assisted source inspection)",
+      "human_review_status": "pending",
+      "scope": "Targeted inspection of the pinned contrast, selection protocol and limits."
     }
   }
 ]

@@ -860,5 +860,165 @@
     "after": "New primary-checked v2 multi-domain record; one bibliographic work.",
     "reason": "v2 expands multi-domain and continual evaluation; do not retroactively promote the old task records.",
     "checked_on": "2026-11-14"
+  },
+  {
+    "record_id": "application-and-service-workflows--swo_structured_workflow2026",
+    "type": "support_refresh",
+    "before": {
+      "artifact_sha256": "60017e9fe17f9012b72fd594316ea5118d1e7ac6a008382c905a2eeb51d16b3b",
+      "release": "0.11.0"
+    },
+    "after": {
+      "url": "https://arxiv.org/html/2612.06334v1",
+      "locator": "Abstract, Sections 3.2–5.1 and Appendix A",
+      "excerpt": "improvement on VitaBench, while reducing optimization-token usage",
+      "artifact_sha256": "60017e9fe17f9012b72fd594316ea5118d1e7ac6a008382c905a2eeb51d16b3b",
+      "checked_on": "2026-12-31"
+    },
+    "reason": "Use a short exact contiguous passage in the pinned text. Prior excerpt formatting or wording did not match."
+  },
+  {
+    "record_id": "multi-domain-agent-evaluation--mitigating_overfitting_rsi2026",
+    "type": "support_refresh",
+    "before": {
+      "artifact_sha256": "112eb47e4d83042591ce62442f799e28ba338067174aaaac940a349b489e2aa6",
+      "release": "0.11.0"
+    },
+    "after": {
+      "url": "https://arxiv.org/html/2612.19209v1",
+      "locator": "Abstract and Experimental Evaluation",
+      "excerpt": "raises cross-repository SWE-bench OOD resolve rate",
+      "artifact_sha256": "112eb47e4d83042591ce62442f799e28ba338067174aaaac940a349b489e2aa6",
+      "checked_on": "2026-12-31"
+    },
+    "reason": "Use a short exact contiguous passage in the pinned text. Prior excerpt formatting or wording did not match."
+  },
+  {
+    "record_id": "open-web-information-seeking--searchevo_harness_rsi2026",
+    "type": "support_refresh",
+    "before": {
+      "artifact_sha256": "40e7516c672737caf06106205d4d20389d287cc652d39e6cf9314f25dfd24db8",
+      "release": "0.11.0"
+    },
+    "after": {
+      "url": "https://arxiv.org/html/2612.15230v1",
+      "locator": "Abstract and Main Results",
+      "excerpt": "points over the strongest external baseline, reducing tool calls",
+      "artifact_sha256": "40e7516c672737caf06106205d4d20389d287cc652d39e6cf9314f25dfd24db8",
+      "checked_on": "2026-12-31"
+    },
+    "reason": "Use a short exact contiguous passage in the pinned text. Prior excerpt formatting or wording did not match."
+  },
+  {
+    "record_id": "multi-domain-agent-evaluation--coevo_rsi2026",
+    "type": "support_refresh",
+    "before": {
+      "artifact_sha256": "e708761d28e8ff6fecb9293ed1eae9f23b8e4191343155382d097bed9b8c9d36",
+      "release": "0.11.0"
+    },
+    "after": {
+      "url": "https://arxiv.org/html/2612.06756v1",
+      "locator": "Abstract and Main Results",
+      "excerpt": "Across 40 rounds on four benchmarks under equal rollout caps",
+      "artifact_sha256": "e708761d28e8ff6fecb9293ed1eae9f23b8e4191343155382d097bed9b8c9d36",
+      "checked_on": "2026-12-31"
+    },
+    "reason": "Use a short exact contiguous passage in the pinned text. Prior excerpt formatting or wording did not match."
+  },
+  {
+    "record_id": "multi-domain-agent-evaluation--which_failure_intervention2026",
+    "type": "support_refresh",
+    "before": {
+      "artifact_sha256": "6e0acf14bb82ef61273ad26499f69eb0015d446e4e489099512ea4f2dcbd2c1f",
+      "release": "0.11.0"
+    },
+    "after": {
+      "url": "https://arxiv.org/html/2611.29290v1",
+      "locator": "Abstract and Factorial Study",
+      "excerpt": "they rarely beat a short human-written skill, can learn dataset shortcuts",
+      "artifact_sha256": "6e0acf14bb82ef61273ad26499f69eb0015d446e4e489099512ea4f2dcbd2c1f",
+      "checked_on": "2026-12-31"
+    },
+    "reason": "Use a short exact contiguous passage in the pinned text. Prior excerpt formatting or wording did not match."
+  },
+  {
+    "record_id": "machine-learning-engineering--demystifying_autoresearch_harness2026",
+    "type": "support_refresh",
+    "before": {
+      "artifact_sha256": "8a88480a85f80f3ac739023b8d3ae44cc1713cbd6409152066272175b230285c",
+      "release": "0.11.0"
+    },
+    "after": {
+      "url": "https://arxiv.org/html/2611.28244v1",
+      "locator": "Abstract and Main Results",
+      "excerpt": "achieves a 72.7% medal rate on MLE-Bench Lite",
+      "artifact_sha256": "8a88480a85f80f3ac739023b8d3ae44cc1713cbd6409152066272175b230285c",
+      "checked_on": "2026-12-31"
+    },
+    "reason": "Use a short exact contiguous passage in the pinned text. Prior excerpt formatting or wording did not match."
+  },
+  {
+    "record_id": "multi-domain-agent-evaluation--evaluating_rsi_token_efficiency2026",
+    "type": "support_refresh",
+    "before": {
+      "artifact_sha256": "6678532c7b204bf195a85430eb46fcb259e7ca7310491352425e1d82709c3c79",
+      "release": "0.11.0"
+    },
+    "after": {
+      "url": "https://arxiv.org/pdf/2612.22689v1",
+      "locator": "Section 5.1, PDF page 4, Table 4 and Figure 3",
+      "excerpt": "AFlow saved 79.70% on HotpotQA, RRSI saved 22.68% on ALFWorld",
+      "artifact_sha256": "41667d63affbdd7eaea57182b054c84aece74d93750f0f3476b60c4f7179b04b",
+      "checked_on": "2026-12-31"
+    },
+    "reason": "Replace abstract-only support with the full-text result. Distinguish the repeated-test denominator from all searches."
+  },
+  {
+    "record_id": "robot-manipulation--xharness_agentic_robotics2026",
+    "type": "support_refresh",
+    "before": {
+      "artifact_sha256": "c7ec1e0c8efa4ac0120f2bc6a790a27e2d7c3aee1e2cf385e2848eee6563e2c5",
+      "release": "0.11.0"
+    },
+    "after": {
+      "url": "https://arxiv.org/html/2611.34778v1",
+      "locator": "Abstract and Controlled Harness Studies",
+      "excerpt": "points across memory, reasoning, and domain shifts",
+      "artifact_sha256": "c7ec1e0c8efa4ac0120f2bc6a790a27e2d7c3aee1e2cf385e2848eee6563e2c5",
+      "checked_on": "2026-12-31"
+    },
+    "reason": "Use a short exact contiguous passage in the pinned text. Prior excerpt formatting or wording did not match."
+  },
+  {
+    "record_id": "browser-mediated-interaction--gui_harvest_harness2026",
+    "type": "support_refresh",
+    "before": {
+      "artifact_sha256": "0bdd44bb418e4086136a7ee1341787d7df20435da89c0dd3939052c127781120",
+      "release": "0.11.0"
+    },
+    "after": {
+      "url": "https://arxiv.org/html/2610.00948v1",
+      "locator": "Abstract and Main Results",
+      "excerpt": "Frozen-harness transfer improves GPT-5 by 13.87 percentage points on WindowsAgentArena at 50 steps",
+      "artifact_sha256": "44a9c97eea1efd317168cdaf88160d480116e1ddf26384a37b746ffe094cd948",
+      "checked_on": "2026-12-31"
+    },
+    "reason": "The HTML bytes available on 31 December differ at the same version URL. The original excerpt still matches. Preserve the old hash here."
+  },
+  {
+    "record_id": "multi-domain-agent-evaluation--harness_sensitivity_audit2026",
+    "type": "support_refresh",
+    "before": {
+      "artifact_sha256": "f655d94e9e39338fc0a9e6baf84abd112a0d70cdbebaae2ed7e13c2b27d11bd2",
+      "release": "0.11.0"
+    },
+    "after": {
+      "url": "https://arxiv.org/html/2612.06911v1",
+      "locator": "Abstract and SOP-Bench Audit",
+      "excerpt": "A short re-query rule recovers 57–70% of success lost to transient empty results",
+      "artifact_sha256": "f655d94e9e39338fc0a9e6baf84abd112a0d70cdbebaae2ed7e13c2b27d11bd2",
+      "checked_on": "2026-12-31"
+    },
+    "reason": "Use a short exact contiguous passage in the pinned text. Prior excerpt formatting or wording did not match."
   }
 ]

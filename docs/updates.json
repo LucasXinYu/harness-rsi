@@ -17,6 +17,18 @@
   ],
   "releases": [
     {
+      "id": "literature-2026-12-31",
+      "date": "2026-12-31",
+      "kind": "website",
+      "title": "When a harness change travels and when it fails",
+      "records": 95,
+      "changes": [
+        "Ten new papers and three revised entries bring the collection to 431 papers and 11 resources. HER-Bench v2 now has a scoped comparison.",
+        "Dataset v0.12.0 includes 209 category–source records, 176 works and 109 signals. StreamEvolve and RSIBench show where transferring a harness can reduce performance.",
+        "The new log reconstructs the December 15 increment from the two Git snapshots. Eight excerpts, one rendering hash and one abstract-only reference have been updated in this release. The original 95 records remain frozen."
+      ]
+    },
+    {
       "id": "literature-2026-12-15-cross-domain",
       "date": "2026-12-15",
       "kind": "website",
