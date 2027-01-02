@@ -23,16 +23,16 @@ class ReviewedDatasetTests(unittest.TestCase):
         payload=json.loads(files[release/'dataset.json'])
         self.assertIn('year = {' + config['prepared_on'][:4] + '}', files[release/'citation.bib'])
         self.assertEqual(payload['records'],self.records)
-        self.assertEqual(len(payload['records']),217)
-        self.assertEqual(payload['metadata']['primary_checked_record_count'],132)
-        self.assertEqual(payload['metadata']['signal_count'],117)
+        self.assertEqual(len(payload['records']),222)
+        self.assertEqual(payload['metadata']['primary_checked_record_count'],137)
+        self.assertEqual(payload['metadata']['signal_count'],122)
         records=list(csv.DictReader(io.StringIO(files[release/'records.csv'])))
         signals=list(csv.DictReader(io.StringIO(files[release/'signals.csv'])))
-        self.assertEqual(len(records),217);self.assertEqual(len(signals),117)
+        self.assertEqual(len(records),222);self.assertEqual(len(signals),122)
         self.assertTrue({s['record_id'] for s in signals}<={r['id'] for r in records})
         self.assertEqual(len({s['signal_id'] for s in signals}),len(signals))
         checked=[json.loads(line) for line in files[release/'primary-checked.records.jsonl'].splitlines()]
-        self.assertEqual(len(checked),132)
+        self.assertEqual(len(checked),137)
         self.assertTrue(all(r['review']['status']=='primary_source_checked' for r in checked))
         queue=list(csv.DictReader(io.StringIO(files[release/'review-queue.csv'])))
         self.assertEqual(sum(r['next_action']=='primary_source_review' for r in queue),85)
@@ -44,6 +44,21 @@ class ReviewedDatasetTests(unittest.TestCase):
         self.assertTrue(pinned.isdisjoint(files))
         self.assertIn(ROOT / "docs/dataset/v0.11.0/checksums.json", pinned)
         self.assertIn(ROOT / "docs/dataset/v0.12.0/checksums.json", pinned)
+        self.assertIn(ROOT / "docs/dataset/v0.13.0/checksums.json", pinned)
+
+    def test_release_labels_on_public_pages(self):
+        cfg = json.loads((ROOT / "data/dataset_v020/release.json").read_text())
+        if cfg["status"] != "released":
+            self.skipTest("The public site continues to serve the latest stable release.")
+        page = (ROOT / "docs/index.html").read_text()
+        structured = sum(bool(record["signals"]) for record in self.records)
+        self.assertIn(f"{structured}/{len(self.records)} records have structured signals", page)
+        self.assertIn(f"targeted search through {cfg['literature_search_through']}", page)
+        self.assertIn(f"v{cfg['version']} · released {cfg['released_on']}", page)
+        readme = (ROOT / "README.md").read_text()
+        self.assertIn(f"Harness RSI Evidence Dataset v{cfg['version']}", readme)
+        dec31 = next(line for line in readme.splitlines() if "LITERATURE_UPDATE_2026-12-31.md" in line)
+        self.assertIn("Dataset v0.12.0", dec31)
 
     def test_release_log_matches_membership(self):
         log = json.loads((ROOT / "data/dataset_v020/search-log.json").read_text())

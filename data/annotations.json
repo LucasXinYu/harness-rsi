@@ -3002,7 +3002,7 @@
   "emho2026": {
     "category": "Additional Task-Domain Harness Evolution",
     "kind": "paper",
-    "summary": "Source/version: First submitted 6 October 2026; checked arXiv v1. Sources checked 2026-10-10. Optimizes a frozen embodied model's harness from trajectories and revision history. Reported edits carry blocked-action feedback into replanning, detect valid but repetitive actions, track manipulation phases, and choose vision tools according to the current uncertainty. EMHO-Merge uses episode-level gains and losses to refine when shared behaviors apply across subtasks. Navigation and manipulation examples provide concrete domain-specific changes beyond generic recovery prompts. Role and placement: Core embodied harness evolution; Section 4 candidate. Qualitative trajectory changes and overall system gains must remain separate from isolated causal effects of individual edits. Evidence checked: Sections 3 and 5; Appendices D and E; arXiv HTML.",
+    "summary": "EMHO keeps traces even from rejected edits. When a shared revision helps some episodes and harms others, EMHO-Merge allows one repair to narrow when the behavior applies. On navigation, pooled EMHO improved mean search success from 54.4% to 61.1% while held-out success fell from 66.7% to 62.2%. EMHO-Merge reached 75.6% held out, tying the mean for separate subtask harnesses. These are reported subtask averages. On Visual, the merged harness scored 70.0% versus 76.7% for separate harnesses. The authors estimate about four hours per subtask evaluation per iteration on one A6000.",
     "added_on": "2026-10-10",
     "release": {
       "value": "2026-10-06",
@@ -5373,6 +5373,54 @@
       "precision": "day",
       "basis": "First submission date in the arXiv version history.",
       "source": "https://arxiv.org/abs/2612.25663v1"
+    }
+  },
+  "transharness2026": {
+    "category": "Harness Optimization and Search Workflows",
+    "kind": "paper",
+    "summary": "TransHarness derives intervention rules from paired successes and failures. It checks when each rule fires on other source tasks and reviews its proposed correction before freezing the selected rules. TransHarness solved 259/339 executions versus 248/339 for Mini-SWE alone. The 11 extra successes combine 44 recoveries and 33 regressions. The task-bootstrap 95% interval for the gain spans −2.4 to +8.8 percentage points. One repeat tied. The 132.7 million construction and validation tokens came from a separate run with 14 archived pairs. Other methods used different search budgets.",
+    "added_on": "2027-01-02",
+    "release": {
+      "value": "2026-11-25",
+      "precision": "day",
+      "basis": "First submission date in the arXiv version history.",
+      "source": "https://arxiv.org/abs/2611.33757v3"
+    }
+  },
+  "retro_coding_adaptation2026": {
+    "category": "Generalization, Evaluation Methodology, and Safety",
+    "kind": "paper",
+    "summary": "Claude Code proposes persistent edits after a session. The researchers selected changes and copied the resulting files unchanged to later issues in the same repository. On one SymPy issue a test-runner instruction reduced attempts to use unavailable pytest from 5/5 sessions to 0/5. On an unrelated Sphinx control issue a known-failures file with a CLAUDE.md instruction increased baseline comparisons from 0/5 to 4/5. The two cases use different edits. Only seven of 13 targeted events were informative. Recurrence counts capture extra work, not token savings. The grouping was retrospective and labeling was not fully blind.",
+    "added_on": "2027-01-02",
+    "release": {
+      "value": "2026-10-26",
+      "precision": "day",
+      "basis": "First submission date in the arXiv version history.",
+      "source": "https://arxiv.org/abs/2610.34938v1"
+    }
+  },
+  "recoverscope2026": {
+    "category": "Additional Task-Domain Harness Evolution",
+    "kind": "paper",
+    "summary": "RecoverScope tests recovery skills on paired branches after failed grasps. At deployment it uses a frozen skill only when the physical state falls inside its verified scope. Otherwise it retries. On 140 paired RoboCasa episodes the transferred library reached 40.0% success versus 29.3% for fixed retry, with 19 wins and four losses. Mean time rose from 143.9 to 211.5 seconds per episode. This transfer covers seven open-top tasks. A separate LIBERO-plus test used libraries compiled for the target robot. On Qwen4 the gate made zero interventions and tied fixed retry at 33.3% over 60 episodes.",
+    "added_on": "2027-01-02",
+    "release": {
+      "value": "2026-12-31",
+      "precision": "day",
+      "basis": "First submission date in the arXiv version history.",
+      "source": "https://arxiv.org/abs/2612.49571v1"
+    }
+  },
+  "elicitation_expansion2026": {
+    "category": "Generalization, Evaluation Methodology, and Safety",
+    "kind": "paper",
+    "summary": "Meta-Harness searches for a shared way to build prediction context on three classification datasets. The study compares a few-shot baseline with the selected harness, rebuilding memory for each repetition. Reported pass@1 increased from 82.08% to 84.66%. Yet the number of test items solved at least once in 64 attempts fell from 203/212 to 201/212. Three items entered the solved set and five left. Coverage at a finite attempt budget cannot establish the model’s capability ceiling. Preparing memory once and reusing it gave 86.34% pass@1 and 92.45% pass@64. Equal attempt counts do not establish equal token costs.",
+    "added_on": "2027-01-02",
+    "release": {
+      "value": "2026-10-20",
+      "precision": "day",
+      "basis": "First submission date in the arXiv version history.",
+      "source": "https://arxiv.org/abs/2610.27889v1"
     }
   }
 }

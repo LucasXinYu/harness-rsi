@@ -5052,5 +5052,135 @@
         "metadata_basis": "arXiv metadata and versioned HTML full text."
       }
     ]
+  },
+  {
+    "key": "transharness2026",
+    "title": "TransHarness: From Benchmark Overfitting to Transferable Harness Evolution",
+    "authors": "Tianze Xia and Zimo Wang and Heng Tong and Zhaoxiang Liu and Shiguo Lian and Fan Huang and Wenyu Liu and Yunchao Wei and Xinggang Wang",
+    "kind": "paper",
+    "arxiv_id": "2611.33757",
+    "doi": null,
+    "first_release": {
+      "value": "2026-11-25",
+      "precision": "day",
+      "basis": "First submission date in the arXiv version history.",
+      "source": "https://arxiv.org/abs/2611.33757v3"
+    },
+    "sources": [
+      {
+        "name": "TransHarness (v3)",
+        "url": "https://arxiv.org/html/2611.33757v3",
+        "locator": "Sections 3.3 and 4.1–4.3, Tables 2, 10 and 11",
+        "source_version": "2611.33757v3",
+        "first_release_date": "2026-11-25",
+        "source_version_date": "2026-12-14",
+        "metadata_checked_on": "2027-01-02",
+        "metadata_basis": "arXiv metadata and versioned HTML full text."
+      }
+    ]
+  },
+  {
+    "key": "retro_coding_adaptation2026",
+    "title": "How Do Coding-Agent Harnesses Self-Evolve? An Empirical Study of Retrospective Adaptation",
+    "authors": "Christoph Treude and Sebastian Baltes",
+    "kind": "paper",
+    "arxiv_id": "2610.34938",
+    "doi": null,
+    "first_release": {
+      "value": "2026-10-26",
+      "precision": "day",
+      "basis": "First submission date in the arXiv version history.",
+      "source": "https://arxiv.org/abs/2610.34938v1"
+    },
+    "sources": [
+      {
+        "name": "Retrospective adaptation (v1)",
+        "url": "https://arxiv.org/html/2610.34938v1",
+        "locator": "Sections III–V, Table II",
+        "source_version": "2610.34938v1",
+        "first_release_date": "2026-10-26",
+        "source_version_date": "2026-10-26",
+        "metadata_checked_on": "2027-01-02",
+        "metadata_basis": "arXiv metadata and versioned HTML full text."
+      }
+    ]
+  },
+  {
+    "key": "emho2026",
+    "title": "EMHO: EMbodied Agent Harness Optimization via Experience Traces",
+    "authors": "Hyun Jung Lee and Jungtaek Kim and Jongwon Jeong and Tae-Eui Kam and Donghyun Kim and Yong Jae Lee",
+    "kind": "paper",
+    "arxiv_id": "2610.08432",
+    "doi": "10.48550/arXiv.2610.08432",
+    "first_release": {
+      "value": "2026-10-06",
+      "precision": "day",
+      "basis": "First submission date from primary-source citation metadata; verified 2026-10-09/10",
+      "source": "https://arxiv.org/abs/2610.08432"
+    },
+    "sources": [
+      {
+        "name": "EMHO-Merge (v2)",
+        "url": "https://arxiv.org/html/2610.08432v2",
+        "locator": "Sections 3.1–3.2, 4.1, 4.3 and 6, Table 2(a), Appendix D",
+        "source_version": "2610.08432v2",
+        "first_release_date": "2026-10-06",
+        "source_version_date": "2026-12-16",
+        "metadata_checked_on": "2027-01-02",
+        "metadata_basis": "arXiv metadata and versioned HTML full text."
+      }
+    ]
+  },
+  {
+    "key": "recoverscope2026",
+    "title": "RecoverScope: Physical-State Scoped Skill Recovery for Robot-Use Agents",
+    "authors": "Jiaqi Fan and Xuyu Fan and Rui Xu and Qing Wang and Xu Li and Yili Fu",
+    "kind": "paper",
+    "arxiv_id": "2612.49571",
+    "doi": null,
+    "first_release": {
+      "value": "2026-12-31",
+      "precision": "day",
+      "basis": "First submission date in the arXiv version history.",
+      "source": "https://arxiv.org/abs/2612.49571v1"
+    },
+    "sources": [
+      {
+        "name": "RecoverScope (v1)",
+        "url": "https://arxiv.org/html/2612.49571v1",
+        "locator": "Sections III-C–D and IV-A–C, Tables I and III",
+        "source_version": "2612.49571v1",
+        "first_release_date": "2026-12-31",
+        "source_version_date": "2026-12-31",
+        "metadata_checked_on": "2027-01-02",
+        "metadata_basis": "arXiv metadata and versioned HTML full text."
+      }
+    ]
+  },
+  {
+    "key": "elicitation_expansion2026",
+    "title": "Elicitation or Expansion? Demystifying Gains from Agent Harness Optimization",
+    "authors": "Younghyun Kim and Wooseok Seo and Minseo Kim and Seunghyuk Oh and Minjae Lee and Donghoon Kim and Hyung Il Koo and Jaehyung Kim and Wonjun Kang",
+    "kind": "paper",
+    "arxiv_id": "2610.27889",
+    "doi": null,
+    "first_release": {
+      "value": "2026-10-20",
+      "precision": "day",
+      "basis": "First submission date in the arXiv version history.",
+      "source": "https://arxiv.org/abs/2610.27889v1"
+    },
+    "sources": [
+      {
+        "name": "Elicitation or Expansion? (v1)",
+        "url": "https://arxiv.org/html/2610.27889v1",
+        "locator": "Sections 3.1 and 4.1, Appendix B.2, Tables 1, 3 and 4",
+        "source_version": "2610.27889v1",
+        "first_release_date": "2026-10-20",
+        "source_version_date": "2026-10-20",
+        "metadata_checked_on": "2027-01-02",
+        "metadata_basis": "arXiv metadata and versioned HTML full text."
+      }
+    ]
   }
 ]
