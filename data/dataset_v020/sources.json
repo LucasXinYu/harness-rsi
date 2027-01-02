@@ -4844,5 +4844,213 @@
         "metadata_basis": "arXiv Atom metadata and pinned HTML full text."
       }
     ]
+  },
+  {
+    "key": "evocost_harness2026",
+    "title": "EvoCost: Cost-Effective Agents via Harness Self-Evolution",
+    "authors": "Meihao Fan and Yuxin Zhang and Ju Fan and Shaolei Zhang and Jie Song and Peng Li and Tieying Zhang and Jianjun Chen and Wu Xiang and Xiaoyong Du",
+    "kind": "paper",
+    "arxiv_id": "2612.50163",
+    "doi": null,
+    "first_release": {
+      "value": "2026-12-31",
+      "precision": "day",
+      "basis": "First submission date in the arXiv version history.",
+      "source": "https://arxiv.org/abs/2612.50163v1"
+    },
+    "sources": [
+      {
+        "name": "EvoCost (v1)",
+        "url": "https://arxiv.org/html/2612.50163v1",
+        "locator": "Sections 3.3 and 4.1–4.2, Table 1(a)",
+        "source_version": "2612.50163v1",
+        "first_release_date": "2026-12-31",
+        "source_version_date": "2026-12-31",
+        "metadata_checked_on": "2027-01-01",
+        "metadata_basis": "arXiv metadata and versioned HTML full text."
+      }
+    ]
+  },
+  {
+    "key": "icme_memory_editor2026",
+    "title": "Information-Constrained Memory Evolution for Self-Improving Language Agents",
+    "authors": "Yiyi Lu and Jiayi Qiu and Wanru Shao and Ruihan Zhu and Saisai Hu and Xander Zhang",
+    "kind": "paper",
+    "arxiv_id": "2612.49604",
+    "doi": null,
+    "first_release": {
+      "value": "2026-12-31",
+      "precision": "day",
+      "basis": "First submission date in the arXiv version history.",
+      "source": "https://arxiv.org/abs/2612.49604v1"
+    },
+    "sources": [
+      {
+        "name": "ICME (v1)",
+        "url": "https://arxiv.org/html/2612.49604v1",
+        "locator": "Sections 4.2–4.3 and 5.2, Appendix C.3, Table 8(a–b)",
+        "source_version": "2612.49604v1",
+        "first_release_date": "2026-12-31",
+        "source_version_date": "2026-12-31",
+        "metadata_checked_on": "2027-01-01",
+        "metadata_basis": "arXiv metadata and versioned HTML full text."
+      }
+    ]
+  },
+  {
+    "key": "rhe_rubric_transfer2026",
+    "title": "From Failures to Evolution: Behavioral Rubrics for Self-Evolving Agent Harnesses",
+    "authors": "Ruishan Fang and Xin Ye and Huaisheng Zhu and Bowen Ding and Jingang Wang and Zhengyu Chen and Tao Lin",
+    "kind": "paper",
+    "arxiv_id": "2612.33053",
+    "doi": null,
+    "first_release": {
+      "value": "2026-12-20",
+      "precision": "day",
+      "basis": "First submission date in the arXiv version history.",
+      "source": "https://arxiv.org/abs/2612.33053v1"
+    },
+    "sources": [
+      {
+        "name": "RHE (v1)",
+        "url": "https://arxiv.org/html/2612.33053v1",
+        "locator": "Sections 3.2–3.4 and 4.4, Table 4, Appendix D.2",
+        "source_version": "2612.33053v1",
+        "first_release_date": "2026-12-20",
+        "source_version_date": "2026-12-20",
+        "metadata_checked_on": "2027-01-01",
+        "metadata_basis": "arXiv metadata and versioned HTML full text."
+      }
+    ]
+  },
+  {
+    "key": "anchoropt_runtime2026",
+    "title": "AnchorOpt: Structured Runtime Optimization in Agent Harnesses",
+    "authors": "Wei Sun and Tenzin Gyaltsen and Ruofeng Liu and Linh Tran",
+    "kind": "paper",
+    "arxiv_id": "2612.25069",
+    "doi": null,
+    "first_release": {
+      "value": "2026-12-15",
+      "precision": "day",
+      "basis": "First submission date in the arXiv version history.",
+      "source": "https://arxiv.org/abs/2612.25069v1"
+    },
+    "sources": [
+      {
+        "name": "AnchorOpt (v1)",
+        "url": "https://arxiv.org/html/2612.25069v1",
+        "locator": "Sections 3 and 4.1, Table 5, Appendix C.5",
+        "source_version": "2612.25069v1",
+        "first_release_date": "2026-12-15",
+        "source_version_date": "2026-12-15",
+        "metadata_checked_on": "2027-01-01",
+        "metadata_basis": "arXiv metadata and versioned HTML full text."
+      }
+    ]
+  },
+  {
+    "key": "boxbox_perfrace2026",
+    "title": "BOXBOX: Recursive Harness Self-Improvement for Long-Running Performance Optimization",
+    "authors": "Yuhao Tan and Hanyun Jiang and Fangkai Yang and Yuan Yao and Taolue Chen and Bo Qiao and Yu Kang and Lu Wang and Pu Zhao and Xiaoxing Ma and Qingwei Lin and Saravan Rajmohan and Qi Zhang",
+    "kind": "paper",
+    "arxiv_id": "2611.09218",
+    "doi": null,
+    "first_release": {
+      "value": "2026-11-06",
+      "precision": "day",
+      "basis": "First submission date in the arXiv version history.",
+      "source": "https://arxiv.org/abs/2611.09218v4"
+    },
+    "sources": [
+      {
+        "name": "BOXBOX (v4)",
+        "url": "https://arxiv.org/html/2611.09218v4",
+        "locator": "Sections 4.2–4.3 and 5, Table 1",
+        "source_version": "2611.09218v4",
+        "first_release_date": "2026-11-06",
+        "source_version_date": "2026-12-14",
+        "metadata_checked_on": "2027-01-01",
+        "metadata_basis": "arXiv metadata and versioned HTML full text."
+      }
+    ]
+  },
+  {
+    "key": "navrsi_search2026",
+    "title": "NavRSI: Navigating Multi-Objective Recursive Self-Improvement of Agent Harnesses",
+    "authors": "Chengzhi Liu and Zhuo Liu and Yichen Guo and Yanqing Liu and Yuxiang Lai and Zhen Zhang and Xin Yu and Yuzhe Yang and Xin Eric Wang",
+    "kind": "paper",
+    "arxiv_id": "2612.25663",
+    "doi": null,
+    "first_release": {
+      "value": "2026-12-16",
+      "precision": "day",
+      "basis": "First submission date in the arXiv version history.",
+      "source": "https://arxiv.org/abs/2612.25663v1"
+    },
+    "sources": [
+      {
+        "name": "NavRSI (v1)",
+        "url": "https://arxiv.org/html/2612.25663v1",
+        "locator": "Sections 4.1 and 4.4, Table 5",
+        "source_version": "2612.25663v1",
+        "first_release_date": "2026-12-16",
+        "source_version_date": "2026-12-16",
+        "metadata_checked_on": "2027-01-01",
+        "metadata_basis": "arXiv metadata, PDF title page and versioned HTML full text."
+      }
+    ]
+  },
+  {
+    "key": "jitagent2026",
+    "title": "JIT-Agent: Scaling Harness Intelligence via Just-in-Time Harness Evolution",
+    "authors": "Guibin Zhang and Leo Lu and Fangzhou Xie and Kang Zhu and Junhao Wang and Zhifei Xie and Zhaochen Yu and Zihang Liu and Zhongxiang Sun and Qiankun Li and Yue Liao and Heng Chang and Xiaobin Hu and Qibing Ren and Wangchunshu Zhou and Chuanrui Hu and Yafeng Deng and Shuicheng Yan",
+    "kind": "paper",
+    "arxiv_id": "2608.25593",
+    "doi": "10.48550/arXiv.2608.25593",
+    "first_release": {
+      "value": "2026-08-26",
+      "precision": "day",
+      "basis": "First submission recorded in literature map",
+      "source": "https://arxiv.org/abs/2608.25593v2"
+    },
+    "sources": [
+      {
+        "name": "JIT-Agent (v3)",
+        "url": "https://arxiv.org/html/2608.25593v3",
+        "locator": "Sections 4.1–4.2 and 5.3, Table 3",
+        "source_version": "2608.25593v3",
+        "first_release_date": "2026-08-26",
+        "source_version_date": "2026-12-26",
+        "metadata_checked_on": "2027-01-01",
+        "metadata_basis": "arXiv metadata and versioned HTML full text."
+      }
+    ]
+  },
+  {
+    "key": "emerge_harness_vla2026",
+    "title": "Emerge-Harness: Harnessing Skill-Specialized VLA for Robot Use Agent System",
+    "authors": "Peixuan Song and Qingchi Yu and Yezhen Wang and Ruping Chen and Samith Va and He Yin and Bin Qian and Fan Du and Xinrun Xu and Zhe Li and Zhirui Fang and Ziwei Wang and Weijian Deng and Xiu Li",
+    "kind": "paper",
+    "arxiv_id": "2612.22178",
+    "doi": null,
+    "first_release": {
+      "value": "2026-12-14",
+      "precision": "day",
+      "basis": "First submission date in the arXiv version history.",
+      "source": "https://arxiv.org/abs/2612.22178v1"
+    },
+    "sources": [
+      {
+        "name": "Emerge-Harness (Skill4Harness) (v2)",
+        "url": "https://arxiv.org/html/2612.22178v2",
+        "locator": "Sections 3–4 and 6.4, Table 6",
+        "source_version": "2612.22178v2",
+        "first_release_date": "2026-12-14",
+        "source_version_date": "2026-12-31",
+        "metadata_checked_on": "2027-01-01",
+        "metadata_basis": "arXiv metadata and versioned HTML full text."
+      }
+    ]
   }
 ]

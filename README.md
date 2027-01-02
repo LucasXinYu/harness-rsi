@@ -8,7 +8,9 @@
 
 <p align="center"><a href="#video-overview">Video</a> · <a href="#what-we-study">Our work</a> · <a href="#compare-the-mechanisms">Compare mechanisms</a> · <a href="#evidence-you-can-trace">Evidence</a> · <a href="#maintenance-and-versions">Maintenance</a> · <a href="#citation">Citation</a> · <a href="#authors">Authors</a></p>
 
-**December 31 update · 431 papers.** [When does an edit transfer?](docs/LITERATURE_UPDATE_2026-12-31.md) Ten new papers and three revised entries. The same video harness helped historical recall on two executors but reduced real-time perception on one. Dataset v0.12.0 adds eleven comparisons and corrects ten support entries.
+**January 1 update · 437 papers.** [What transfers with a harness?](docs/LITERATURE_UPDATE_2027-01-01.md) Six papers joined the collection and two entries were revised. A frozen controller portfolio helped three of four hosts. Transferring all 40 behavioral rubrics reduced AppWorld success. The last complete search remains December 31.
+
+**December 31 update · 431 papers.** [When does an edit transfer?](docs/LITERATURE_UPDATE_2026-12-31.md) Ten new papers and three revised entries. The same video harness helped historical recall on two executors but reduced real-time perception on one. Dataset v0.13.0 adds eleven comparisons and corrects ten support entries.
 
 **December 15 cross-domain expansion (v0.11.0).** Adds 45 cross-domain harness & RSI studies (421 papers total) across Robotics/Embodied AI (X-Harness, Embodied-Harness, RoboEvo²), GUI/OS (GUI-HARVEST, Harness Tax), Vision (Seg-RSI), Finance (NovaHarness), Multi-Agent (MASH) and Harness Sensitivity Audits, with 10 newly primary-checked evidence records. [Read the comparisons](docs/LITERATURE_UPDATE_2026-12-15_CROSS_DOMAIN.md).
 
@@ -73,11 +75,11 @@ The interactive site lets you choose **any two domains** and switch between inte
 
 ## Evidence dataset
 
-**Harness RSI Evidence Dataset v0.12.0** contains **209 category–source records, 176 distinct works and 109 scoped signals**. The eleven new comparisons include benchmark transfer, search bias and the cost of successful traces. [Read the comparison notes](docs/LITERATURE_UPDATE_2026-12-31.md).
+**Harness RSI Evidence Dataset v0.13.0** contains **217 category–source records, 184 distinct works and 117 scoped signals**. Eight new comparisons distinguish transferring a controller, a memory editor, a stored bank or a rubric. [Read the comparison notes](docs/LITERATURE_UPDATE_2027-01-01.md).
 
-**124 records with documented primary-source checks · 85 inherited narrative records · 0 independently human-adjudicated records.** Review provenance, training boundaries, transfer regimes, selection rules and scientific corrections are explicit. Seventeen checked records carry no coded outcome.
+**132 records with documented primary-source checks · 85 inherited narrative records · 0 independently human-adjudicated records.** Review provenance, training boundaries, transfer regimes, selection rules and scientific corrections are explicit. Seventeen checked records carry no coded outcome.
 
-[Inspect the dataset](https://lucasxinyu.github.io/harness-rsi/dataset/) · [Hugging Face dataset](https://huggingface.co/datasets/lucas1026/harness-rsi-evidence) · [Dataset card](docs/dataset/v0.12.0/DATASET_CARD.md) · [Curation protocol](DATASET_PROTOCOL.md) · [JSON](docs/dataset/v0.12.0/dataset.json) · [Normalized CSV](docs/dataset/v0.12.0/records.csv) · [Schema](docs/dataset/v0.12.0/schema.json) · [Quality report](docs/dataset/v0.12.0/quality-report.json) · [Corrections](docs/dataset/v0.12.0/corrections.json)
+[Inspect the dataset](https://lucasxinyu.github.io/harness-rsi/dataset/) · [Hugging Face dataset](https://huggingface.co/datasets/lucas1026/harness-rsi-evidence) · [Dataset card](docs/dataset/v0.13.0/DATASET_CARD.md) · [Curation protocol](DATASET_PROTOCOL.md) · [JSON](docs/dataset/v0.13.0/dataset.json) · [Normalized CSV](docs/dataset/v0.13.0/records.csv) · [Schema](docs/dataset/v0.13.0/schema.json) · [Quality report](docs/dataset/v0.13.0/quality-report.json) · [Corrections](docs/dataset/v0.13.0/corrections.json)
 
 This is targeted AI-assisted source inspection, not independent reproduction or exhaustive coverage. **Project-owned annotations and compilation are CC BY 4.0; third-party rights are excluded.** See [the license scope](LICENSE-DATA.md). [Historical v0.1.0](docs/dataset/v0.1.0/dataset.json) is preserved byte-for-byte; its HarnessX hit-rate interpretation is superseded by the correction notice.
 
@@ -109,8 +111,8 @@ We will continue to add verified studies, benchmark-level harness changes and re
 | State | Date | What it means |
 | :-- | :-- | :-- |
 | **Frozen paper evidence** | 2026-10-01 | 95 category–source records; evidence export dated 2026-10-10 |
-| **Living literature collection** | 2026-12-31 | Search horizon; 431 papers and 11 official resources; collection updated 2026-12-31 |
-| **Website update** | 2026-12-31 | When a harness change travels and when it fails; see [release notes](docs/updates.json) for the scope of this update |
+| **Living literature collection** | 2026-12-31 | Search horizon; 437 papers and 11 official resources; collection updated 2027-01-01 |
+| **Website update** | 2027-01-01 | What transfers with an agent harness?; see [release notes](docs/updates.json) for the scope of this update |
 
 **Our maintenance commitments**
 
@@ -128,11 +130,11 @@ The workflow is **find and screen → trace the actual change → revise compari
 
 ## Living collection
 
-**431 collected papers & manuscripts** · **11 official resources** · Collection updated **2026-12-31**
+**437 collected papers & manuscripts** · **11 official resources** · Collection updated **2027-01-01**
 
 ![Cumulative collected literature by release month](docs/assets/collection-growth.svg)
 
-This collection is broader and newer than the frozen domain evidence. It includes surveys, adjacent methods, benchmarks and supporting work. **417/431** papers have known release months; year-only and undated records stay in the total but are not plotted. Resources are counted separately. These are collection statistics, not a census of the field or a count of methods achieving RSI.
+This collection is broader and newer than the frozen domain evidence. It includes surveys, adjacent methods, benchmarks and supporting work. **423/437** papers have known release months; year-only and undated records stay in the total but are not plotted. Resources are counted separately. These are collection statistics, not a census of the field or a count of methods achieving RSI.
 
 <details><summary>Monthly counts and actual collection updates</summary>
 
@@ -142,11 +144,11 @@ Publication dates use the first arXiv submission where available, then recorded 
 
 | Collection snapshot | Papers | Resources |
 | :-- | --: | --: |
-| 2026-11-17 | 343 | 11 |
 | 2026-11-18 | 347 | 11 |
 | 2026-12-14 | 352 | 11 |
 | 2026-12-15 | 421 | 11 |
 | 2026-12-31 | 431 | 11 |
+| 2027-01-01 | 437 | 11 |
 
 </details>
 

@@ -2162,7 +2162,7 @@
   "jitagent2026": {
     "category": "Harness Optimization and Search Workflows",
     "kind": "paper",
-    "summary": "Trains a harness generator through customization, repair, and evolution, using a fixed protocol for memory, planning, action, and capability orchestration. Prior configurations and execution feedback support harness adaptation. At deployment the generator remains fixed while traces can guide revisions to harnesses and their archive. It therefore supports discussion of learned proposers and just-in-time adaptation, rather than demonstrating continued recursive training of the generator.",
+    "summary": "JIT-Agent trains a harness generator with supervision and preference data. At deployment the generator stays fixed while execution feedback can change the harness. On DeepSearchQA, JIT-Agent scored 85.1 versus 79.6 for Claude Code. Mean tokens per case were 507,000 versus 625,000 and API cost was $0.066 versus $0.088. On AgentIF, JIT-Agent scored lower than Claude Code (63.8 versus 66.9) despite lower API cost ($0.097 versus $0.114). These costs exclude generator training. The comparison does not isolate the generator or demonstrate recursive training at deployment.",
     "added_on": "2026-10-03",
     "release": {
       "value": "2026-08-26",
@@ -4778,7 +4778,7 @@
   "emerge_harness_vla2026": {
     "category": "Additional Task-Domain Harness Evolution",
     "kind": "paper",
-    "summary": "Vision-Language-Action (VLA) models trained on task-level demonstrations must jointly capture task intentions and diverse local manipulation behaviors, making it difficult to explicitly organize, invoke, and selectively improve individual skills.We propose Skill4Harness, a Robot Use Agent (RUA) system that organizes robot capabilities into callable, skill-specific harnesses, each backed by a dedicated VLA expert. Central to our approach is restructuring task-level demonstrations into skill segments with explicit temporal boundaries and semantic labels, which serve as the training data for the corresponding skill experts. Each harness defines ",
+    "summary": "A task agent selects manipulation skills. Skill4Harness retrains the corresponding LoRA experts on accepted rollout intervals while the shared backbone stays fixed. Overall success was 89.3% before adaptation, 92.5% after round one and 93.5% after round two. Camera perturbation success fell from 86.6% to 83.6% in the second round. The action experts change their weights. These rounds do not isolate an improvement in the skill selector or the review procedure.",
     "added_on": "2026-12-15",
     "release": {
       "value": "2026-12-14",
@@ -5301,6 +5301,78 @@
       "precision": "day",
       "basis": "First submission date in the arXiv version history.",
       "source": "https://arxiv.org/abs/2612.42406v1"
+    }
+  },
+  "evocost_harness2026": {
+    "category": "Harness Optimization and Search Workflows",
+    "kind": "paper",
+    "summary": "EvoCost uses execution traces to propose cost-saving patches to mini-swe-agent. Each stage tightens the minimum score and required cost reduction. On the Data Agent Benchmark, mean API cost per task fell from $0.0224 to $0.0173 and accuracy fell from 53.41% to 52.27% relative to the unmodified harness. The cost covers held-out execution only. Across four benchmarks and three backbones, cost fell in all 12 comparisons but the score held or improved in only ten.",
+    "added_on": "2027-01-01",
+    "release": {
+      "value": "2026-12-31",
+      "precision": "day",
+      "basis": "First submission date in the arXiv version history.",
+      "source": "https://arxiv.org/abs/2612.50163v1"
+    }
+  },
+  "icme_memory_editor2026": {
+    "category": "Memory, Context, Skills, and Experience Reuse",
+    "kind": "paper",
+    "summary": "ICME trains a memory editor from feedback on its patches while keeping the actor fixed. Separate tests transfer the editor or the memory it produced. On unseen ALFWorld queries, utility at step 32 rose from 0.598 to 0.679 with the learned editor. In the separate read-only comparison, utility was 0.604 for the fixed-editor bank and 0.678 for the ICME bank. These tests change different objects. Their gains cannot be added. The editor required training and the comparisons do not establish indefinite retention.",
+    "added_on": "2027-01-01",
+    "release": {
+      "value": "2026-12-31",
+      "precision": "day",
+      "basis": "First submission date in the arXiv version history.",
+      "source": "https://arxiv.org/abs/2612.49604v1"
+    }
+  },
+  "rhe_rubric_transfer2026": {
+    "category": "Harness Optimization and Search Workflows",
+    "kind": "paper",
+    "summary": "RHE transfers behavioral rubrics extracted on SWE-bench Verified to guide harness evolution on AppWorld. It leaves source code and trajectories behind. AppWorld held-out success was 60.49% with target-only evolution and 59.26% with all 40 rubrics. Six human-selected rubrics yielded 61.60% and eight model-selected rubrics yielded 61.11%. The gains for selected subsets are small. They depend on further target-side search and do not establish unchanged transfer.",
+    "added_on": "2027-01-01",
+    "release": {
+      "value": "2026-12-20",
+      "precision": "day",
+      "basis": "First submission date in the arXiv version history.",
+      "source": "https://arxiv.org/abs/2612.33053v1"
+    }
+  },
+  "anchoropt_runtime2026": {
+    "category": "Harness Optimization and Search Workflows",
+    "kind": "paper",
+    "summary": "AnchorOpt installs a portfolio of runtime controllers at specific decision points in an agent harness. Test gains were 19.0 percentage points on Gemma 4 12B, 4.8 on Granite 4.2-8B and 3.3 on MiniMax M2.5. Qwen3.6-35B stayed at 32.1% with and without the portfolio. Gemma and MiniMax have five matched test blocks. Granite 4.2-8B and Qwen have one reported result after agreement checks. The source portfolio does not help every host.",
+    "added_on": "2027-01-01",
+    "release": {
+      "value": "2026-12-15",
+      "precision": "day",
+      "basis": "First submission date in the arXiv version history.",
+      "source": "https://arxiv.org/abs/2612.25069v1"
+    }
+  },
+  "boxbox_perfrace2026": {
+    "category": "Harness Optimization and Search Workflows",
+    "kind": "paper",
+    "summary": "During a long optimization run, the agent triggers a harness review, validates changes and reloads the harness while retaining the task workspace. Speedup at four hours rose from 1.539× with Harness Scaling to 1.702× with BOXBOX. Mean model-call cost per run rose from $12.98 to $16.41. The time budget was equal but spend differed. The comparison measures within-task adaptation and leaves transfer to future tasks open.",
+    "added_on": "2027-01-01",
+    "release": {
+      "value": "2026-11-06",
+      "precision": "day",
+      "basis": "First submission date in the arXiv version history.",
+      "source": "https://arxiv.org/abs/2611.09218v4"
+    }
+  },
+  "navrsi_search2026": {
+    "category": "Harness Optimization and Search Workflows",
+    "kind": "paper",
+    "summary": "NavRSI uses a Pareto frontier to guide edits to five harness hooks. NavSkill supplies reusable search guidance. Adding NavSkill raised utility from 0.84 to 0.92 and the aggregate score from 1.49 to 1.51. Token efficiency fell from 0.64 to 0.61 and tool-call efficiency from 0.33 to 0.29. Safety stayed at 1.00. Both efficiency metrics are normalized scores where higher is better. The selected harnesses differ, so this comparison does not isolate a single edit or measure raw cost savings.",
+    "added_on": "2027-01-01",
+    "release": {
+      "value": "2026-12-16",
+      "precision": "day",
+      "basis": "First submission date in the arXiv version history.",
+      "source": "https://arxiv.org/abs/2612.25663v1"
     }
   }
 }

@@ -1,0 +1,297 @@
+{
+  "searched_on": "2027-01-01",
+  "window_start": "2026-12-24",
+  "window_end": "2026-12-31",
+  "attempted_window_end": "2027-01-01",
+  "last_completed_standard_query_date": "2026-12-31",
+  "previous_release_log": "v0.12.0/search-log.json",
+  "scope": "Partial January 1 sweep. The previous completed horizon is retained. Three of four standard queries returned in full. An agent memory, skill and workflow query failed after rate limiting and DNS failure. The supplementary title search does not establish full coverage.",
+  "queries": [
+    {
+      "query": "(ti:harness OR abs:\"harness optimization\" OR abs:\"harness evolution\" OR abs:\"agent harness\" OR abs:\"workflow optimization\") AND submittedDate:[202612240000 TO 202701012359]",
+      "url": "https://export.arxiv.org/api/query?search_query=%28ti%3Aharness+OR+abs%3A%22harness+optimization%22+OR+abs%3A%22harness+evolution%22+OR+abs%3A%22agent+harness%22+OR+abs%3A%22workflow+optimization%22%29+AND+submittedDate%3A%5B202612240000+TO+202701012359%5D&start=0&max_results=1000&sortBy=submittedDate&sortOrder=descending",
+      "checked_at": "2027-01-01T14:04:22.001555+00:00",
+      "status": "failed",
+      "error": "HTTP Error 429: Unknown Error"
+    },
+    {
+      "query": "(all:\"recursive self-improvement\" OR ti:\"self-evolving\" OR ti:\"self-improving\") AND submittedDate:[202612240000 TO 202701012359]",
+      "url": "https://export.arxiv.org/api/query?search_query=%28all%3A%22recursive+self-improvement%22+OR+ti%3A%22self-evolving%22+OR+ti%3A%22self-improving%22%29+AND+submittedDate%3A%5B202612240000+TO+202701012359%5D&start=0&max_results=1000&sortBy=submittedDate&sortOrder=descending",
+      "checked_at": "2027-01-01T14:04:25.375105+00:00",
+      "status": "failed",
+      "error": "HTTP Error 429: Unknown Error"
+    },
+    {
+      "query": "(ti:agent OR ti:agents) AND (ti:memory OR ti:skill OR ti:continual OR ti:workflow OR ti:context OR ti:tools) AND submittedDate:[202612240000 TO 202701012359]",
+      "url": "https://export.arxiv.org/api/query?search_query=%28ti%3Aagent+OR+ti%3Aagents%29+AND+%28ti%3Amemory+OR+ti%3Askill+OR+ti%3Acontinual+OR+ti%3Aworkflow+OR+ti%3Acontext+OR+ti%3Atools%29+AND+submittedDate%3A%5B202612240000+TO+202701012359%5D&start=0&max_results=1000&sortBy=submittedDate&sortOrder=descending",
+      "checked_at": "2027-01-01T14:04:38.887801+00:00",
+      "status": "failed",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "query": "(ti:agent OR ti:harness) AND (ti:transfer OR ti:adaptation OR ti:evolution OR abs:\"cross-model transfer\" OR abs:\"cross-domain transfer\") AND submittedDate:[202612240000 TO 202701012359]",
+      "url": "https://export.arxiv.org/api/query?search_query=%28ti%3Aagent+OR+ti%3Aharness%29+AND+%28ti%3Atransfer+OR+ti%3Aadaptation+OR+ti%3Aevolution+OR+abs%3A%22cross-model+transfer%22+OR+abs%3A%22cross-domain+transfer%22%29+AND+submittedDate%3A%5B202612240000+TO+202701012359%5D&start=0&max_results=1000&sortBy=submittedDate&sortOrder=descending",
+      "checked_at": "2027-01-01T14:04:57.702723+00:00",
+      "status": "failed",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "query": "(ti:harness OR abs:\"harness optimization\" OR abs:\"harness evolution\" OR abs:\"agent harness\" OR abs:\"workflow optimization\") AND submittedDate:[202612240000 TO 202701012359]",
+      "url": "https://export.arxiv.org/api/query?search_query=%28ti%3Aharness+OR+abs%3A%22harness+optimization%22+OR+abs%3A%22harness+evolution%22+OR+abs%3A%22agent+harness%22+OR+abs%3A%22workflow+optimization%22%29+AND+submittedDate%3A%5B202612240000+TO+202701012359%5D&max_results=250&sortBy=submittedDate&sortOrder=descending&start=0",
+      "checked_at": "2027-01-01T14:09:29.923448+00:00",
+      "status": "failed",
+      "error": "The read operation timed out"
+    },
+    {
+      "query": "(all:\"recursive self-improvement\" OR ti:\"self-evolving\" OR ti:\"self-improving\") AND submittedDate:[202612240000 TO 202701012359]",
+      "url": "https://export.arxiv.org/api/query?search_query=%28all%3A%22recursive+self-improvement%22+OR+ti%3A%22self-evolving%22+OR+ti%3A%22self-improving%22%29+AND+submittedDate%3A%5B202612240000+TO+202701012359%5D&max_results=250&sortBy=submittedDate&sortOrder=descending&start=0",
+      "checked_at": "2027-01-01T14:11:00.028283+00:00",
+      "total_results": 70,
+      "count": 70,
+      "status": "complete"
+    },
+    {
+      "query": "(ti:agent OR ti:agents) AND (ti:memory OR ti:skill OR ti:continual OR ti:workflow OR ti:context OR ti:tools) AND submittedDate:[202612240000 TO 202701012359]",
+      "url": "https://export.arxiv.org/api/query?search_query=%28ti%3Aagent+OR+ti%3Aagents%29+AND+%28ti%3Amemory+OR+ti%3Askill+OR+ti%3Acontinual+OR+ti%3Aworkflow+OR+ti%3Acontext+OR+ti%3Atools%29+AND+submittedDate%3A%5B202612240000+TO+202701012359%5D&max_results=250&sortBy=submittedDate&sortOrder=descending&start=0",
+      "checked_at": "2027-01-01T14:11:29.443899+00:00",
+      "status": "failed",
+      "error": "HTTP Error 429: Unknown Error"
+    },
+    {
+      "query": "(ti:agent OR ti:harness) AND (ti:transfer OR ti:adaptation OR ti:evolution OR abs:\"cross-model transfer\" OR abs:\"cross-domain transfer\") AND submittedDate:[202612240000 TO 202701012359]",
+      "url": "https://export.arxiv.org/api/query?search_query=%28ti%3Aagent+OR+ti%3Aharness%29+AND+%28ti%3Atransfer+OR+ti%3Aadaptation+OR+ti%3Aevolution+OR+abs%3A%22cross-model+transfer%22+OR+abs%3A%22cross-domain+transfer%22%29+AND+submittedDate%3A%5B202612240000+TO+202701012359%5D&max_results=250&sortBy=submittedDate&sortOrder=descending&start=0",
+      "checked_at": "2027-01-01T14:12:24.588024+00:00",
+      "total_results": 27,
+      "count": 27,
+      "status": "complete"
+    },
+    {
+      "query": "(ti:harness OR abs:\"harness optimization\" OR abs:\"harness evolution\" OR abs:\"agent harness\" OR abs:\"workflow optimization\") AND submittedDate:[202612240000 TO 202701012359]",
+      "url": "https://export.arxiv.org/api/query?search_query=%28ti%3Aharness+OR+abs%3A%22harness+optimization%22+OR+abs%3A%22harness+evolution%22+OR+abs%3A%22agent+harness%22+OR+abs%3A%22workflow+optimization%22%29+AND+submittedDate%3A%5B202612240000+TO+202701012359%5D&max_results=350&sortBy=submittedDate&sortOrder=ascending&start=0",
+      "checked_at": "2027-01-01T14:13:33.302421+00:00",
+      "total_results": 40,
+      "count": 40,
+      "status": "complete"
+    },
+    {
+      "query": "(ti:agent OR ti:agents) AND (ti:memory OR ti:skill OR ti:continual OR ti:workflow OR ti:context OR ti:tools) AND submittedDate:[202612240000 TO 202701012359]",
+      "url": "https://export.arxiv.org/api/query?search_query=%28ti%3Aagent+OR+ti%3Aagents%29+AND+%28ti%3Amemory+OR+ti%3Askill+OR+ti%3Acontinual+OR+ti%3Aworkflow+OR+ti%3Acontext+OR+ti%3Atools%29+AND+submittedDate%3A%5B202612240000+TO+202701012359%5D&max_results=350&sortBy=submittedDate&sortOrder=ascending&start=0",
+      "checked_at": "2027-01-01T14:17:36.867136+00:00",
+      "status": "failed",
+      "error": "DNS resolution failed"
+    }
+  ],
+  "unique_query_ids": 120,
+  "supplementary_title_search": {
+    "sources": [
+      {
+        "url": "https://arxiv.org/list/cs.AI/recent?skip=0&show=2000",
+        "checked_at": "2027-01-01T14:05:49.768665+00:00",
+        "rows": 1242
+      },
+      {
+        "url": "https://arxiv.org/list/cs.CL/recent?skip=0&show=2000",
+        "checked_at": "2027-01-01T14:05:54.119100+00:00",
+        "rows": 731
+      },
+      {
+        "url": "https://arxiv.org/list/cs.LG/recent?skip=0&show=2000",
+        "checked_at": "2027-01-01T14:05:58.356523+00:00",
+        "rows": 1391
+      },
+      {
+        "url": "https://arxiv.org/list/cs.SE/recent?skip=0&show=2000",
+        "checked_at": "2027-01-01T14:06:02.726490+00:00",
+        "rows": 185
+      }
+    ],
+    "unique_ids": 2727,
+    "filter": "\\bharness(?:es)?\\b|\\bRSI\\b|self.(?:evol|improv)|(?:agent.*(?:skill|memory|workflow|continual|adaptation|cross.model|transfer|context|tool)|(?:workflow|skill|memory|context|tool).*agent)",
+    "matches": 133,
+    "announcement_dates": [
+      "Fri, 1 Jan 2027",
+      "Fri, 25 Dec 2026",
+      "Thu, 31 Dec 2026",
+      "Tue, 29 Dec 2026",
+      "Wed, 30 Dec 2026"
+    ]
+  },
+  "additional_search_queries": [
+    "site:openreview.net \"harness\" \"self-improvement\" self-evolving agent harness optimization 2026 agent editing",
+    "site:aclanthology.org self-evolving agent memory skill self evolution harness retrieval agent evaluation 2026",
+    "site:arxiv.org \"harness optimization\" agents 2612 December 31 2026 recursive self improvement",
+    "site:github.com agent harness self-evolving harness optimization recursive self improvement 2026 Dec arxiv benchmark"
+  ],
+  "deduplication": {
+    "removed_by_origin": {
+      "prior_catalogued": 4,
+      "api_catalogued": 9,
+      "api_duplicate": 93,
+      "titles_duplicate": 87,
+      "titles_catalogued": 8,
+      "web_catalogued": 4
+    },
+    "key": "arXiv identifier or URL, then normalized title",
+    "prior_leads": 992,
+    "prior_leads_now_catalogued": 4
+  },
+  "new_collection_papers": 6,
+  "new_evidence_records": 8,
+  "cumulative_pending_count": 1049,
+  "included": [
+    {
+      "key": "evocost_harness2026",
+      "source": "https://arxiv.org/html/2612.50163v1",
+      "locator": "Sections 3.3 and 4.1–4.2, Table 1(a)",
+      "scope": "scoped_reported_outcome",
+      "new_to_collection": true
+    },
+    {
+      "key": "icme_memory_editor2026",
+      "source": "https://arxiv.org/html/2612.49604v1",
+      "locator": "Sections 4.2–4.3 and 5.2, Appendix C.3, Table 8(a–b)",
+      "scope": "scoped_reported_outcome",
+      "new_to_collection": true
+    },
+    {
+      "key": "rhe_rubric_transfer2026",
+      "source": "https://arxiv.org/html/2612.33053v1",
+      "locator": "Sections 3.2–3.4 and 4.4, Table 4, Appendix D.2",
+      "scope": "scoped_reported_outcome",
+      "new_to_collection": true
+    },
+    {
+      "key": "anchoropt_runtime2026",
+      "source": "https://arxiv.org/html/2612.25069v1",
+      "locator": "Sections 3 and 4.1, Table 5, Appendix C.5",
+      "scope": "scoped_reported_outcome",
+      "new_to_collection": true
+    },
+    {
+      "key": "boxbox_perfrace2026",
+      "source": "https://arxiv.org/html/2611.09218v4",
+      "locator": "Sections 4.2–4.3 and 5, Table 1",
+      "scope": "scoped_reported_outcome",
+      "new_to_collection": true
+    },
+    {
+      "key": "navrsi_search2026",
+      "source": "https://arxiv.org/html/2612.25663v1",
+      "locator": "Sections 4.1 and 4.4, Table 5",
+      "scope": "scoped_reported_outcome",
+      "new_to_collection": true
+    },
+    {
+      "key": "jitagent2026",
+      "source": "https://arxiv.org/html/2608.25593v3",
+      "locator": "Sections 4.1–4.2 and 5.3, Table 3",
+      "scope": "scoped_reported_outcome",
+      "new_to_collection": false
+    },
+    {
+      "key": "emerge_harness_vla2026",
+      "source": "https://arxiv.org/html/2612.22178v2",
+      "locator": "Sections 3–4 and 6.4, Table 6",
+      "scope": "scoped_reported_outcome",
+      "new_to_collection": false
+    }
+  ],
+  "version_audit": {
+    "requested_count": 416,
+    "returned": 416,
+    "status": "complete",
+    "recent_updates": [
+      {
+        "version": "2603.19639v2",
+        "date": "2026-12-13",
+        "decision": "keep_previous_version_pending_review"
+      },
+      {
+        "version": "2608.25593v3",
+        "date": "2026-12-26",
+        "decision": "bibliography_and_evidence"
+      },
+      {
+        "version": "2607.13104v2",
+        "date": "2026-12-16",
+        "decision": "keep_previous_version_pending_review"
+      },
+      {
+        "version": "2609.35530v2",
+        "date": "2026-12-21",
+        "decision": "keep_previous_version_pending_review"
+      },
+      {
+        "version": "2609.11873v4",
+        "date": "2026-12-29",
+        "decision": "keep_previous_version_pending_review"
+      },
+      {
+        "version": "2610.08432v2",
+        "date": "2026-12-16",
+        "decision": "keep_previous_version_pending_review"
+      },
+      {
+        "version": "2610.34977v2",
+        "date": "2026-12-23",
+        "decision": "keep_previous_version_pending_review"
+      },
+      {
+        "version": "2610.36077v3",
+        "date": "2026-12-17",
+        "decision": "keep_previous_version_pending_review"
+      },
+      {
+        "version": "2612.12582v2",
+        "date": "2026-12-14",
+        "decision": "keep_previous_version_pending_review"
+      },
+      {
+        "version": "2612.07857v2",
+        "date": "2026-12-08",
+        "decision": "keep_previous_version_pending_review"
+      },
+      {
+        "version": "2612.14010v2",
+        "date": "2026-12-11",
+        "decision": "keep_previous_version_pending_review"
+      },
+      {
+        "version": "2612.18668v4",
+        "date": "2026-12-21",
+        "decision": "keep_previous_version_pending_review"
+      },
+      {
+        "version": "2612.11024v2",
+        "date": "2026-12-18",
+        "decision": "keep_previous_version_pending_review"
+      },
+      {
+        "version": "2612.06911v2",
+        "date": "2026-12-08",
+        "decision": "keep_previous_version_pending_review"
+      },
+      {
+        "version": "2506.07982v2",
+        "date": "2026-12-23",
+        "decision": "keep_previous_version_pending_review"
+      },
+      {
+        "version": "2607.22688v2",
+        "date": "2026-12-14",
+        "decision": "keep_previous_version_pending_review"
+      },
+      {
+        "version": "2612.22178v2",
+        "date": "2026-12-31",
+        "decision": "bibliography_and_evidence"
+      }
+    ],
+    "note": "Prior arXiv identifiers only. Outstanding revisions carry forward across releases. HER-Bench v2 was already checked in v0.12.0. Evidence remains pinned to the inspected version."
+  },
+  "screening_note": "The pending queue combines earlier leads with keyword and title matches and selected external leads. It includes uncertain and potentially ineligible candidates. Only primary-text checks support outcomes.",
+  "access_notes": [
+    "No claim of exhaustive proceedings coverage. Metadata checks completed in smaller batches after transient failures.",
+    "The next run should include the December 24 overlap and retry the incomplete agent query."
+  ]
+}

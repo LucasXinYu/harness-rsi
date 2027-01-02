@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="390" viewBox="0 0 1000 390" role="img" aria-labelledby="title desc">
 <title id="title">Collected papers by publication month · 2026</title>
-<desc id="desc">2026-01: 3; 2026-02: 2; 2026-03: 5; 2026-04: 6; 2026-05: 14; 2026-06: 12; 2026-07: 24; 2026-08: 34; 2026-09: 69; 2026-10: 81; 2026-11: 58; 2026-12: 54. Counts describe the survey collection, including related work, not all papers in the field.</desc>
+<desc id="desc">2026-01: 3; 2026-02: 2; 2026-03: 5; 2026-04: 6; 2026-05: 14; 2026-06: 12; 2026-07: 24; 2026-08: 34; 2026-09: 69; 2026-10: 81; 2026-11: 59; 2026-12: 59. Counts describe the survey collection, including related work, not all papers in the field.</desc>
 <rect width="1000" height="390" rx="12" fill="#0c1521"/>
 <g font-family="Arial,sans-serif" font-size="13" fill="#e9f2f6">
 <text x="28" y="34" font-size="21">Collected papers by publication month</text><text x="28" y="57" fill="#9eb3c6">2026 · Search through 2026-12-31</text>
@@ -44,10 +44,10 @@
 <rect x="751.7" y="107.0" width="41.8" height="198.0" rx="3" fill="#8ec6ff"/>
 <text x="772.5" y="97.0" text-anchor="middle">81</text>
 <text x="772.5" y="329" text-anchor="middle" fill="#9eb3c6">Oct</text>
-<rect x="826.2" y="163.2" width="41.8" height="141.8" rx="3" fill="#8ec6ff"/>
-<text x="847.1" y="153.2" text-anchor="middle">58</text>
+<rect x="826.2" y="160.8" width="41.8" height="144.2" rx="3" fill="#8ec6ff"/>
+<text x="847.1" y="150.8" text-anchor="middle">59</text>
 <text x="847.1" y="329" text-anchor="middle" fill="#9eb3c6">Nov</text>
-<rect x="900.8" y="173.0" width="41.8" height="132.0" rx="3" fill="#8ec6ff"/>
-<text x="921.7" y="163.0" text-anchor="middle">54</text>
+<rect x="900.8" y="160.8" width="41.8" height="144.2" rx="3" fill="#8ec6ff"/>
+<text x="921.7" y="150.8" text-anchor="middle">59</text>
 <text x="921.7" y="329" text-anchor="middle" fill="#9eb3c6">Dec</text>
-<text x="28" y="368" fill="#9eb3c6">Known release months: 417/431 papers. Official resources are excluded.</text></g></svg>
+<text x="28" y="368" fill="#9eb3c6">Known release months: 423/437 papers. Official resources are excluded.</text></g></svg>

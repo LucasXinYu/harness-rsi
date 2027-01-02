@@ -18062,5 +18062,831 @@
       "human_review_status": "pending",
       "scope": "Targeted inspection of the pinned contrast, selection protocol and limits."
     }
+  },
+  {
+    "id": "multi-domain-agent-evaluation--evocost_harness2026",
+    "key": "evocost_harness2026",
+    "domain": "cross_domain",
+    "category": "Multi-Domain Agent Evaluation",
+    "category_id": "multi-domain-agent-evaluation",
+    "title": "EvoCost",
+    "evidence_status": "reported",
+    "sections": [
+      {
+        "label": "Mechanism",
+        "text": "EvoCost uses execution traces to propose cost-saving patches to mini-swe-agent. Each stage tightens the minimum score and required cost reduction."
+      },
+      {
+        "label": "Reported observation",
+        "text": "On the Data Agent Benchmark, mean API cost per task fell from $0.0224 to $0.0173 and accuracy fell from 53.41% to 52.27% relative to the unmodified harness."
+      },
+      {
+        "label": "Evidence and limits",
+        "text": "The cost covers held-out execution only. Across four benchmarks and three backbones, cost fell in all 12 comparisons but the score held or improved in only ten."
+      }
+    ],
+    "sources": [
+      {
+        "name": "EvoCost (v1)",
+        "url": "https://arxiv.org/html/2612.50163v1",
+        "locator": "Sections 3.3 and 4.1–4.2, Table 1(a)",
+        "source_version": "2612.50163v1",
+        "first_release_date": "2026-12-31",
+        "source_version_date": "2026-12-31",
+        "metadata_checked_on": "2027-01-01",
+        "metadata_basis": "arXiv metadata and versioned HTML full text."
+      }
+    ],
+    "benchmarks": [
+      {
+        "id": "data-agent-benchmark",
+        "role": "evaluated setting for the stated contrast"
+      }
+    ],
+    "annotation_status": "record_screened",
+    "signals": [
+      {
+        "id": "scoped-observation",
+        "outcome": "mixed",
+        "retention": "not_assessed",
+        "attribution": "full_system_comparison",
+        "components": [
+          "control",
+          "context"
+        ],
+        "benchmark_ids": [
+          "data-agent-benchmark"
+        ],
+        "scope": "Sections 3.3 and 4.1–4.2, Table 1(a). The cost covers held-out execution only. Across four benchmarks and three backbones, cost fell in all 12 comparisons but the score held or improved in only ten.",
+        "summary": "On the Data Agent Benchmark, mean API cost per task fell from $0.0224 to $0.0173 and accuracy fell from 53.41% to 52.27% relative to the unmodified harness.",
+        "section": "Reported observation",
+        "evidence_quote": "On the Data Agent Benchmark, mean API cost per task fell from $0.0224 to $0.0173 and accuracy fell from 53.41% to 52.27% relative to the unmodified harness.",
+        "source_index": 0,
+        "primary_source": {
+          "name": "EvoCost (v1)",
+          "url": "https://arxiv.org/html/2612.50163v1",
+          "locator": "Sections 3.3 and 4.1–4.2, Table 1(a)",
+          "source_version": "2612.50163v1",
+          "first_release_date": "2026-12-31",
+          "source_version_date": "2026-12-31",
+          "metadata_checked_on": "2027-01-01",
+          "metadata_basis": "arXiv metadata and versioned HTML full text."
+        },
+        "primary_support": {
+          "url": "https://arxiv.org/html/2612.50163v1",
+          "locator": "Sections 3.3 and 4.1–4.2, Table 1(a)",
+          "excerpt": "failed tasks remain in the score denominator and their calls count toward cost",
+          "artifact_sha256": "119f5346437d9f3ef4d9e1cf3cbd4770030c969462c220edb0839dd0a90102e3",
+          "checked_on": "2027-01-01"
+        }
+      }
+    ],
+    "provenance": {
+      "introduced_in": "0.13.0",
+      "original_record_id": null,
+      "legacy_evidence_cutoff": null
+    },
+    "weight_update_boundary": "fixed_executor",
+    "transfer_regime": "within_benchmark_held_out_tasks",
+    "selection_protocol": "Develop and validate on 16 tasks per benchmark. A rejected patch leaves the incumbent and stage unchanged. Score the selected harness on the remaining tasks.",
+    "controlled_variables": [
+      "DeepSeek-V4-Flash with matched reasoning, sampling and token settings",
+      "same Harbor environment and 88 held-out Data Agent Benchmark tasks",
+      "failed tasks remain in the cost and score denominators"
+    ],
+    "missingness": {
+      "selection_protocol": "reported",
+      "controlled_variables": "reported"
+    },
+    "review": {
+      "status": "primary_source_checked",
+      "reviewed_on": "2027-01-01",
+      "reviewer": "Codex (AI-assisted source inspection)",
+      "human_review_status": "pending",
+      "scope": "Targeted inspection of the pinned contrast, selection protocol and limits."
+    }
+  },
+  {
+    "id": "application-and-service-workflows--icme_memory_editor2026",
+    "key": "icme_memory_editor2026",
+    "domain": "interactive",
+    "category": "Application and Service Workflows",
+    "category_id": "application-and-service-workflows",
+    "title": "ICME",
+    "evidence_status": "reported",
+    "sections": [
+      {
+        "label": "Mechanism",
+        "text": "ICME trains a memory editor from feedback on its patches while keeping the actor fixed. Separate tests transfer the editor or the memory it produced."
+      },
+      {
+        "label": "Reported observation",
+        "text": "On unseen ALFWorld queries, utility at step 32 rose from 0.598 to 0.679 with the learned editor. In the separate read-only comparison, utility was 0.604 for the fixed-editor bank and 0.678 for the ICME bank."
+      },
+      {
+        "label": "Evidence and limits",
+        "text": "These tests change different objects. Their gains cannot be added. The editor required training and the comparisons do not establish indefinite retention."
+      }
+    ],
+    "sources": [
+      {
+        "name": "ICME (v1)",
+        "url": "https://arxiv.org/html/2612.49604v1",
+        "locator": "Sections 4.2–4.3 and 5.2, Appendix C.3, Table 8(a–b)",
+        "source_version": "2612.49604v1",
+        "first_release_date": "2026-12-31",
+        "source_version_date": "2026-12-31",
+        "metadata_checked_on": "2027-01-01",
+        "metadata_basis": "arXiv metadata and versioned HTML full text."
+      }
+    ],
+    "benchmarks": [
+      {
+        "id": "alfworld",
+        "role": "evaluated setting for the stated contrast"
+      }
+    ],
+    "annotation_status": "record_screened",
+    "signals": [
+      {
+        "id": "scoped-observation",
+        "outcome": "improvement",
+        "retention": "not_assessed",
+        "attribution": "component_ablation",
+        "components": [
+          "memory"
+        ],
+        "benchmark_ids": [
+          "alfworld"
+        ],
+        "scope": "Sections 4.2–4.3 and 5.2, Appendix C.3, Table 8(a–b). These tests change different objects. Their gains cannot be added. The editor required training and the comparisons do not establish indefinite retention.",
+        "summary": "On unseen ALFWorld queries, utility at step 32 rose from 0.598 to 0.679 with the learned editor. In the separate read-only comparison, utility was 0.604 for the fixed-editor bank and 0.678 for the ICME bank.",
+        "section": "Reported observation",
+        "evidence_quote": "On unseen ALFWorld queries, utility at step 32 rose from 0.598 to 0.679 with the learned editor. In the separate read-only comparison, utility was 0.604 for the fixed-editor bank and 0.678 for the ICME bank.",
+        "source_index": 0,
+        "primary_source": {
+          "name": "ICME (v1)",
+          "url": "https://arxiv.org/html/2612.49604v1",
+          "locator": "Sections 4.2–4.3 and 5.2, Appendix C.3, Table 8(a–b)",
+          "source_version": "2612.49604v1",
+          "first_release_date": "2026-12-31",
+          "source_version_date": "2026-12-31",
+          "metadata_checked_on": "2027-01-01",
+          "metadata_basis": "arXiv metadata and versioned HTML full text."
+        },
+        "primary_support": {
+          "url": "https://arxiv.org/html/2612.49604v1",
+          "locator": "Sections 4.2–4.3 and 5.2, Appendix C.3, Table 8(a–b)",
+          "excerpt": "each ICME/fixed-editor pair shares its actor, experience stream, retrieval, and capacity",
+          "artifact_sha256": "0bec67729131674b179968b3697eba86d42691b5068e15960b587bf35da00b5d",
+          "checked_on": "2027-01-01"
+        }
+      }
+    ],
+    "provenance": {
+      "introduced_in": "0.13.0",
+      "original_record_id": null,
+      "legacy_evidence_cutoff": null
+    },
+    "weight_update_boundary": "auxiliary_weights_trained",
+    "transfer_regime": "held_out_query_groups",
+    "selection_protocol": "Freeze both editors during transfer. Start with empty banks for editor transfer. Disable writing and match token budgets for the separate bank comparison.",
+    "controlled_variables": [
+      "Qwen3-14B actor",
+      "matched experience stream, retrieval and capacity",
+      "ten paired runs with held-out query groups"
+    ],
+    "missingness": {
+      "selection_protocol": "reported",
+      "controlled_variables": "reported"
+    },
+    "review": {
+      "status": "primary_source_checked",
+      "reviewed_on": "2027-01-01",
+      "reviewer": "Codex (AI-assisted source inspection)",
+      "human_review_status": "pending",
+      "scope": "Targeted inspection of the pinned contrast, selection protocol and limits."
+    }
+  },
+  {
+    "id": "application-and-service-workflows--rhe_rubric_transfer2026",
+    "key": "rhe_rubric_transfer2026",
+    "domain": "interactive",
+    "category": "Application and Service Workflows",
+    "category_id": "application-and-service-workflows",
+    "title": "RHE",
+    "evidence_status": "reported",
+    "sections": [
+      {
+        "label": "Mechanism",
+        "text": "RHE transfers behavioral rubrics extracted on SWE-bench Verified to guide harness evolution on AppWorld. It leaves source code and trajectories behind."
+      },
+      {
+        "label": "Reported observation",
+        "text": "AppWorld held-out success was 60.49% with target-only evolution and 59.26% with all 40 rubrics. Six human-selected rubrics yielded 61.60% and eight model-selected rubrics yielded 61.11%."
+      },
+      {
+        "label": "Evidence and limits",
+        "text": "The gains for selected subsets are small. They depend on further target-side search and do not establish unchanged transfer."
+      }
+    ],
+    "sources": [
+      {
+        "name": "RHE (v1)",
+        "url": "https://arxiv.org/html/2612.33053v1",
+        "locator": "Sections 3.2–3.4 and 4.4, Table 4, Appendix D.2",
+        "source_version": "2612.33053v1",
+        "first_release_date": "2026-12-20",
+        "source_version_date": "2026-12-20",
+        "metadata_checked_on": "2027-01-01",
+        "metadata_basis": "arXiv metadata and versioned HTML full text."
+      }
+    ],
+    "benchmarks": [
+      {
+        "id": "appworld",
+        "role": "evaluated setting for the stated contrast"
+      }
+    ],
+    "annotation_status": "record_screened",
+    "signals": [
+      {
+        "id": "scoped-observation",
+        "outcome": "mixed",
+        "retention": "not_assessed",
+        "attribution": "component_ablation",
+        "components": [
+          "instructions",
+          "control"
+        ],
+        "benchmark_ids": [
+          "appworld"
+        ],
+        "scope": "Sections 3.2–3.4 and 4.4, Table 4, Appendix D.2. The gains for selected subsets are small. They depend on further target-side search and do not establish unchanged transfer.",
+        "summary": "AppWorld held-out success was 60.49% with target-only evolution and 59.26% with all 40 rubrics. Six human-selected rubrics yielded 61.60% and eight model-selected rubrics yielded 61.11%.",
+        "section": "Reported observation",
+        "evidence_quote": "AppWorld held-out success was 60.49% with target-only evolution and 59.26% with all 40 rubrics. Six human-selected rubrics yielded 61.60% and eight model-selected rubrics yielded 61.11%.",
+        "source_index": 0,
+        "primary_source": {
+          "name": "RHE (v1)",
+          "url": "https://arxiv.org/html/2612.33053v1",
+          "locator": "Sections 3.2–3.4 and 4.4, Table 4, Appendix D.2",
+          "source_version": "2612.33053v1",
+          "first_release_date": "2026-12-20",
+          "source_version_date": "2026-12-20",
+          "metadata_checked_on": "2027-01-01",
+          "metadata_basis": "arXiv metadata and versioned HTML full text."
+        },
+        "primary_support": {
+          "url": "https://arxiv.org/html/2612.33053v1",
+          "locator": "Sections 3.2–3.4 and 4.4, Table 4, Appendix D.2",
+          "excerpt": "whereas importing all 40 rubrics yields 59.26% held-out",
+          "artifact_sha256": "5c2e4c44406a1a387871494cf1ef19faec93564f1d7a95718cbdb72d2f20c9e6",
+          "checked_on": "2027-01-01"
+        }
+      }
+    ],
+    "provenance": {
+      "introduced_in": "0.13.0",
+      "original_record_id": null,
+      "legacy_evidence_cutoff": null
+    },
+    "weight_update_boundary": "fixed_executor",
+    "transfer_regime": "target_adaptation",
+    "selection_protocol": "Compare target-only evolution with importing all 40 rubrics or a subset chosen by humans or a model before held-out testing. Run evolution again on AppWorld in each condition.",
+    "controlled_variables": [
+      "MiniMax-M2.5",
+      "same starting harness and AppWorld split",
+      "three independent evolution runs"
+    ],
+    "missingness": {
+      "selection_protocol": "reported",
+      "controlled_variables": "reported"
+    },
+    "review": {
+      "status": "primary_source_checked",
+      "reviewed_on": "2027-01-01",
+      "reviewer": "Codex (AI-assisted source inspection)",
+      "human_review_status": "pending",
+      "scope": "Targeted inspection of the pinned contrast, selection protocol and limits."
+    }
+  },
+  {
+    "id": "application-and-service-workflows--anchoropt_runtime2026",
+    "key": "anchoropt_runtime2026",
+    "domain": "interactive",
+    "category": "Application and Service Workflows",
+    "category_id": "application-and-service-workflows",
+    "title": "AnchorOpt",
+    "evidence_status": "reported",
+    "sections": [
+      {
+        "label": "Mechanism",
+        "text": "AnchorOpt installs a portfolio of runtime controllers at specific decision points in an agent harness."
+      },
+      {
+        "label": "Reported observation",
+        "text": "Test gains were 19.0 percentage points on Gemma 4 12B, 4.8 on Granite 4.2-8B and 3.3 on MiniMax M2.5. Qwen3.6-35B stayed at 32.1% with and without the portfolio."
+      },
+      {
+        "label": "Evidence and limits",
+        "text": "Gemma and MiniMax have five matched test blocks. Granite 4.2-8B and Qwen have one reported result after agreement checks. The source portfolio does not help every host."
+      }
+    ],
+    "sources": [
+      {
+        "name": "AnchorOpt (v1)",
+        "url": "https://arxiv.org/html/2612.25069v1",
+        "locator": "Sections 3 and 4.1, Table 5, Appendix C.5",
+        "source_version": "2612.25069v1",
+        "first_release_date": "2026-12-15",
+        "source_version_date": "2026-12-15",
+        "metadata_checked_on": "2027-01-01",
+        "metadata_basis": "arXiv metadata and versioned HTML full text."
+      }
+    ],
+    "benchmarks": [
+      {
+        "id": "bfcl-v4-agent-memory",
+        "role": "evaluated setting for the stated contrast"
+      }
+    ],
+    "annotation_status": "record_screened",
+    "signals": [
+      {
+        "id": "scoped-observation",
+        "outcome": "mixed",
+        "retention": "not_assessed",
+        "attribution": "full_system_comparison",
+        "components": [
+          "control"
+        ],
+        "benchmark_ids": [
+          "bfcl-v4-agent-memory"
+        ],
+        "scope": "Sections 3 and 4.1, Table 5, Appendix C.5. Gemma and MiniMax have five matched test blocks. Granite 4.2-8B and Qwen have one reported result after agreement checks. The source portfolio does not help every host.",
+        "summary": "Test gains were 19.0 percentage points on Gemma 4 12B, 4.8 on Granite 4.2-8B and 3.3 on MiniMax M2.5. Qwen3.6-35B stayed at 32.1% with and without the portfolio.",
+        "section": "Reported observation",
+        "evidence_quote": "Test gains were 19.0 percentage points on Gemma 4 12B, 4.8 on Granite 4.2-8B and 3.3 on MiniMax M2.5. Qwen3.6-35B stayed at 32.1% with and without the portfolio.",
+        "source_index": 0,
+        "primary_source": {
+          "name": "AnchorOpt (v1)",
+          "url": "https://arxiv.org/html/2612.25069v1",
+          "locator": "Sections 3 and 4.1, Table 5, Appendix C.5",
+          "source_version": "2612.25069v1",
+          "first_release_date": "2026-12-15",
+          "source_version_date": "2026-12-15",
+          "metadata_checked_on": "2027-01-01",
+          "metadata_basis": "arXiv metadata and versioned HTML full text."
+        },
+        "primary_support": {
+          "url": "https://arxiv.org/html/2612.25069v1",
+          "locator": "Sections 3 and 4.1, Table 5, Appendix C.5",
+          "excerpt": "Zero-shot transfer of Granite 4.2-30B’s frozen BFCL portfolio",
+          "artifact_sha256": "1387e8638d1d3ea7cf7d349241e7c082e58543abf4113fead3069872ba269829",
+          "checked_on": "2027-01-01"
+        }
+      }
+    ],
+    "provenance": {
+      "introduced_in": "0.13.0",
+      "original_record_id": null,
+      "legacy_evidence_cutoff": null
+    },
+    "weight_update_boundary": "fixed_executor",
+    "transfer_regime": "unchanged_cross_executor_model",
+    "selection_protocol": "Freeze the 11 controllers learned on Granite 4.2-30B and deploy them on four other hosts without target-specific selection.",
+    "controlled_variables": [
+      "same 84 BFCL v4 Agent Memory test items",
+      "each host compared with its native harness",
+      "same transferred portfolio across hosts"
+    ],
+    "missingness": {
+      "selection_protocol": "reported",
+      "controlled_variables": "reported"
+    },
+    "review": {
+      "status": "primary_source_checked",
+      "reviewed_on": "2027-01-01",
+      "reviewer": "Codex (AI-assisted source inspection)",
+      "human_review_status": "pending",
+      "scope": "Targeted inspection of the pinned contrast, selection protocol and limits."
+    }
+  },
+  {
+    "id": "repository-level-software-engineering--boxbox_perfrace2026",
+    "key": "boxbox_perfrace2026",
+    "domain": "coding",
+    "category": "Repository-Level Software Engineering",
+    "category_id": "repository-level-software-engineering",
+    "title": "BOXBOX",
+    "evidence_status": "reported",
+    "sections": [
+      {
+        "label": "Mechanism",
+        "text": "During a long optimization run, the agent triggers a harness review, validates changes and reloads the harness while retaining the task workspace."
+      },
+      {
+        "label": "Reported observation",
+        "text": "Speedup at four hours rose from 1.539× with Harness Scaling to 1.702× with BOXBOX. Mean model-call cost per run rose from $12.98 to $16.41."
+      },
+      {
+        "label": "Evidence and limits",
+        "text": "The time budget was equal but spend differed. The comparison measures within-task adaptation and leaves transfer to future tasks open."
+      }
+    ],
+    "sources": [
+      {
+        "name": "BOXBOX (v4)",
+        "url": "https://arxiv.org/html/2611.09218v4",
+        "locator": "Sections 4.2–4.3 and 5, Table 1",
+        "source_version": "2611.09218v4",
+        "first_release_date": "2026-11-06",
+        "source_version_date": "2026-12-14",
+        "metadata_checked_on": "2027-01-01",
+        "metadata_basis": "arXiv metadata and versioned HTML full text."
+      }
+    ],
+    "benchmarks": [
+      {
+        "id": "perfrace",
+        "role": "evaluated setting for the stated contrast"
+      }
+    ],
+    "annotation_status": "record_screened",
+    "signals": [
+      {
+        "id": "scoped-observation",
+        "outcome": "mixed",
+        "retention": "not_assessed",
+        "attribution": "full_system_comparison",
+        "components": [
+          "control"
+        ],
+        "benchmark_ids": [
+          "perfrace"
+        ],
+        "scope": "Sections 4.2–4.3 and 5, Table 1. The time budget was equal but spend differed. The comparison measures within-task adaptation and leaves transfer to future tasks open.",
+        "summary": "Speedup at four hours rose from 1.539× with Harness Scaling to 1.702× with BOXBOX. Mean model-call cost per run rose from $12.98 to $16.41.",
+        "section": "Reported observation",
+        "evidence_quote": "Speedup at four hours rose from 1.539× with Harness Scaling to 1.702× with BOXBOX. Mean model-call cost per run rose from $12.98 to $16.41.",
+        "source_index": 0,
+        "primary_source": {
+          "name": "BOXBOX (v4)",
+          "url": "https://arxiv.org/html/2611.09218v4",
+          "locator": "Sections 4.2–4.3 and 5, Table 1",
+          "source_version": "2611.09218v4",
+          "first_release_date": "2026-11-06",
+          "source_version_date": "2026-12-14",
+          "metadata_checked_on": "2027-01-01",
+          "metadata_basis": "arXiv metadata and versioned HTML full text."
+        },
+        "primary_support": {
+          "url": "https://arxiv.org/html/2611.09218v4",
+          "locator": "Sections 4.2–4.3 and 5, Table 1",
+          "excerpt": "average cost per run, and mean task-level speedup per dollar",
+          "artifact_sha256": "c03caf6ad7527bc9387fadb0ed5819bdb393ceb07a844748fd184a3b848c342e",
+          "checked_on": "2027-01-01"
+        }
+      }
+    ],
+    "provenance": {
+      "introduced_in": "0.13.0",
+      "original_record_id": null,
+      "legacy_evidence_cutoff": null
+    },
+    "weight_update_boundary": "fixed_executor",
+    "transfer_regime": "within_task_adaptation",
+    "selection_protocol": "Compare agent-triggered revisions with Harness Scaling, which delegates revision to an external controller. Aggregate best correct speedups geometrically over runs and harmonically over tasks.",
+    "controlled_variables": [
+      "GPT-5.6 Luna with high reasoning effort",
+      "50 held-out PerfRace tasks with three runs each",
+      "four hours per run shared by task solving, revision and evaluation"
+    ],
+    "missingness": {
+      "selection_protocol": "reported",
+      "controlled_variables": "reported"
+    },
+    "review": {
+      "status": "primary_source_checked",
+      "reviewed_on": "2027-01-01",
+      "reviewer": "Codex (AI-assisted source inspection)",
+      "human_review_status": "pending",
+      "scope": "Targeted inspection of the pinned contrast, selection protocol and limits."
+    }
+  },
+  {
+    "id": "application-and-service-workflows--navrsi_search2026",
+    "key": "navrsi_search2026",
+    "domain": "interactive",
+    "category": "Application and Service Workflows",
+    "category_id": "application-and-service-workflows",
+    "title": "NavRSI",
+    "evidence_status": "reported",
+    "sections": [
+      {
+        "label": "Mechanism",
+        "text": "NavRSI uses a Pareto frontier to guide edits to five harness hooks. NavSkill supplies reusable search guidance."
+      },
+      {
+        "label": "Reported observation",
+        "text": "Adding NavSkill raised utility from 0.84 to 0.92 and the aggregate score from 1.49 to 1.51. Token efficiency fell from 0.64 to 0.61 and tool-call efficiency from 0.33 to 0.29. Safety stayed at 1.00."
+      },
+      {
+        "label": "Evidence and limits",
+        "text": "Both efficiency metrics are normalized scores where higher is better. The selected harnesses differ, so this comparison does not isolate a single edit or measure raw cost savings."
+      }
+    ],
+    "sources": [
+      {
+        "name": "NavRSI (v1)",
+        "url": "https://arxiv.org/html/2612.25663v1",
+        "locator": "Sections 4.1 and 4.4, Table 5",
+        "source_version": "2612.25663v1",
+        "first_release_date": "2026-12-16",
+        "source_version_date": "2026-12-16",
+        "metadata_checked_on": "2027-01-01",
+        "metadata_basis": "arXiv metadata, PDF title page and versioned HTML full text."
+      }
+    ],
+    "benchmarks": [
+      {
+        "id": "agentdyn",
+        "role": "evaluated setting for the stated contrast"
+      }
+    ],
+    "annotation_status": "record_screened",
+    "signals": [
+      {
+        "id": "scoped-observation",
+        "outcome": "mixed",
+        "retention": "not_assessed",
+        "attribution": "component_ablation",
+        "components": [
+          "control",
+          "memory"
+        ],
+        "benchmark_ids": [
+          "agentdyn"
+        ],
+        "scope": "Sections 4.1 and 4.4, Table 5. Both efficiency metrics are normalized scores where higher is better. The selected harnesses differ, so this comparison does not isolate a single edit or measure raw cost savings.",
+        "summary": "Adding NavSkill raised utility from 0.84 to 0.92 and the aggregate score from 1.49 to 1.51. Token efficiency fell from 0.64 to 0.61 and tool-call efficiency from 0.33 to 0.29. Safety stayed at 1.00.",
+        "section": "Reported observation",
+        "evidence_quote": "Adding NavSkill raised utility from 0.84 to 0.92 and the aggregate score from 1.49 to 1.51. Token efficiency fell from 0.64 to 0.61 and tool-call efficiency from 0.33 to 0.29. Safety stayed at 1.00.",
+        "source_index": 0,
+        "primary_source": {
+          "name": "NavRSI (v1)",
+          "url": "https://arxiv.org/html/2612.25663v1",
+          "locator": "Sections 4.1 and 4.4, Table 5",
+          "source_version": "2612.25663v1",
+          "first_release_date": "2026-12-16",
+          "source_version_date": "2026-12-16",
+          "metadata_checked_on": "2027-01-01",
+          "metadata_basis": "arXiv metadata, PDF title page and versioned HTML full text."
+        },
+        "primary_support": {
+          "url": "https://arxiv.org/html/2612.25663v1",
+          "locator": "Sections 4.1 and 4.4, Table 5",
+          "excerpt": "Effects of Pareto-guided direction selection and NavSkill on multi-objective performance",
+          "artifact_sha256": "b12958bc3c63e2262abc563312d8dde00631b381573210d391190b95f2fcca71",
+          "checked_on": "2027-01-01"
+        }
+      }
+    ],
+    "provenance": {
+      "introduced_in": "0.13.0",
+      "original_record_id": null,
+      "legacy_evidence_cutoff": null
+    },
+    "weight_update_boundary": "fixed_executor",
+    "transfer_regime": "within_benchmark_held_out_tasks",
+    "selection_protocol": "Reevaluate frontier candidates on validation data and test the selected harness once. Compare the best harness per variant with and without NavSkill.",
+    "controlled_variables": [
+      "DeepSeek-V4.1-Flash executor",
+      "Claude Opus 5.5 proposer",
+      "fixed tool set, workflow and evaluator on AgentDyn"
+    ],
+    "missingness": {
+      "selection_protocol": "reported",
+      "controlled_variables": "reported"
+    },
+    "review": {
+      "status": "primary_source_checked",
+      "reviewed_on": "2027-01-01",
+      "reviewer": "Codex (AI-assisted source inspection)",
+      "human_review_status": "pending",
+      "scope": "Targeted inspection of the pinned contrast, selection protocol and limits."
+    }
+  },
+  {
+    "id": "open-web-information-seeking--jitagent2026",
+    "key": "jitagent2026",
+    "domain": "reasoning",
+    "category": "Open-Web Information Seeking",
+    "category_id": "open-web-information-seeking",
+    "title": "JIT-Agent",
+    "evidence_status": "reported",
+    "sections": [
+      {
+        "label": "Mechanism",
+        "text": "JIT-Agent trains a harness generator with supervision and preference data. At deployment the generator stays fixed while execution feedback can change the harness."
+      },
+      {
+        "label": "Reported observation",
+        "text": "On DeepSearchQA, JIT-Agent scored 85.1 versus 79.6 for Claude Code. Mean tokens per case were 507,000 versus 625,000 and API cost was $0.066 versus $0.088. On AgentIF, JIT-Agent scored lower than Claude Code (63.8 versus 66.9) despite lower API cost ($0.097 versus $0.114)."
+      },
+      {
+        "label": "Evidence and limits",
+        "text": "These costs exclude generator training. The comparison does not isolate the generator or demonstrate recursive training at deployment."
+      }
+    ],
+    "sources": [
+      {
+        "name": "JIT-Agent (v3)",
+        "url": "https://arxiv.org/html/2608.25593v3",
+        "locator": "Sections 4.1–4.2 and 5.3, Table 3",
+        "source_version": "2608.25593v3",
+        "first_release_date": "2026-08-26",
+        "source_version_date": "2026-12-26",
+        "metadata_checked_on": "2027-01-01",
+        "metadata_basis": "arXiv metadata and versioned HTML full text."
+      }
+    ],
+    "benchmarks": [
+      {
+        "id": "deepsearchqa",
+        "role": "evaluated setting for the stated contrast"
+      },
+      {
+        "id": "agentif",
+        "role": "counterexample within the same fixed backbone comparison"
+      }
+    ],
+    "annotation_status": "record_screened",
+    "signals": [
+      {
+        "id": "scoped-observation",
+        "outcome": "mixed",
+        "retention": "not_assessed",
+        "attribution": "full_system_comparison",
+        "components": [
+          "control",
+          "context"
+        ],
+        "benchmark_ids": [
+          "deepsearchqa",
+          "agentif"
+        ],
+        "scope": "Sections 4.1–4.2 and 5.3, Table 3. These costs exclude generator training. The comparison does not isolate the generator or demonstrate recursive training at deployment.",
+        "summary": "On DeepSearchQA, JIT-Agent scored 85.1 versus 79.6 for Claude Code. Mean tokens per case were 507,000 versus 625,000 and API cost was $0.066 versus $0.088. On AgentIF, JIT-Agent scored lower than Claude Code (63.8 versus 66.9) despite lower API cost ($0.097 versus $0.114).",
+        "section": "Reported observation",
+        "evidence_quote": "On DeepSearchQA, JIT-Agent scored 85.1 versus 79.6 for Claude Code. Mean tokens per case were 507,000 versus 625,000 and API cost was $0.066 versus $0.088. On AgentIF, JIT-Agent scored lower than Claude Code (63.8 versus 66.9) despite lower API cost ($0.097 versus $0.114).",
+        "source_index": 0,
+        "primary_source": {
+          "name": "JIT-Agent (v3)",
+          "url": "https://arxiv.org/html/2608.25593v3",
+          "locator": "Sections 4.1–4.2 and 5.3, Table 3",
+          "source_version": "2608.25593v3",
+          "first_release_date": "2026-08-26",
+          "source_version_date": "2026-12-26",
+          "metadata_checked_on": "2027-01-01",
+          "metadata_basis": "arXiv metadata and versioned HTML full text."
+        },
+        "primary_support": {
+          "url": "https://arxiv.org/html/2608.25593v3",
+          "locator": "Sections 4.1–4.2 and 5.3, Table 3",
+          "excerpt": "average token consumption per case in thousands",
+          "artifact_sha256": "ce6446be33cce2189c8fe9930b686a03af2c0258847ef206672dae3776b1384c",
+          "checked_on": "2027-01-01"
+        }
+      }
+    ],
+    "provenance": {
+      "introduced_in": "0.13.0",
+      "original_record_id": null,
+      "legacy_evidence_cutoff": null
+    },
+    "weight_update_boundary": "auxiliary_weights_trained",
+    "transfer_regime": "evaluated_benchmarks",
+    "selection_protocol": "Train on customization, repair and evolution examples with matched preference comparisons. Evaluate full harness systems within each fixed executor group.",
+    "controlled_variables": [
+      "DeepSeek-V4-Flash executor",
+      "same tasks within each benchmark",
+      "tokens and task-execution API cost per case"
+    ],
+    "missingness": {
+      "selection_protocol": "reported",
+      "controlled_variables": "reported"
+    },
+    "review": {
+      "status": "primary_source_checked",
+      "reviewed_on": "2027-01-01",
+      "reviewer": "Codex (AI-assisted source inspection)",
+      "human_review_status": "pending",
+      "scope": "Targeted inspection of the pinned contrast, selection protocol and limits."
+    }
+  },
+  {
+    "id": "robot-manipulation--emerge_harness_vla2026",
+    "key": "emerge_harness_vla2026",
+    "domain": "interactive",
+    "category": "Robot Manipulation",
+    "category_id": "robot-manipulation",
+    "title": "Emerge-Harness (Skill4Harness)",
+    "evidence_status": "reported",
+    "sections": [
+      {
+        "label": "Mechanism",
+        "text": "A task agent selects manipulation skills. Skill4Harness retrains the corresponding LoRA experts on accepted rollout intervals while the shared backbone stays fixed."
+      },
+      {
+        "label": "Reported observation",
+        "text": "Overall success was 89.3% before adaptation, 92.5% after round one and 93.5% after round two. Camera perturbation success fell from 86.6% to 83.6% in the second round."
+      },
+      {
+        "label": "Evidence and limits",
+        "text": "The action experts change their weights. These rounds do not isolate an improvement in the skill selector or the review procedure."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Emerge-Harness (Skill4Harness) (v2)",
+        "url": "https://arxiv.org/html/2612.22178v2",
+        "locator": "Sections 3–4 and 6.4, Table 6",
+        "source_version": "2612.22178v2",
+        "first_release_date": "2026-12-14",
+        "source_version_date": "2026-12-31",
+        "metadata_checked_on": "2027-01-01",
+        "metadata_basis": "arXiv metadata and versioned HTML full text."
+      }
+    ],
+    "benchmarks": [
+      {
+        "id": "libero-plus",
+        "role": "evaluated setting for the stated contrast"
+      }
+    ],
+    "annotation_status": "record_screened",
+    "signals": [
+      {
+        "id": "scoped-observation",
+        "outcome": "mixed",
+        "retention": "not_assessed",
+        "attribution": "component_ablation",
+        "components": [
+          "tools",
+          "control"
+        ],
+        "benchmark_ids": [
+          "libero-plus"
+        ],
+        "scope": "Sections 3–4 and 6.4, Table 6. The action experts change their weights. These rounds do not isolate an improvement in the skill selector or the review procedure.",
+        "summary": "Overall success was 89.3% before adaptation, 92.5% after round one and 93.5% after round two. Camera perturbation success fell from 86.6% to 83.6% in the second round.",
+        "section": "Reported observation",
+        "evidence_quote": "Overall success was 89.3% before adaptation, 92.5% after round one and 93.5% after round two. Camera perturbation success fell from 86.6% to 83.6% in the second round.",
+        "source_index": 0,
+        "primary_source": {
+          "name": "Emerge-Harness (Skill4Harness) (v2)",
+          "url": "https://arxiv.org/html/2612.22178v2",
+          "locator": "Sections 3–4 and 6.4, Table 6",
+          "source_version": "2612.22178v2",
+          "first_release_date": "2026-12-14",
+          "source_version_date": "2026-12-31",
+          "metadata_checked_on": "2027-01-01",
+          "metadata_basis": "arXiv metadata and versioned HTML full text."
+        },
+        "primary_support": {
+          "url": "https://arxiv.org/html/2612.22178v2",
+          "locator": "Sections 3–4 and 6.4, Table 6",
+          "excerpt": "Effect of successive rollout-based adaptation rounds on LIBERO-Plus",
+          "artifact_sha256": "caf6e33654e29f48d4d289870670f74a3f6e7d6dc40591c83f9eef489c798bf3",
+          "checked_on": "2027-01-01"
+        }
+      }
+    ],
+    "provenance": {
+      "introduced_in": "0.13.0",
+      "original_record_id": null,
+      "legacy_evidence_cutoff": null
+    },
+    "weight_update_boundary": "executor_weights_trained",
+    "transfer_regime": "successive_rollout_adaptation",
+    "selection_protocol": "Filter intervals for length, visibility and skill consistency, then check intermediate actions and task completion with a vision-language model. Add 1,800 accepted intervals per round to the training pool.",
+    "controlled_variables": [
+      "same seven-expert configuration",
+      "700 rollouts per round",
+      "same LIBERO-Plus evaluation protocol"
+    ],
+    "missingness": {
+      "selection_protocol": "reported",
+      "controlled_variables": "reported"
+    },
+    "review": {
+      "status": "primary_source_checked",
+      "reviewed_on": "2027-01-01",
+      "reviewer": "Codex (AI-assisted source inspection)",
+      "human_review_status": "pending",
+      "scope": "Targeted inspection of the pinned contrast, selection protocol and limits."
+    }
   }
 ]

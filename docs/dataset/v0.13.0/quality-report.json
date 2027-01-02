@@ -1,0 +1,33 @@
+{
+  "records": 217,
+  "distinct_sources": 184,
+  "primary_checked_records": 132,
+  "legacy_records_without_new_primary_audit": 85,
+  "signal_records": 115,
+  "signals": 117,
+  "human_adjudicated_records": 0,
+  "selection_protocol_populated": 132,
+  "controlled_variables_populated": 132,
+  "domains": {
+    "coding": 61,
+    "reasoning": 51,
+    "interactive": 53,
+    "visual": 15,
+    "cross_domain": 37
+  },
+  "outcomes": {
+    "improvement": 59,
+    "no_gain": 5,
+    "mixed": 45,
+    "regression": 8
+  },
+  "screening_decisions": {
+    "included": 121,
+    "context_only": 4,
+    "excluded": 4,
+    "bibliography_only": 48
+  },
+  "structural_validation": "passed",
+  "independent_reproduction": false,
+  "limitations": "Counts report coverage, not an overall quality score or field-wide evidence census."
+}

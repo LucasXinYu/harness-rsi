@@ -193,7 +193,7 @@ def outputs(root):
     checked_ids={r['id'] for r in records if r['review']['status']=='primary_source_checked'}
     columns=tables['records.csv'][1]
     files[release/'primary-checked.flat.jsonl']=''.join(json.dumps({k:r.get(k) for k in columns},ensure_ascii=False)+'\n' for r in flatrecords if r['id'] in checked_ids)
-    files[release/'citation.bib']='@misc{harness_rsi_evidence_v'+config['version'].replace('.','')+',\n  title = {Harness RSI Evidence Dataset},\n  author = {{Harness RSI project team}},\n  year = {2026},\n  version = {'+config['version']+'},\n  url = {https://huggingface.co/datasets/lucas1026/harness-rsi-evidence},\n  note = {Versioned source-traceable curation; AI-assisted review coverage disclosed in the dataset card}\n}\n'
+    files[release/'citation.bib']='@misc{harness_rsi_evidence_v'+config['version'].replace('.','')+',\n  title = {Harness RSI Evidence Dataset},\n  author = {{Harness RSI project team}},\n  year = {'+config['prepared_on'][:4]+'},\n  version = {'+config['version']+'},\n  url = {https://huggingface.co/datasets/lucas1026/harness-rsi-evidence},\n  note = {Versioned source-traceable curation; AI-assisted review coverage disclosed in the dataset card}\n}\n'
     files[release/'checksums.json']=dumps({p.name:digest(text.encode()) for p,text in sorted(files.items())})
     pointer={'version':config['version'],'status':config['status'],'prepared_on':config['prepared_on'],'released_on':config['released_on'],
              'path':'dataset/v'+config['version']+'/dataset.json','sha256':digest(files[release/'dataset.json'].encode())}
