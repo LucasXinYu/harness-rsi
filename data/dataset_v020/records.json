@@ -18888,5 +18888,525 @@
       "human_review_status": "pending",
       "scope": "Targeted inspection of the pinned contrast, selection protocol and limits."
     }
+  },
+  {
+    "id": "repository-level-software-engineering--transharness2026",
+    "key": "transharness2026",
+    "domain": "coding",
+    "category": "Repository-Level Software Engineering",
+    "category_id": "repository-level-software-engineering",
+    "title": "TransHarness",
+    "evidence_status": "reported",
+    "sections": [
+      {
+        "label": "Mechanism",
+        "text": "TransHarness derives intervention rules from paired successes and failures. It checks when each rule fires on other source tasks and reviews its proposed correction before freezing the selected rules."
+      },
+      {
+        "label": "Reported observation",
+        "text": "TransHarness solved 259/339 executions versus 248/339 for Mini-SWE alone. The 11 extra successes combine 44 recoveries and 33 regressions. The task-bootstrap 95% interval for the gain spans −2.4 to +8.8 percentage points."
+      },
+      {
+        "label": "Evidence and limits",
+        "text": "One repeat tied. The 132.7 million construction and validation tokens came from a separate run with 14 archived pairs. Other methods used different search budgets."
+      }
+    ],
+    "sources": [
+      {
+        "name": "TransHarness (v3)",
+        "url": "https://arxiv.org/html/2611.33757v3",
+        "locator": "Sections 3.3 and 4.1–4.3, Tables 2, 10 and 11",
+        "source_version": "2611.33757v3",
+        "first_release_date": "2026-11-25",
+        "source_version_date": "2026-12-14",
+        "metadata_checked_on": "2027-01-02",
+        "metadata_basis": "arXiv metadata and versioned HTML full text."
+      }
+    ],
+    "benchmarks": [
+      {
+        "id": "deepswe",
+        "role": "evaluated setting for the stated contrast"
+      }
+    ],
+    "annotation_status": "record_screened",
+    "signals": [
+      {
+        "id": "scoped-observation",
+        "outcome": "mixed",
+        "retention": "not_assessed",
+        "attribution": "full_system_comparison",
+        "components": [
+          "instructions",
+          "control"
+        ],
+        "benchmark_ids": [
+          "deepswe"
+        ],
+        "scope": "Sections 3.3 and 4.1–4.3, Tables 2, 10 and 11. One repeat tied. The 132.7 million construction and validation tokens came from a separate run with 14 archived pairs. Other methods used different search budgets.",
+        "summary": "TransHarness solved 259/339 executions versus 248/339 for Mini-SWE alone. The 11 extra successes combine 44 recoveries and 33 regressions. The task-bootstrap 95% interval for the gain spans −2.4 to +8.8 percentage points.",
+        "section": "Reported observation",
+        "evidence_quote": "TransHarness solved 259/339 executions versus 248/339 for Mini-SWE alone. The 11 extra successes combine 44 recoveries and 33 regressions. The task-bootstrap 95% interval for the gain spans −2.4 to +8.8 percentage points.",
+        "source_index": 0,
+        "primary_source": {
+          "name": "TransHarness (v3)",
+          "url": "https://arxiv.org/html/2611.33757v3",
+          "locator": "Sections 3.3 and 4.1–4.3, Tables 2, 10 and 11",
+          "source_version": "2611.33757v3",
+          "first_release_date": "2026-11-25",
+          "source_version_date": "2026-12-14",
+          "metadata_checked_on": "2027-01-02",
+          "metadata_basis": "arXiv metadata and versioned HTML full text."
+        },
+        "primary_support": {
+          "url": "https://arxiv.org/html/2611.33757v3",
+          "locator": "Sections 3.3 and 4.1–4.3, Tables 2, 10 and 11",
+          "excerpt": "with 44 recoveries and 33 regressions",
+          "artifact_sha256": "eec47a408a07d0581b5950655347bb6edb2c26acfc2c3e49f3190f5bdf1d35ab",
+          "checked_on": "2027-01-02"
+        }
+      }
+    ],
+    "provenance": {
+      "introduced_in": "0.14.0",
+      "original_record_id": null,
+      "legacy_evidence_cutoff": null
+    },
+    "weight_update_boundary": "fixed_executor",
+    "transfer_regime": "unchanged_cross_benchmark",
+    "selection_protocol": "Use 300 trajectories from 100 source tasks. Screen policies by replay, then require a supported diagnosis, independence from the source solution and task-grounded actions. Freeze before evaluation.",
+    "controlled_variables": [
+      "Mini-SWE and DeepSeek V4.1 Flash (1017) in both arms",
+      "113 DeepSWE v1.1 tasks repeated three times with common execution limits",
+      "outcomes paired by task and repetition"
+    ],
+    "missingness": {
+      "selection_protocol": "reported",
+      "controlled_variables": "reported"
+    },
+    "review": {
+      "status": "primary_source_checked",
+      "reviewed_on": "2027-01-02",
+      "reviewer": "Codex (AI-assisted source inspection)",
+      "human_review_status": "pending",
+      "scope": "Targeted inspection of the pinned contrast, selection protocol and limits."
+    }
+  },
+  {
+    "id": "repository-level-software-engineering--retro_coding_adaptation2026",
+    "key": "retro_coding_adaptation2026",
+    "domain": "coding",
+    "category": "Repository-Level Software Engineering",
+    "category_id": "repository-level-software-engineering",
+    "title": "Retrospective adaptation",
+    "evidence_status": "reported",
+    "sections": [
+      {
+        "label": "Mechanism",
+        "text": "Claude Code proposes persistent edits after a session. The researchers selected changes and copied the resulting files unchanged to later issues in the same repository."
+      },
+      {
+        "label": "Reported observation",
+        "text": "On one SymPy issue a test-runner instruction reduced attempts to use unavailable pytest from 5/5 sessions to 0/5. On an unrelated Sphinx control issue a known-failures file with a CLAUDE.md instruction increased baseline comparisons from 0/5 to 4/5."
+      },
+      {
+        "label": "Evidence and limits",
+        "text": "The two cases use different edits. Only seven of 13 targeted events were informative. Recurrence counts capture extra work, not token savings. The grouping was retrospective and labeling was not fully blind."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Retrospective adaptation (v1)",
+        "url": "https://arxiv.org/html/2610.34938v1",
+        "locator": "Sections III–V, Table II",
+        "source_version": "2610.34938v1",
+        "first_release_date": "2026-10-26",
+        "source_version_date": "2026-10-26",
+        "metadata_checked_on": "2027-01-02",
+        "metadata_basis": "arXiv metadata and versioned HTML full text."
+      }
+    ],
+    "benchmarks": [
+      {
+        "id": "swe-bench-verified",
+        "role": "evaluated setting for the stated contrast"
+      }
+    ],
+    "annotation_status": "record_screened",
+    "signals": [
+      {
+        "id": "scoped-observation",
+        "outcome": "mixed",
+        "retention": "not_assessed",
+        "attribution": "reported_edit_outcome",
+        "components": [
+          "instructions",
+          "context"
+        ],
+        "benchmark_ids": [
+          "swe-bench-verified"
+        ],
+        "scope": "Sections III–V, Table II. The two cases use different edits. Only seven of 13 targeted events were informative. Recurrence counts capture extra work, not token savings. The grouping was retrospective and labeling was not fully blind.",
+        "summary": "On one SymPy issue a test-runner instruction reduced attempts to use unavailable pytest from 5/5 sessions to 0/5. On an unrelated Sphinx control issue a known-failures file with a CLAUDE.md instruction increased baseline comparisons from 0/5 to 4/5.",
+        "section": "Reported observation",
+        "evidence_quote": "On one SymPy issue a test-runner instruction reduced attempts to use unavailable pytest from 5/5 sessions to 0/5. On an unrelated Sphinx control issue a known-failures file with a CLAUDE.md instruction increased baseline comparisons from 0/5 to 4/5.",
+        "source_index": 0,
+        "primary_source": {
+          "name": "Retrospective adaptation (v1)",
+          "url": "https://arxiv.org/html/2610.34938v1",
+          "locator": "Sections III–V, Table II",
+          "source_version": "2610.34938v1",
+          "first_release_date": "2026-10-26",
+          "source_version_date": "2026-10-26",
+          "metadata_checked_on": "2027-01-02",
+          "metadata_basis": "arXiv metadata and versioned HTML full text."
+        },
+        "primary_support": {
+          "url": "https://arxiv.org/html/2610.34938v1",
+          "locator": "Sections III–V, Table II",
+          "excerpt": "four of five adapted sessions ran baseline comparisons",
+          "artifact_sha256": "00d84a78cc55ceaf1311d96c34d9434cbf10670ee21270e67b7758ac1f88a0e5",
+          "checked_on": "2027-01-02"
+        }
+      }
+    ],
+    "provenance": {
+      "introduced_in": "0.14.0",
+      "original_record_id": null,
+      "legacy_evidence_cutoff": null
+    },
+    "weight_update_boundary": "fixed_executor",
+    "transfer_regime": "unchanged_edit_on_later_issue_same_repository",
+    "selection_protocol": "Choose proposals with a specific repeated action and verify that another issue can reproduce the problem. Evaluate five fresh sessions per arm and include unrelated controls for three adaptations.",
+    "controlled_variables": [
+      "Claude Code 2.1.295 with Opus 5.5",
+      "same issue prompt and container setup within each event",
+      "outcome is repeated work rather than issue resolution"
+    ],
+    "missingness": {
+      "selection_protocol": "reported",
+      "controlled_variables": "reported"
+    },
+    "review": {
+      "status": "primary_source_checked",
+      "reviewed_on": "2027-01-02",
+      "reviewer": "Codex (AI-assisted source inspection)",
+      "human_review_status": "pending",
+      "scope": "Targeted inspection of the pinned contrast, selection protocol and limits."
+    }
+  },
+  {
+    "id": "embodied-navigation--emho2026",
+    "key": "emho2026",
+    "domain": "interactive",
+    "category": "Embodied Navigation",
+    "category_id": "embodied-navigation",
+    "title": "EMHO-Merge",
+    "evidence_status": "reported",
+    "sections": [
+      {
+        "label": "Mechanism",
+        "text": "EMHO keeps traces even from rejected edits. When a shared revision helps some episodes and harms others, EMHO-Merge allows one repair to narrow when the behavior applies."
+      },
+      {
+        "label": "Reported observation",
+        "text": "On navigation, pooled EMHO improved mean search success from 54.4% to 61.1% while held-out success fell from 66.7% to 62.2%. EMHO-Merge reached 75.6% held out, tying the mean for separate subtask harnesses."
+      },
+      {
+        "label": "Evidence and limits",
+        "text": "These are reported subtask averages. On Visual, the merged harness scored 70.0% versus 76.7% for separate harnesses. The authors estimate about four hours per subtask evaluation per iteration on one A6000."
+      }
+    ],
+    "sources": [
+      {
+        "name": "EMHO-Merge (v2)",
+        "url": "https://arxiv.org/html/2610.08432v2",
+        "locator": "Sections 3.1–3.2, 4.1, 4.3 and 6, Table 2(a), Appendix D",
+        "source_version": "2610.08432v2",
+        "first_release_date": "2026-10-06",
+        "source_version_date": "2026-12-16",
+        "metadata_checked_on": "2027-01-02",
+        "metadata_basis": "arXiv metadata and versioned HTML full text."
+      }
+    ],
+    "benchmarks": [
+      {
+        "id": "embodiedbench",
+        "role": "evaluated setting for the stated contrast"
+      }
+    ],
+    "annotation_status": "record_screened",
+    "signals": [
+      {
+        "id": "scoped-observation",
+        "outcome": "mixed",
+        "retention": "not_assessed",
+        "attribution": "full_system_comparison",
+        "components": [
+          "control",
+          "context"
+        ],
+        "benchmark_ids": [
+          "embodiedbench"
+        ],
+        "scope": "Sections 3.1–3.2, 4.1, 4.3 and 6, Table 2(a), Appendix D. These are reported subtask averages. On Visual, the merged harness scored 70.0% versus 76.7% for separate harnesses. The authors estimate about four hours per subtask evaluation per iteration on one A6000.",
+        "summary": "On navigation, pooled EMHO improved mean search success from 54.4% to 61.1% while held-out success fell from 66.7% to 62.2%. EMHO-Merge reached 75.6% held out, tying the mean for separate subtask harnesses.",
+        "section": "Reported observation",
+        "evidence_quote": "On navigation, pooled EMHO improved mean search success from 54.4% to 61.1% while held-out success fell from 66.7% to 62.2%. EMHO-Merge reached 75.6% held out, tying the mean for separate subtask harnesses.",
+        "source_index": 0,
+        "primary_source": {
+          "name": "EMHO-Merge (v2)",
+          "url": "https://arxiv.org/html/2610.08432v2",
+          "locator": "Sections 3.1–3.2, 4.1, 4.3 and 6, Table 2(a), Appendix D",
+          "source_version": "2610.08432v2",
+          "first_release_date": "2026-10-06",
+          "source_version_date": "2026-12-16",
+          "metadata_checked_on": "2027-01-02",
+          "metadata_basis": "arXiv metadata and versioned HTML full text."
+        },
+        "primary_support": {
+          "url": "https://arxiv.org/html/2610.08432v2",
+          "locator": "Sections 3.1–3.2, 4.1, 4.3 and 6, Table 2(a), Appendix D",
+          "excerpt": "EMHO (Combined) 62.2 80.0 53.3 53.3 EMHO-Merge 75.6",
+          "artifact_sha256": "ec5d4897976710a02776f5d27ea13d4ae3b742ccf65f31ce268975b1fab73961",
+          "checked_on": "2027-01-02"
+        }
+      }
+    ],
+    "provenance": {
+      "introduced_in": "0.14.0",
+      "original_record_id": null,
+      "legacy_evidence_cutoff": null
+    },
+    "weight_update_boundary": "fixed_executor",
+    "transfer_regime": "held_out_within_domain",
+    "selection_protocol": "Optimize for ten iterations. Accept a candidate only if search success strictly improves. Use a separate half of the episodes to assess the selected harness.",
+    "controlled_variables": [
+      "EmbodiedBench navigation with Qwen3.8-27B-FP8",
+      "Base, Visual and Long subtasks",
+      "compare a single pooled harness with and without gain–loss repair"
+    ],
+    "missingness": {
+      "selection_protocol": "reported",
+      "controlled_variables": "reported"
+    },
+    "review": {
+      "status": "primary_source_checked",
+      "reviewed_on": "2027-01-02",
+      "reviewer": "Codex (AI-assisted source inspection)",
+      "human_review_status": "pending",
+      "scope": "Targeted inspection of the pinned contrast, selection protocol and limits."
+    }
+  },
+  {
+    "id": "robot-manipulation--recoverscope2026",
+    "key": "recoverscope2026",
+    "domain": "interactive",
+    "category": "Robot Manipulation",
+    "category_id": "robot-manipulation",
+    "title": "RecoverScope",
+    "evidence_status": "reported",
+    "sections": [
+      {
+        "label": "Mechanism",
+        "text": "RecoverScope tests recovery skills on paired branches after failed grasps. At deployment it uses a frozen skill only when the physical state falls inside its verified scope. Otherwise it retries."
+      },
+      {
+        "label": "Reported observation",
+        "text": "On 140 paired RoboCasa episodes the transferred library reached 40.0% success versus 29.3% for fixed retry, with 19 wins and four losses. Mean time rose from 143.9 to 211.5 seconds per episode."
+      },
+      {
+        "label": "Evidence and limits",
+        "text": "This transfer covers seven open-top tasks. A separate LIBERO-plus test used libraries compiled for the target robot. On Qwen4 the gate made zero interventions and tied fixed retry at 33.3% over 60 episodes."
+      }
+    ],
+    "sources": [
+      {
+        "name": "RecoverScope (v1)",
+        "url": "https://arxiv.org/html/2612.49571v1",
+        "locator": "Sections III-C–D and IV-A–C, Tables I and III",
+        "source_version": "2612.49571v1",
+        "first_release_date": "2026-12-31",
+        "source_version_date": "2026-12-31",
+        "metadata_checked_on": "2027-01-02",
+        "metadata_basis": "arXiv metadata and versioned HTML full text."
+      }
+    ],
+    "benchmarks": [
+      {
+        "id": "robocasa",
+        "role": "evaluated setting for the stated contrast"
+      },
+      {
+        "id": "libero-plus",
+        "role": "separate robot-specific compilation and OOD abstention check"
+      }
+    ],
+    "annotation_status": "record_screened",
+    "signals": [
+      {
+        "id": "scoped-observation",
+        "outcome": "mixed",
+        "retention": "not_assessed",
+        "attribution": "full_system_comparison",
+        "components": [
+          "control",
+          "tools"
+        ],
+        "benchmark_ids": [
+          "robocasa",
+          "libero-plus"
+        ],
+        "scope": "Sections III-C–D and IV-A–C, Tables I and III. This transfer covers seven open-top tasks. A separate LIBERO-plus test used libraries compiled for the target robot. On Qwen4 the gate made zero interventions and tied fixed retry at 33.3% over 60 episodes.",
+        "summary": "On 140 paired RoboCasa episodes the transferred library reached 40.0% success versus 29.3% for fixed retry, with 19 wins and four losses. Mean time rose from 143.9 to 211.5 seconds per episode.",
+        "section": "Reported observation",
+        "evidence_quote": "On 140 paired RoboCasa episodes the transferred library reached 40.0% success versus 29.3% for fixed retry, with 19 wins and four losses. Mean time rose from 143.9 to 211.5 seconds per episode.",
+        "source_index": 0,
+        "primary_source": {
+          "name": "RecoverScope (v1)",
+          "url": "https://arxiv.org/html/2612.49571v1",
+          "locator": "Sections III-C–D and IV-A–C, Tables I and III",
+          "source_version": "2612.49571v1",
+          "first_release_date": "2026-12-31",
+          "source_version_date": "2026-12-31",
+          "metadata_checked_on": "2027-01-02",
+          "metadata_basis": "arXiv metadata and versioned HTML full text."
+        },
+        "primary_support": {
+          "url": "https://arxiv.org/html/2612.49571v1",
+          "locator": "Sections III-C–D and IV-A–C, Tables I and III",
+          "excerpt": "19 wins versus 4 losses",
+          "artifact_sha256": "4a1a0c02feadf1c53d47e9a1d6d9903eff4ef567cc6ceef756e145c155225039",
+          "checked_on": "2027-01-02"
+        }
+      }
+    ],
+    "provenance": {
+      "introduced_in": "0.14.0",
+      "original_record_id": null,
+      "legacy_evidence_cutoff": null
+    },
+    "weight_update_boundary": "fixed_executor",
+    "transfer_regime": "unchanged_library_cross_model_and_held_out_tasks",
+    "selection_protocol": "Compile on three RoboCasa tasks using Qwen3.8-27B. Screen for support, gain and harm across 34 failure checkpoints and 306 branches. Reuse the library unchanged on Qwen4-35B-A3B.",
+    "controlled_variables": [
+      "shared perception, primitives and handoff verifier",
+      "seven unseen open-top RoboCasa tasks with 20 paired seeds each",
+      "Qwen4 low reasoning effort for the transfer comparison"
+    ],
+    "missingness": {
+      "selection_protocol": "reported",
+      "controlled_variables": "reported"
+    },
+    "review": {
+      "status": "primary_source_checked",
+      "reviewed_on": "2027-01-02",
+      "reviewer": "Codex (AI-assisted source inspection)",
+      "human_review_status": "pending",
+      "scope": "Targeted inspection of the pinned contrast, selection protocol and limits."
+    }
+  },
+  {
+    "id": "symptom-to-disease-classification--elicitation_expansion2026",
+    "key": "elicitation_expansion2026",
+    "domain": "reasoning",
+    "category": "Symptom-to-Disease Classification",
+    "category_id": "symptom-to-disease-classification",
+    "title": "Elicitation or Expansion?",
+    "evidence_status": "reported",
+    "sections": [
+      {
+        "label": "Mechanism",
+        "text": "Meta-Harness searches for a shared way to build prediction context on three classification datasets. The study compares a few-shot baseline with the selected harness, rebuilding memory for each repetition."
+      },
+      {
+        "label": "Reported observation",
+        "text": "Reported pass@1 increased from 82.08% to 84.66%. Yet the number of test items solved at least once in 64 attempts fell from 203/212 to 201/212. Three items entered the solved set and five left."
+      },
+      {
+        "label": "Evidence and limits",
+        "text": "Coverage at a finite attempt budget cannot establish the model’s capability ceiling. Preparing memory once and reusing it gave 86.34% pass@1 and 92.45% pass@64. Equal attempt counts do not establish equal token costs."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Elicitation or Expansion? (v1)",
+        "url": "https://arxiv.org/html/2610.27889v1",
+        "locator": "Sections 3.1 and 4.1, Appendix B.2, Tables 1, 3 and 4",
+        "source_version": "2610.27889v1",
+        "first_release_date": "2026-10-20",
+        "source_version_date": "2026-10-20",
+        "metadata_checked_on": "2027-01-02",
+        "metadata_basis": "arXiv metadata and versioned HTML full text."
+      }
+    ],
+    "benchmarks": [
+      {
+        "id": "symptom2disease",
+        "role": "evaluated setting for the stated contrast"
+      }
+    ],
+    "annotation_status": "record_screened",
+    "signals": [
+      {
+        "id": "scoped-observation",
+        "outcome": "mixed",
+        "retention": "not_assessed",
+        "attribution": "full_system_comparison",
+        "components": [
+          "context",
+          "memory"
+        ],
+        "benchmark_ids": [
+          "symptom2disease"
+        ],
+        "scope": "Sections 3.1 and 4.1, Appendix B.2, Tables 1, 3 and 4. Coverage at a finite attempt budget cannot establish the model’s capability ceiling. Preparing memory once and reusing it gave 86.34% pass@1 and 92.45% pass@64. Equal attempt counts do not establish equal token costs.",
+        "summary": "Reported pass@1 increased from 82.08% to 84.66%. Yet the number of test items solved at least once in 64 attempts fell from 203/212 to 201/212. Three items entered the solved set and five left.",
+        "section": "Reported observation",
+        "evidence_quote": "Reported pass@1 increased from 82.08% to 84.66%. Yet the number of test items solved at least once in 64 attempts fell from 203/212 to 201/212. Three items entered the solved set and five left.",
+        "source_index": 0,
+        "primary_source": {
+          "name": "Elicitation or Expansion? (v1)",
+          "url": "https://arxiv.org/html/2610.27889v1",
+          "locator": "Sections 3.1 and 4.1, Appendix B.2, Tables 1, 3 and 4",
+          "source_version": "2610.27889v1",
+          "first_release_date": "2026-10-20",
+          "source_version_date": "2026-10-20",
+          "metadata_checked_on": "2027-01-02",
+          "metadata_basis": "arXiv metadata and versioned HTML full text."
+        },
+        "primary_support": {
+          "url": "https://arxiv.org/html/2610.27889v1",
+          "locator": "Sections 3.1 and 4.1, Appendix B.2, Tables 1, 3 and 4",
+          "excerpt": "Symptom2Disease 203→201",
+          "artifact_sha256": "d6274615dce4ee266b3156dc6ac2df8530dc38b6f62be9af3e07444f86537728",
+          "checked_on": "2027-01-02"
+        }
+      }
+    ],
+    "provenance": {
+      "introduced_in": "0.14.0",
+      "original_record_id": null,
+      "legacy_evidence_cutoff": null
+    },
+    "weight_update_boundary": "fixed_executor",
+    "transfer_regime": "within_benchmark_held_out_tasks",
+    "selection_protocol": "Claude Opus 5 proposes up to two candidates per iteration for 20 iterations. Select by mean validation accuracy with equal dataset weights. The static tasks reuse the validation set for selection.",
+    "controlled_variables": [
+      "GPT-OSS-20B at medium reasoning effort and temperature zero",
+      "common preparation pool",
+      "212 Symptom2Disease test items with 64 attempts per item"
+    ],
+    "missingness": {
+      "selection_protocol": "reported",
+      "controlled_variables": "reported"
+    },
+    "review": {
+      "status": "primary_source_checked",
+      "reviewed_on": "2027-01-02",
+      "reviewer": "Codex (AI-assisted source inspection)",
+      "human_review_status": "pending",
+      "scope": "Targeted inspection of the pinned contrast, selection protocol and limits."
+    }
   }
 ]

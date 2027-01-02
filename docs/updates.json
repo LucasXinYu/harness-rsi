@@ -17,6 +17,18 @@
   ],
   "releases": [
     {
+      "id": "literature-2027-01-02",
+      "date": "2027-01-02",
+      "kind": "website",
+      "title": "What did the harness fix, and what broke?",
+      "records": 95,
+      "changes": [
+        "Four additions and EMHO v2 bring the collection to 441 papers and 11 resources. All four searches completed through January 2, including the previously interrupted memory and workflow query.",
+        "Dataset v0.14.0 has 222 records from 189 works and 122 scoped observations. The 95-record historical atlas is unchanged.",
+        "On DeepSWE, 44 recoveries coincided with 33 regressions. In a separate classification study, first-attempt accuracy rose while coverage across 64 attempts fell."
+      ]
+    },
+    {
       "id": "literature-2027-01-01",
       "date": "2027-01-01",
       "kind": "website",

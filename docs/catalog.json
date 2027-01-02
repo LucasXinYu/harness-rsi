@@ -1,29 +1,29 @@
 {
   "config": {
     "title": "Harness RSI",
-    "search_cutoff": "2026-12-31",
-    "updated_on": "2027-01-01",
+    "search_cutoff": "2027-01-02",
+    "updated_on": "2027-01-02",
     "repository_url": "https://github.com/LucasXinYu/harness-rsi",
     "baseline_note": "Initial import of the existing survey collection. Earlier collection dates are unknown.",
     "source_sha256": "9e405ca467f8c9c586527bd9e79c36befe4d6f7f2fcc0f1600efe3f29b26d70f"
   },
   "stats": {
-    "papers": 437,
+    "papers": 441,
     "resources": 11,
     "categories": {
       "Surveys, Definitions, and Conceptual Frameworks": 36,
-      "Harness Optimization and Search Workflows": 68,
+      "Harness Optimization and Search Workflows": 69,
       "Model and Policy Training, Harness Co-Evolution, and Distillation": 38,
       "Self-Modification and Meta-Level Improvement": 25,
       "Memory, Context, Skills, and Experience Reuse": 64,
       "Benchmarks for Harness Optimization and Adaptation": 18,
-      "Generalization, Evaluation Methodology, and Safety": 57,
+      "Generalization, Evaluation Methodology, and Safety": 59,
       "Agent Architectures and Harness Infrastructure": 30,
       "Prompt, Workflow, and Program Optimization": 21,
       "Task-Time Search and Output Refinement (Adjacent Work)": 6,
       "Downstream Task Benchmarks": 16,
       "Official Benchmark and Implementation Resources": 11,
-      "Additional Task-Domain Harness Evolution": 58
+      "Additional Task-Domain Harness Evolution": 59
     },
     "monthly": {
       "2022-10": 1,
@@ -61,9 +61,9 @@
       "2026-07": 24,
       "2026-08": 34,
       "2026-09": 69,
-      "2026-10": 81,
-      "2026-11": 59,
-      "2026-12": 59
+      "2026-10": 83,
+      "2026-11": 60,
+      "2026-12": 60
     },
     "focus_monthly": {
       "2026-02": 1,
@@ -75,13 +75,13 @@
       "2026-08": 6,
       "2026-09": 13,
       "2026-10": 14,
-      "2026-11": 8,
+      "2026-11": 9,
       "2026-12": 9
     },
-    "monthly_coverage": 423,
+    "monthly_coverage": 427,
     "date_precision": {
       "month": 8,
-      "day": 415,
+      "day": 419,
       "year": 13,
       "unknown": 1
     },
@@ -184,6 +184,11 @@
       {
         "date": "2027-01-01",
         "papers": 437,
+        "resources": 11
+      },
+      {
+        "date": "2027-01-02",
+        "papers": 441,
         "resources": 11
       }
     ]
@@ -5534,13 +5539,13 @@
       "title": "EMHO: EMbodied Agent Harness Optimization via Experience Traces",
       "authors": "Lee, Hyun Jung and Kim, Jungtaek and Jeong, Jongwon and Kam, Tae-Eui and Kim, Donghyun and Lee, Yong Jae",
       "year": "2026",
-      "url": "https://arxiv.org/abs/2610.08432v1",
+      "url": "https://arxiv.org/abs/2610.08432v2",
       "venue": "arXiv preprint",
       "doi": "10.48550/arXiv.2610.08432",
       "arxiv": "2610.08432",
       "category": "Additional Task-Domain Harness Evolution",
       "kind": "paper",
-      "summary": "Source/version: First submitted 6 October 2026; checked arXiv v1. Sources checked 2026-10-10. Optimizes a frozen embodied model's harness from trajectories and revision history. Reported edits carry blocked-action feedback into replanning, detect valid but repetitive actions, track manipulation phases, and choose vision tools according to the current uncertainty. EMHO-Merge uses episode-level gains and losses to refine when shared behaviors apply across subtasks. Navigation and manipulation examples provide concrete domain-specific changes beyond generic recovery prompts. Role and placement: Core embodied harness evolution; Section 4 candidate. Qualitative trajectory changes and overall system gains must remain separate from isolated causal effects of individual edits. Evidence checked: Sections 3 and 5; Appendices D and E; arXiv HTML.",
+      "summary": "EMHO keeps traces even from rejected edits. When a shared revision helps some episodes and harms others, EMHO-Merge allows one repair to narrow when the behavior applies. On navigation, pooled EMHO improved mean search success from 54.4% to 61.1% while held-out success fell from 66.7% to 62.2%. EMHO-Merge reached 75.6% held out, tying the mean for separate subtask harnesses. These are reported subtask averages. On Visual, the merged harness scored 70.0% versus 76.7% for separate harnesses. The authors estimate about four hours per subtask evaluation per iteration on one A6000.",
       "added_on": "2026-10-10",
       "release": {
         "value": "2026-10-06",
@@ -9147,6 +9152,86 @@
         "precision": "day",
         "basis": "First submission date in the arXiv version history.",
         "source": "https://arxiv.org/abs/2612.25663v1"
+      }
+    },
+    {
+      "id": "transharness2026",
+      "title": "TransHarness: From Benchmark Overfitting to Transferable Harness Evolution",
+      "authors": "Tianze Xia and Zimo Wang and Heng Tong and Zhaoxiang Liu and Shiguo Lian and Fan Huang and Wenyu Liu and Yunchao Wei and Xinggang Wang",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2611.33757v3",
+      "venue": "arXiv preprint arXiv:2611.33757",
+      "doi": null,
+      "arxiv": "2611.33757",
+      "category": "Harness Optimization and Search Workflows",
+      "kind": "paper",
+      "summary": "TransHarness derives intervention rules from paired successes and failures. It checks when each rule fires on other source tasks and reviews its proposed correction before freezing the selected rules. TransHarness solved 259/339 executions versus 248/339 for Mini-SWE alone. The 11 extra successes combine 44 recoveries and 33 regressions. The task-bootstrap 95% interval for the gain spans −2.4 to +8.8 percentage points. One repeat tied. The 132.7 million construction and validation tokens came from a separate run with 14 archived pairs. Other methods used different search budgets.",
+      "added_on": "2027-01-02",
+      "release": {
+        "value": "2026-11-25",
+        "precision": "day",
+        "basis": "First submission date in the arXiv version history.",
+        "source": "https://arxiv.org/abs/2611.33757v3"
+      }
+    },
+    {
+      "id": "retro_coding_adaptation2026",
+      "title": "How Do Coding-Agent Harnesses Self-Evolve? An Empirical Study of Retrospective Adaptation",
+      "authors": "Christoph Treude and Sebastian Baltes",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2610.34938v1",
+      "venue": "arXiv preprint arXiv:2610.34938",
+      "doi": null,
+      "arxiv": "2610.34938",
+      "category": "Generalization, Evaluation Methodology, and Safety",
+      "kind": "paper",
+      "summary": "Claude Code proposes persistent edits after a session. The researchers selected changes and copied the resulting files unchanged to later issues in the same repository. On one SymPy issue a test-runner instruction reduced attempts to use unavailable pytest from 5/5 sessions to 0/5. On an unrelated Sphinx control issue a known-failures file with a CLAUDE.md instruction increased baseline comparisons from 0/5 to 4/5. The two cases use different edits. Only seven of 13 targeted events were informative. Recurrence counts capture extra work, not token savings. The grouping was retrospective and labeling was not fully blind.",
+      "added_on": "2027-01-02",
+      "release": {
+        "value": "2026-10-26",
+        "precision": "day",
+        "basis": "First submission date in the arXiv version history.",
+        "source": "https://arxiv.org/abs/2610.34938v1"
+      }
+    },
+    {
+      "id": "recoverscope2026",
+      "title": "RecoverScope: Physical-State Scoped Skill Recovery for Robot-Use Agents",
+      "authors": "Jiaqi Fan and Xuyu Fan and Rui Xu and Qing Wang and Xu Li and Yili Fu",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2612.49571v1",
+      "venue": "arXiv preprint arXiv:2612.49571",
+      "doi": null,
+      "arxiv": "2612.49571",
+      "category": "Additional Task-Domain Harness Evolution",
+      "kind": "paper",
+      "summary": "RecoverScope tests recovery skills on paired branches after failed grasps. At deployment it uses a frozen skill only when the physical state falls inside its verified scope. Otherwise it retries. On 140 paired RoboCasa episodes the transferred library reached 40.0% success versus 29.3% for fixed retry, with 19 wins and four losses. Mean time rose from 143.9 to 211.5 seconds per episode. This transfer covers seven open-top tasks. A separate LIBERO-plus test used libraries compiled for the target robot. On Qwen4 the gate made zero interventions and tied fixed retry at 33.3% over 60 episodes.",
+      "added_on": "2027-01-02",
+      "release": {
+        "value": "2026-12-31",
+        "precision": "day",
+        "basis": "First submission date in the arXiv version history.",
+        "source": "https://arxiv.org/abs/2612.49571v1"
+      }
+    },
+    {
+      "id": "elicitation_expansion2026",
+      "title": "Elicitation or Expansion? Demystifying Gains from Agent Harness Optimization",
+      "authors": "Younghyun Kim and Wooseok Seo and Minseo Kim and Seunghyuk Oh and Minjae Lee and Donghoon Kim and Hyung Il Koo and Jaehyung Kim and Wonjun Kang",
+      "year": "2026",
+      "url": "https://arxiv.org/abs/2610.27889v1",
+      "venue": "arXiv preprint arXiv:2610.27889",
+      "doi": null,
+      "arxiv": "2610.27889",
+      "category": "Generalization, Evaluation Methodology, and Safety",
+      "kind": "paper",
+      "summary": "Meta-Harness searches for a shared way to build prediction context on three classification datasets. The study compares a few-shot baseline with the selected harness, rebuilding memory for each repetition. Reported pass@1 increased from 82.08% to 84.66%. Yet the number of test items solved at least once in 64 attempts fell from 203/212 to 201/212. Three items entered the solved set and five left. Coverage at a finite attempt budget cannot establish the model’s capability ceiling. Preparing memory once and reusing it gave 86.34% pass@1 and 92.45% pass@64. Equal attempt counts do not establish equal token costs.",
+      "added_on": "2027-01-02",
+      "release": {
+        "value": "2026-10-20",
+        "precision": "day",
+        "basis": "First submission date in the arXiv version history.",
+        "source": "https://arxiv.org/abs/2610.27889v1"
       }
     }
   ]

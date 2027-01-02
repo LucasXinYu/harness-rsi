@@ -1,0 +1,203 @@
+{
+  "searched_on": "2027-01-02",
+  "window_start": "2026-12-24",
+  "window_end": "2027-01-02",
+  "attempted_window_end": "2027-01-02",
+  "last_completed_standard_query_date": "2027-01-02",
+  "previous_release_log": "v0.13.0/search-log.json",
+  "scope": "Four targeted arXiv queries completed at the indicated timestamps, including the agent memory and workflow query left incomplete on January 1. The window overlaps December 31 by seven days. Indexing delays and later announcements are possible.",
+  "queries": [
+    {
+      "query": "(ti:harness OR abs:\"harness optimization\" OR abs:\"harness evolution\" OR abs:\"agent harness\" OR abs:\"workflow optimization\") AND submittedDate:[202612240000 TO 202701022359]",
+      "url": "https://export.arxiv.org/api/query?search_query=%28ti%3Aharness+OR+abs%3A%22harness+optimization%22+OR+abs%3A%22harness+evolution%22+OR+abs%3A%22agent+harness%22+OR+abs%3A%22workflow+optimization%22%29+AND+submittedDate%3A%5B202612240000+TO+202701022359%5D&start=0&max_results=200&sortBy=submittedDate&sortOrder=descending",
+      "checked_at": "2027-01-02T17:10:10.024660+00:00",
+      "count": 40,
+      "total_results": 40,
+      "status": "complete"
+    },
+    {
+      "query": "(all:\"recursive self-improvement\" OR ti:\"self-evolving\" OR ti:\"self-improving\") AND submittedDate:[202612240000 TO 202701022359]",
+      "url": "https://export.arxiv.org/api/query?search_query=%28all%3A%22recursive+self-improvement%22+OR+ti%3A%22self-evolving%22+OR+ti%3A%22self-improving%22%29+AND+submittedDate%3A%5B202612240000+TO+202701022359%5D&start=0&max_results=200&sortBy=submittedDate&sortOrder=descending",
+      "checked_at": "2027-01-02T17:10:13.739357+00:00",
+      "count": 70,
+      "total_results": 70,
+      "status": "complete"
+    },
+    {
+      "query": "(ti:agent OR ti:agents) AND (ti:memory OR ti:skill OR ti:continual OR ti:workflow OR ti:context OR ti:tools) AND submittedDate:[202612240000 TO 202701022359]",
+      "url": "https://export.arxiv.org/api/query?search_query=%28ti%3Aagent+OR+ti%3Aagents%29+AND+%28ti%3Amemory+OR+ti%3Askill+OR+ti%3Acontinual+OR+ti%3Aworkflow+OR+ti%3Acontext+OR+ti%3Atools%29+AND+submittedDate%3A%5B202612240000+TO+202701022359%5D&start=0&max_results=200&sortBy=submittedDate&sortOrder=descending",
+      "checked_at": "2027-01-02T17:10:17.524049+00:00",
+      "count": 97,
+      "total_results": 97,
+      "status": "complete"
+    },
+    {
+      "query": "(ti:agent OR ti:harness) AND (ti:transfer OR ti:adaptation OR ti:evolution OR abs:\"cross-model transfer\" OR abs:\"cross-domain transfer\") AND submittedDate:[202612240000 TO 202701022359]",
+      "url": "https://export.arxiv.org/api/query?search_query=%28ti%3Aagent+OR+ti%3Aharness%29+AND+%28ti%3Atransfer+OR+ti%3Aadaptation+OR+ti%3Aevolution+OR+abs%3A%22cross-model+transfer%22+OR+abs%3A%22cross-domain+transfer%22%29+AND+submittedDate%3A%5B202612240000+TO+202701022359%5D&start=0&max_results=200&sortBy=submittedDate&sortOrder=descending",
+      "checked_at": "2027-01-02T17:10:21.205788+00:00",
+      "count": 27,
+      "total_results": 27,
+      "status": "complete"
+    }
+  ],
+  "unique_query_ids": 203,
+  "additional_search_queries": [
+    "site:arxiv.org December 2026 \"harness optimization\" OR \"harness evolution\" self improving coding agent cross model transfer December 24 2026 January 2027",
+    "site:openreview.net \"self-improvement\" agent workflows memory continually evolving skill transfer harness agents 2026",
+    "site:aclanthology.org 2026 self-evolving agent procedural memory workflow optimization transferable skills continued adaptation",
+    "site:proceedings.mlr.press \"self-improving\" \"agents\" workflow search skill memory 2026 OR site:proceedings.neurips.cc self evolving agents 2026",
+    "site:openreview.net/forum \"harness\" \"self-evolving\" cross model agent workflow tool evolution 2026",
+    "site:proceedings.neurips.cc \"self-improving\" \"agent\" workflow memory prompt optimization tool use",
+    "site:arxiv.org/abs/2612 \"memory\" agent skill evolution continual learning agent tools ability transfer December 2026"
+  ],
+  "deduplication": {
+    "removed_by_origin": {
+      "prior_catalogued": 2,
+      "api_duplicate": 186,
+      "api_catalogued": 10,
+      "excluded_after_reading": 1,
+      "web_catalogued": 4,
+      "web_duplicate": 3
+    },
+    "key": "arXiv identifier or URL, then normalized title. Verify authors against the pinned manuscript before admission.",
+    "prior_leads": 1049,
+    "prior_leads_now_catalogued": 2
+  },
+  "new_collection_papers": 4,
+  "new_evidence_records": 5,
+  "cumulative_pending_count": 1069,
+  "included": [
+    {
+      "key": "transharness2026",
+      "source": "https://arxiv.org/html/2611.33757v3",
+      "locator": "Sections 3.3 and 4.1–4.3, Tables 2, 10 and 11",
+      "scope": "scoped_reported_outcome",
+      "new_to_collection": true
+    },
+    {
+      "key": "retro_coding_adaptation2026",
+      "source": "https://arxiv.org/html/2610.34938v1",
+      "locator": "Sections III–V, Table II",
+      "scope": "scoped_reported_outcome",
+      "new_to_collection": true
+    },
+    {
+      "key": "emho2026",
+      "source": "https://arxiv.org/html/2610.08432v2",
+      "locator": "Sections 3.1–3.2, 4.1, 4.3 and 6, Table 2(a), Appendix D",
+      "scope": "scoped_reported_outcome",
+      "new_to_collection": false
+    },
+    {
+      "key": "recoverscope2026",
+      "source": "https://arxiv.org/html/2612.49571v1",
+      "locator": "Sections III-C–D and IV-A–C, Tables I and III",
+      "scope": "scoped_reported_outcome",
+      "new_to_collection": true
+    },
+    {
+      "key": "elicitation_expansion2026",
+      "source": "https://arxiv.org/html/2610.27889v1",
+      "locator": "Sections 3.1 and 4.1, Appendix B.2, Tables 1, 3 and 4",
+      "scope": "scoped_reported_outcome",
+      "new_to_collection": true
+    }
+  ],
+  "excluded_after_reading": [
+    {
+      "version": "2612.44186v1",
+      "url": "https://arxiv.org/html/2612.44186v1",
+      "locator": "Sections 3 and 4.1, Table 2",
+      "decision": "excluded",
+      "reason": "The experiment replays fixed agent and reference calls through repaired benchmark tools. It measures grader sensitivity without a retained agent-side edit.",
+      "sha256": "0015c3f9b3ad8a1628e340efc1575f0fefbfafe0991c079d6cfb78a3bcb451b2"
+    }
+  ],
+  "version_audit": {
+    "requested_count": 422,
+    "returned": 422,
+    "status": "complete",
+    "recent_updates": [
+      {
+        "version": "2603.19639v2",
+        "date": "2026-12-13",
+        "decision": "keep_previous_version_pending_review"
+      },
+      {
+        "version": "2607.13104v2",
+        "date": "2026-12-16",
+        "decision": "keep_previous_version_pending_review"
+      },
+      {
+        "version": "2609.35530v2",
+        "date": "2026-12-21",
+        "decision": "keep_previous_version_pending_review"
+      },
+      {
+        "version": "2609.11873v4",
+        "date": "2026-12-29",
+        "decision": "keep_previous_version_pending_review"
+      },
+      {
+        "version": "2610.08432v2",
+        "date": "2026-12-16",
+        "decision": "bibliography_and_evidence"
+      },
+      {
+        "version": "2610.34977v2",
+        "date": "2026-12-23",
+        "decision": "keep_previous_version_pending_review"
+      },
+      {
+        "version": "2610.36077v3",
+        "date": "2026-12-17",
+        "decision": "keep_previous_version_pending_review"
+      },
+      {
+        "version": "2612.12582v2",
+        "date": "2026-12-14",
+        "decision": "keep_previous_version_pending_review"
+      },
+      {
+        "version": "2612.07857v2",
+        "date": "2026-12-08",
+        "decision": "keep_previous_version_pending_review"
+      },
+      {
+        "version": "2612.14010v2",
+        "date": "2026-12-11",
+        "decision": "keep_previous_version_pending_review"
+      },
+      {
+        "version": "2612.18668v4",
+        "date": "2026-12-21",
+        "decision": "keep_previous_version_pending_review"
+      },
+      {
+        "version": "2612.11024v2",
+        "date": "2026-12-18",
+        "decision": "keep_previous_version_pending_review"
+      },
+      {
+        "version": "2612.06911v2",
+        "date": "2026-12-08",
+        "decision": "keep_previous_version_pending_review"
+      },
+      {
+        "version": "2506.07982v2",
+        "date": "2026-12-23",
+        "decision": "keep_previous_version_pending_review"
+      },
+      {
+        "version": "2607.22688v2",
+        "date": "2026-12-14",
+        "decision": "keep_previous_version_pending_review"
+      }
+    ],
+    "note": "No change in latest arXiv versions among the 416 IDs also audited on January 1. Six additional IDs checked. Flags listed here are the prior outstanding revisions, including EMHO v2 resolved today. The four changes dated within the overlap were already known."
+  },
+  "screening_note": "Targeted full-text checks include a re-read of EMHO v2 and two candidates from the previous queue. The pending count includes possible false positives. Formal venue status is not inferred from a preprint.",
+  "access_notes": [
+    "Supplementary web searches are targeted and do not imply full proceedings coverage."
+  ]
+}
