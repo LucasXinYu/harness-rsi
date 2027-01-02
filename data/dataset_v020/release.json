@@ -1,20 +1,20 @@
 {
   "name": "Harness RSI Evidence Dataset",
-  "version": "0.12.0",
+  "version": "0.13.0",
   "status": "released",
-  "prepared_on": "2026-12-31",
-  "released_on": "2026-12-31",
+  "prepared_on": "2027-01-01",
+  "released_on": "2027-01-01",
   "literature_search_through": "2026-12-31",
   "legacy_evidence_cutoff": "2026-10-01",
   "unit": "category-source record; not an independent intervention",
   "annotation_basis": "Targeted AI-assisted primary-source checks plus explicitly labeled inherited narrative curation. Human adjudication pending.",
   "license_status": "CC BY 4.0 applies only to project-owned original annotations and compilation, with explicit maintainer authorization on 2026-10-31. Third-party materials retain their original rights; see LICENSE-DATA.md.",
   "inputs_sha256": {
-    "records.json": "a472172bf1fb898f32fedbb6c75ac8d4ae52f529a839c40ebd3ec9d849a0662e",
-    "sources.json": "5fdea7b3f7e38efe1d6b89b272df167030f57e8f85dcd763ab36a343e93a8405",
-    "screening.json": "256eaa3e643b87eae14e871bf9a9850ecb4cf54cd4b31538ef00bbe1987accda",
+    "records.json": "4562de2802a251e204f367a3d4540e38d01ff6c3620e8ca1a1008547e7f943a9",
+    "sources.json": "9e825b9a13cec3c44c337ef54ae199b0cd62daec0c44b31290f2509231677e08",
+    "screening.json": "e9c956d27ae6b1a820f2953abd4aee49a253d5a75c9f3f1cdf981e79ca7a618d",
     "corrections.json": "f30c26e4370f246c27ab177a823b0140314f421c98c41c767a6770f70c988908",
-    "search-log.json": "7bd1ebda257573d79f3c996e08ee4ce3c49bd2588a591a27515be93d248eb096"
+    "search-log.json": "839c0aeec67e21c566105b97a93e5074720929a9449c6ff7c7cc2a4c224ae5c6"
   },
   "frozen_v010_sha256": {
     "docs/dataset/v0.1.0/citation.bib": "981e6decec361b790a44b6f8fd39a17dae668c435eed9a7d8a56e33c9bfecd05",
@@ -370,5 +370,35 @@
     "docs/dataset/v0.11.0/signals.csv": "c0e43be4a08f67248aacb2a8293d545f52233caffba87743c15da7f1a601eb1f",
     "docs/dataset/v0.11.0/signals.flat.jsonl": "d07a2671f09aac00d474ed0b214f8637cefbbd1d90ea73ef0bd7ede802f4aab2",
     "docs/dataset/v0.11.0/sources.json": "9b370c247fb66331004bbe99e57964c5b86780f66b0cca18311ca6600ee3d6c1"
+  },
+  "frozen_v0120_sha256": {
+    "docs/dataset/v0.12.0/DATASET_CARD.md": "921bc274ac4bb07b8c3e98e987dd684c6927d7b4f692424f4bea93ec84df2e02",
+    "docs/dataset/v0.12.0/LICENSE-DATA.md": "9a958282688adac227145666ec3b3c3379d40c599b460a23dded7cd40d221c16",
+    "docs/dataset/v0.12.0/PROTOCOL.md": "232bd672551e764ff252bd3ffe6cb360b34a24f6175a617fc5e6bbc3ca100c1c",
+    "docs/dataset/v0.12.0/checksums.json": "965859e92927fab3aa0726ae947ac5bb705961e07401106dc30ea5761fa6a0e9",
+    "docs/dataset/v0.12.0/citation.bib": "e5dc77851664917859748b16b9061dfd20b0d0de23f1826df919f94e91315c27",
+    "docs/dataset/v0.12.0/corrections.json": "f30c26e4370f246c27ab177a823b0140314f421c98c41c767a6770f70c988908",
+    "docs/dataset/v0.12.0/dataset.json": "f48d4ae8e468f496170385950e3bc8273acda9f57586546ef83b3590cb82f93a",
+    "docs/dataset/v0.12.0/papers.csv": "75f160b8345c8bfb0fa64804c30f74d2f50f419be5f0da3394a7eb9d4a9ec2b5",
+    "docs/dataset/v0.12.0/papers.flat.jsonl": "e762bb46e41c7f12e098799c24a1e809e6fecd125d63976b6c0da8210caf17df",
+    "docs/dataset/v0.12.0/primary-checked.flat.jsonl": "8326a702a9a27040fcd0a760c889a117311337e8329557c336bc6de5db686c08",
+    "docs/dataset/v0.12.0/primary-checked.records.jsonl": "ef7781774280706f1bac52c8fecc44342b3f4b0f085ca8c7dd8f772ee65b0d4f",
+    "docs/dataset/v0.12.0/quality-report.json": "aa2775b2a3b02f28fcb01c38dd3a3f22e176f100071cc549bfff7b351ff0a406",
+    "docs/dataset/v0.12.0/record_benchmarks.csv": "eb13ce53011dd884729e46dce5c3247d5ba40694b1a8e03e6f1c248b22bfa44b",
+    "docs/dataset/v0.12.0/record_controls.csv": "9c62df2e82b706f41c88895ad698d7a9af066e7d49a1834677640e43d0301a8b",
+    "docs/dataset/v0.12.0/record_sources.csv": "3e2707c213f744ab0b25d6c57a649060861f403dc46395a2a26af0958ce80f56",
+    "docs/dataset/v0.12.0/records.csv": "5c58d9e1269a3cfc7655f6756f0f38d0597f536af741a8b29c13b7193a3397fd",
+    "docs/dataset/v0.12.0/records.flat.jsonl": "93f0d16998acbe6a87e2d2275b002aefeb1f0fe43c50be954ce6c97694f73267",
+    "docs/dataset/v0.12.0/records.jsonl": "b61c2148ee38a82fe34d517fd65ce4d10cdc938bdd7bef45477dad9fb1640689",
+    "docs/dataset/v0.12.0/review-queue.csv": "0f36c7ba3f0a486fee8007ccf1034b3e1cf5f98604ec208f17b4667bf51ae32f",
+    "docs/dataset/v0.12.0/reviews.csv": "692f9d631b37da25de8318baf813d16907047a81f03af63ad00721f5ac5cf2b4",
+    "docs/dataset/v0.12.0/schema.json": "4370383fc554b5ed9332fc68fd824ec19c5ecfc7074937d556e2392113814e39",
+    "docs/dataset/v0.12.0/screening.json": "256eaa3e643b87eae14e871bf9a9850ecb4cf54cd4b31538ef00bbe1987accda",
+    "docs/dataset/v0.12.0/search-log.json": "7bd1ebda257573d79f3c996e08ee4ce3c49bd2588a591a27515be93d248eb096",
+    "docs/dataset/v0.12.0/signal_benchmarks.csv": "2f61d6214858238a0b9d0ab24bdf00fe13b1ca6ec029066b0447e466c4c8e2da",
+    "docs/dataset/v0.12.0/signal_components.csv": "efc1c7e437f591099f06adf1cb5c42e634fc947580259325dab9e8698f3a3ced",
+    "docs/dataset/v0.12.0/signals.csv": "57ee51254eaa0a2218d1966a14a11b3b84ae43839d0f06c50be202457c4fc22d",
+    "docs/dataset/v0.12.0/signals.flat.jsonl": "b9a7a9f1c085b7b0620c271e06662b8f040d8b5a56984b6261909abc33f99ebc",
+    "docs/dataset/v0.12.0/sources.json": "5fdea7b3f7e38efe1d6b89b272df167030f57e8f85dcd763ab36a343e93a8405"
   }
 }

@@ -17,6 +17,18 @@
   ],
   "releases": [
     {
+      "id": "literature-2027-01-01",
+      "date": "2027-01-01",
+      "kind": "website",
+      "title": "What transfers with an agent harness?",
+      "records": 95,
+      "changes": [
+        "Six additions and two revised papers bring the collection to 437 papers and 11 resources. Three standard searches completed and one remained incomplete. The full search cutoff stays at December 31.",
+        "Dataset v0.13.0 has 217 records from 184 works and 117 scoped observations. It separates unchanged controllers from rubrics used for new search and distinguishes a frozen bank from a frozen editor.",
+        "EvoCost and BOXBOX show why cost and quality need separate columns. The historical 95-record atlas is unchanged."
+      ]
+    },
+    {
       "id": "literature-2026-12-31",
       "date": "2026-12-31",
       "kind": "website",

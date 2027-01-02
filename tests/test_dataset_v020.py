@@ -21,17 +21,18 @@ class ReviewedDatasetTests(unittest.TestCase):
         config=json.loads((ROOT/'data/dataset_v020/release.json').read_text())
         release=ROOT/'docs/dataset'/('v'+config['version'])
         payload=json.loads(files[release/'dataset.json'])
+        self.assertIn('year = {' + config['prepared_on'][:4] + '}', files[release/'citation.bib'])
         self.assertEqual(payload['records'],self.records)
-        self.assertEqual(len(payload['records']),209)
-        self.assertEqual(payload['metadata']['primary_checked_record_count'],124)
-        self.assertEqual(payload['metadata']['signal_count'],109)
+        self.assertEqual(len(payload['records']),217)
+        self.assertEqual(payload['metadata']['primary_checked_record_count'],132)
+        self.assertEqual(payload['metadata']['signal_count'],117)
         records=list(csv.DictReader(io.StringIO(files[release/'records.csv'])))
         signals=list(csv.DictReader(io.StringIO(files[release/'signals.csv'])))
-        self.assertEqual(len(records),209);self.assertEqual(len(signals),109)
+        self.assertEqual(len(records),217);self.assertEqual(len(signals),117)
         self.assertTrue({s['record_id'] for s in signals}<={r['id'] for r in records})
         self.assertEqual(len({s['signal_id'] for s in signals}),len(signals))
         checked=[json.loads(line) for line in files[release/'primary-checked.records.jsonl'].splitlines()]
-        self.assertEqual(len(checked),124)
+        self.assertEqual(len(checked),132)
         self.assertTrue(all(r['review']['status']=='primary_source_checked' for r in checked))
         queue=list(csv.DictReader(io.StringIO(files[release/'review-queue.csv'])))
         self.assertEqual(sum(r['next_action']=='primary_source_review' for r in queue),85)
@@ -42,6 +43,7 @@ class ReviewedDatasetTests(unittest.TestCase):
                   for name in hashes}
         self.assertTrue(pinned.isdisjoint(files))
         self.assertIn(ROOT / "docs/dataset/v0.11.0/checksums.json", pinned)
+        self.assertIn(ROOT / "docs/dataset/v0.12.0/checksums.json", pinned)
 
     def test_release_log_matches_membership(self):
         log = json.loads((ROOT / "data/dataset_v020/search-log.json").read_text())
